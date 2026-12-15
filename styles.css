@@ -82,7 +82,6 @@ img { max-width: 100%; display: block; }
 }
 .nav a.nav-brand img { width: 32px; height: 32px; transition: transform .35s var(--spring); filter: drop-shadow(0 1px 1px rgba(255,255,255,.35)); }
 .nav a.nav-brand:hover img { transform: scale(1.12) rotate(-10deg); }
-.nav-sep { width: 1px; margin: 8px 2px; background: rgba(255,255,255,.14); }
 
 /* ============ Layout ============ */
 .wrap { max-width: 720px; margin: 0 auto; padding: 112px 20px 80px; display: flex; flex-direction: column; gap: 16px; }
