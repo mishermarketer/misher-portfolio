@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#D3AED3"/>
+  <rect x="120" y="40" width="560" height="460" rx="22" fill="#FFFFFF"/>
+  <rect x="150" y="70" width="500" height="44" rx="22" fill="#F4EEF2"/>
+  <circle cx="176" cy="92" r="9" fill="none" stroke="#860E4E" stroke-width="3"/><path d="M183 99l8 8" stroke="#860E4E" stroke-width="3" stroke-linecap="round"/>
+  <text x="200" y="98" fill="#2A0A1C" font-size="16">how to write for ai overviews</text>
+  <rect x="150" y="134" width="500" height="196" rx="16" fill="#1B181D"/>
+  <rect x="172" y="154" width="120" height="26" rx="13" fill="#FF8552"/><text x="232" y="172" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">AI OVERVIEW</text>
+  <g fill="#F4EEF2"><rect x="172" y="198" width="440" height="12" rx="6"/><rect x="172" y="222" width="400" height="12" rx="6"/><rect x="172" y="246" width="420" height="12" rx="6" opacity=".6"/></g>
+  <g fill="#D3AED3"><rect x="172" y="284" width="130" height="28" rx="14"/><rect x="314" y="284" width="130" height="28" rx="14"/></g>
+  <text x="237" y="303" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">Your site ✓</text>
+  <text x="379" y="303" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">Source 2</text>
+  <g><rect x="150" y="350" width="500" height="64" rx="12" fill="#F4EEF2"/><rect x="170" y="366" width="240" height="12" rx="6" fill="#860E4E"/><rect x="170" y="388" width="380" height="10" rx="5" fill="#B8ADB6"/></g>
+  <g><rect x="150" y="424" width="500" height="64" rx="12" fill="#F4EEF2"/><rect x="170" y="440" width="200" height="12" rx="6" fill="#860E4E"/><rect x="170" y="462" width="340" height="10" rx="5" fill="#B8ADB6"/></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#1B181D"/>
+  <g font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="90" y="70" width="180" height="160" rx="24" fill="#FF8552"/><circle cx="180" cy="130" r="30" fill="#2A0A1C"/><text x="180" y="200" fill="#2A0A1C">Rank tracker</text>
+    <rect x="310" y="70" width="180" height="160" rx="24" fill="#D3AED3"/><rect x="366" y="102" width="68" height="56" rx="10" fill="#860E4E"/><text x="400" y="200" fill="#2A0A1C">Crawler</text>
+    <rect x="530" y="70" width="180" height="160" rx="24" fill="#F2C766"/><path d="M590 160l30-40 20 22 30-36" fill="none" stroke="#2A0A1C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="620" y="200" fill="#2A0A1C">Analytics</text>
+    <rect x="90" y="270" width="180" height="160" rx="24" fill="#860E4E"/><rect x="140" y="300" width="80" height="60" rx="10" fill="#F4EEF2"/><text x="180" y="400" fill="#F4EEF2">Briefs</text>
+    <rect x="310" y="270" width="180" height="160" rx="24" fill="#302B33"/><circle cx="400" cy="330" r="30" fill="#FF8552"/><text x="400" y="400" fill="#F4EEF2">Keywords</text>
+    <rect x="530" y="270" width="180" height="160" rx="24" fill="#302B33" stroke="#B8ADB6" stroke-width="3" stroke-dasharray="10 10"/><text x="620" y="340" fill="#B8ADB6" font-size="34">✕</text><text x="620" y="400" fill="#B8ADB6">Cancelled</text>
+  </g>
+</svg>

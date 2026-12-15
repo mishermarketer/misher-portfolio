@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#FF8552"/>
+  <rect x="140" y="40" width="520" height="460" rx="22" fill="#FFFFFF"/>
+  <text x="176" y="94" fill="#2A0A1C" font-size="22" font-weight="700">November report</text>
+  <text x="176" y="120" fill="#6B3A55" font-size="13" font-weight="700">ONE PAGE · FIVE NUMBERS</text>
+  <g font-weight="700">
+    <rect x="176" y="146" width="140" height="96" rx="14" fill="#F4EEF2"/><text x="192" y="190" fill="#860E4E" font-size="30">+18%</text><text x="192" y="222" fill="#2A0A1C" font-size="12">Organic clicks</text>
+    <rect x="330" y="146" width="140" height="96" rx="14" fill="#F4EEF2"/><text x="346" y="190" fill="#860E4E" font-size="30">42</text><text x="346" y="222" fill="#2A0A1C" font-size="12">Top-10 keywords</text>
+    <rect x="484" y="146" width="140" height="96" rx="14" fill="#F4EEF2"/><text x="500" y="190" fill="#860E4E" font-size="30">3.1%</text><text x="500" y="222" fill="#2A0A1C" font-size="12">Conversion rate</text>
+  </g>
+  <rect x="176" y="262" width="448" height="150" rx="14" fill="#1B181D"/>
+  <path d="M200 380 L260 360 L320 368 L380 330 L440 336 L500 296 L600 280" fill="none" stroke="#FF8552" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200 392 L260 386 L320 388 L380 372 L440 370 L500 356 L600 350" fill="none" stroke="#D3AED3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+  <rect x="176" y="430" width="300" height="12" rx="6" fill="#B8ADB6"/><rect x="176" y="452" width="220" height="12" rx="6" fill="#B8ADB6"/>
+</svg>

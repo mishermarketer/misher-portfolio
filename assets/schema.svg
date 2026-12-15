@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Menlo, Consolas, monospace">
+  <rect width="800" height="500" fill="#F2C766"/>
+  <rect x="110" y="50" width="580" height="400" rx="22" fill="#1B181D"/>
+  <g fill="#FF8552"><circle cx="146" cy="84" r="8"/></g><circle cx="172" cy="84" r="8" fill="#D3AED3"/><circle cx="198" cy="84" r="8" fill="#F2C766"/>
+  <g font-size="19">
+    <text x="146" y="140" fill="#B8ADB6">{</text>
+    <text x="170" y="174"><tspan fill="#D3AED3">"@type"</tspan><tspan fill="#B8ADB6">: </tspan><tspan fill="#FF8552">"FAQPage"</tspan><tspan fill="#B8ADB6">,</tspan></text>
+    <text x="170" y="208"><tspan fill="#D3AED3">"mainEntity"</tspan><tspan fill="#B8ADB6">: [{</tspan></text>
+    <text x="196" y="242"><tspan fill="#D3AED3">"@type"</tspan><tspan fill="#B8ADB6">: </tspan><tspan fill="#FF8552">"Question"</tspan><tspan fill="#B8ADB6">,</tspan></text>
+    <text x="196" y="276"><tspan fill="#D3AED3">"name"</tspan><tspan fill="#B8ADB6">: </tspan><tspan fill="#F2C766">"What is schema?"</tspan></text>
+    <text x="170" y="310" fill="#B8ADB6">}]</text>
+    <text x="146" y="344" fill="#B8ADB6">}</text>
+  </g>
+  <rect x="470" y="370" width="190" height="50" rx="25" fill="#FF8552"/><text x="565" y="401" fill="#2A0A1C" font-size="16" font-weight="700" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Valid ✓</text>
+</svg>

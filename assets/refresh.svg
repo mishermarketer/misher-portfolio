@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#860E4E"/>
+  <rect x="70" y="80" width="290" height="360" rx="20" fill="#302B33"/>
+  <text x="100" y="124" fill="#B8ADB6" font-size="13" font-weight="700">2023 · PAGE 4</text>
+  <g fill="#B8ADB6" opacity=".6"><rect x="100" y="146" width="230" height="14" rx="7"/><rect x="100" y="176" width="200" height="10" rx="5"/><rect x="100" y="196" width="220" height="10" rx="5"/><rect x="100" y="216" width="180" height="10" rx="5"/><rect x="100" y="256" width="230" height="90" rx="10"/></g>
+  <path d="M385 260h60" stroke="#FF8552" stroke-width="10" stroke-linecap="round"/><path d="M430 238l24 22-24 22" fill="none" stroke="#FF8552" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="470" y="60" width="270" height="400" rx="20" fill="#FFFFFF"/>
+  <rect x="496" y="84" width="120" height="26" rx="13" fill="#F2C766"/><text x="556" y="102" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">UPDATED 2026</text>
+  <g fill="#2A0A1C"><rect x="496" y="128" width="210" height="16" rx="8"/></g>
+  <g fill="#B8ADB6"><rect x="496" y="160" width="200" height="10" rx="5"/><rect x="496" y="180" width="180" height="10" rx="5"/></g>
+  <rect x="496" y="206" width="218" height="100" rx="12" fill="#D3AED3"/>
+  <g fill="#B8ADB6"><rect x="496" y="324" width="210" height="10" rx="5"/><rect x="496" y="344" width="170" height="10" rx="5"/></g>
+  <rect x="496" y="380" width="218" height="54" rx="12" fill="#1B181D"/><text x="520" y="413" fill="#FF8552" font-size="16" font-weight="700">Page 1 · #3</text>
+</svg>

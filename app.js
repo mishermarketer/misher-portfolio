@@ -36,6 +36,8 @@
     link: '<rect x="1.5" y="8" width="12" height="8" rx="4" fill="none" stroke="' + O + '" stroke-width="3"/><rect x="10.5" y="8" width="12" height="8" rx="4" fill="none" stroke="' + A + '" stroke-width="3"/>',
     doc: '<path d="M5 2h10l5 5v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="' + O + '"/><path d="M15 2v5h5z" fill="' + A + '"/><path d="M7 12h9M7 16h6" stroke="' + A + '" stroke-width="2.2" stroke-linecap="round"/>' + shine("M6 5h4"),
     target: '<circle cx="12" cy="12" r="10" fill="' + O + '"/><circle cx="12" cy="12" r="6" fill="#F4EEF2"/><circle cx="12" cy="12" r="3" fill="' + A + '"/>' + shine("M5.4 9.6a7 7 0 0 1 4-4.2"),
+    x: '<circle cx="12" cy="12" r="10" fill="' + O + '"/><path d="M8 7.5l8 9M16 7.5l-8 9" stroke="' + A + '" stroke-width="2.6" stroke-linecap="round"/>' + shine("M5.4 9.6a7 7 0 0 1 4-4.2"),
+    linkedin: '<rect x="2" y="2" width="20" height="20" rx="6" fill="' + O + '"/><circle cx="7.5" cy="7.6" r="1.8" fill="' + A + '"/><path d="M7.5 11v6M11.5 17v-6M11.5 13.6a2.8 2.8 0 0 1 5.5 0V17" fill="none" stroke="' + A + '" stroke-width="2.4" stroke-linecap="round"/>' + shine("M5 4.6h3"),
     code: '<rect x="2" y="4" width="20" height="16" rx="5" fill="' + O + '"/><path d="M9 9l-3 3 3 3M15 9l3 3-3 3" fill="none" stroke="' + A + '" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>' + shine("M5 6.6h4")
   };
 
@@ -154,6 +156,9 @@
         if (match) shown++;
       });
       if (empty) empty.hidden = shown !== 0;
+      document.querySelectorAll("[data-section]").forEach(function (sec) {
+        sec.hidden = !sec.querySelector("[data-cat]:not([hidden])") && !sec.matches("[data-cat]:not([hidden])");
+      });
     });
   }
 
@@ -184,6 +189,58 @@
       if (note) note.textContent = "Thanks! Hook this form up to your newsletter tool to collect sign-ups.";
     });
   }
+
+
+  /* ---------- Today's date (Resources masthead) ---------- */
+  document.querySelectorAll("[data-today]").forEach(function (el) {
+    el.textContent = new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  });
+
+  /* ---------- Article: contents highlight + reading progress ---------- */
+  var toc = document.querySelector("[data-toc]");
+  if (toc) {
+    var links = Array.prototype.slice.call(toc.querySelectorAll("a[href^='#']"));
+    var targets = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+    var bar = toc.querySelector("[data-progress]");
+    var article = document.querySelector(".article");
+    var onScroll = function () {
+      var current = 0;
+      targets.forEach(function (t, i) { if (t && t.getBoundingClientRect().top < 140) current = i; });
+      links.forEach(function (a, i) { a.classList.toggle("active", i === current); });
+      if (bar && article) {
+        var r = article.getBoundingClientRect();
+        var p = Math.min(1, Math.max(0, (window.innerHeight * 0.4 - r.top) / r.height));
+        bar.style.width = (p * 100).toFixed(1) + "%";
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* ---------- Copy buttons on template cards ---------- */
+  document.querySelectorAll("[data-copy]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var text = btn.closest(".template-card").querySelector("[data-copy-text]").textContent;
+      var label = btn.lastChild;
+      var done = function () { label.textContent = "Copied"; setTimeout(function () { label.textContent = "Copy"; }, 1600); };
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, done); else done();
+    });
+  });
+
+  /* ---------- Share buttons ---------- */
+  document.querySelectorAll("[data-share]").forEach(function (el) {
+    var url = encodeURIComponent(location.href), title = encodeURIComponent(document.title);
+    var kind = el.getAttribute("data-share");
+    if (kind === "x") el.href = "https://twitter.com/intent/tweet?url=" + url + "&text=" + title;
+    if (kind === "linkedin") el.href = "https://www.linkedin.com/sharing/share-offsite/?url=" + url;
+    if (kind === "email") el.href = "mailto:?subject=" + title + "&body=" + url;
+    if (kind === "x" || kind === "linkedin") { el.target = "_blank"; el.rel = "noopener"; }
+    if (kind === "copy") el.addEventListener("click", function () {
+      var note = document.querySelector("[data-share-note]");
+      var done = function () { if (note) note.textContent = "Link copied."; };
+      if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(done, done); else done();
+    });
+  });
 
   // Year in footer
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
