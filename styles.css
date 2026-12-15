@@ -665,9 +665,9 @@ img.portrait { width: 100%; height: auto; object-fit: cover; }
   .page-head, .cs-hero { padding: 22px; }
   .work-grid .project.featured h2 { font-size: 32px; }
 }
-.wrap.wide .tools { grid-template-columns: repeat(8, 1fr); }
-@media (max-width: 1100px) { .wrap.wide .tools { grid-template-columns: repeat(4, 1fr); } }
-@media (max-width: 560px) { .wrap.wide .tools { grid-template-columns: repeat(2, 1fr); } }
+.wrap.wide .tools { grid-template-columns: repeat(9, 1fr); }
+@media (max-width: 1100px) { .wrap.wide .tools { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 560px) { .wrap.wide .tools { grid-template-columns: repeat(3, 1fr); } }
 .wrap.wide .gallery { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
 .wrap.wide .gallery .thumb { aspect-ratio: 16 / 9; }
 
@@ -731,3 +731,7 @@ img.portrait { width: 100%; height: auto; object-fit: cover; }
 
 /* About photo: keep the face in frame when the box is short */
 .about-intro img.portrait { object-position: center 18%; }
+
+/* Toolkit: real tool logos inside the glossy tile */
+a.tool { color: inherit; text-decoration: none; }
+.ico.logo img { position: relative; width: 30px; height: 30px; object-fit: contain; z-index: 1; }
