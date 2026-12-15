@@ -78,6 +78,10 @@
       (current ? ' aria-current="page"' : "") + ">" + iconSVG(n[0]) + "</a>"
     );
   }).join("");
+  // Brand mark at the start of the nav
+  nav.insertAdjacentHTML("afterbegin",
+    '<a class="nav-brand" href="index.html" data-label="Ava Moreno" aria-label="Ava Moreno, home">' +
+    '<img src="assets/logo-spider.svg" alt="" width="32" height="32"></a><span class="nav-sep" aria-hidden="true"></span>');
   document.body.insertBefore(nav, document.body.firstChild);
 
   /* ---------- Motion (skipped for reduced motion / touch) ---------- */
