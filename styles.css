@@ -601,3 +601,90 @@ img.portrait { width: 100%; height: auto; object-fit: cover; }
 }
 .newsletter { flex-direction: row; align-items: stretch; }
 .newsletter label { min-width: 0; }
+
+/* ============ Full-width page layouts ============ */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+.grid-2.wide-left { grid-template-columns: 1.4fr 1fr; }
+
+/* Work */
+.page-head { display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: end; padding: 32px; }
+.page-head h1 { font-size: clamp(48px, 7vw, 88px); line-height: .95; margin-bottom: 12px; }
+.page-head p.muted { max-width: 480px; margin: 0; }
+.head-stats { display: grid; grid-template-columns: repeat(3, minmax(130px, 1fr)); gap: 10px; }
+.head-stats .stat b { font-size: 38px; }
+.work-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.work-grid .project.featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.5fr 1fr; gap: 12px; align-items: center; }
+.work-grid .project.featured .thumb { aspect-ratio: 16 / 9; }
+.work-grid .project.featured .project-meta { padding: 20px 20px 20px 12px; align-items: flex-end; }
+.work-grid .project.featured h2 { font-size: 44px; line-height: 1; margin-bottom: 8px; }
+
+/* About */
+.about-intro { display: grid; grid-template-columns: minmax(240px, 360px) 1fr; gap: 16px; align-items: stretch; padding: 16px; }
+.about-intro .portrait { margin: 0; height: 100%; aspect-ratio: auto; max-height: 460px; }
+.about-intro .inset { display: flex; flex-direction: column; justify-content: center; padding: 32px; }
+.about-intro .inset > p:first-of-type + p { font-size: 34px !important; }
+.steps-4 { display: grid; grid-template-columns: repeat(4, 1fr); }
+.steps-4 .step { flex-direction: column; }
+.skills-2 { grid-template-columns: 1fr 1fr; }
+.tools { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+
+/* Contact */
+.contact-grid { grid-template-columns: 1.1fr 1fr; }
+
+/* Case studies */
+.cs-hero { display: grid; grid-template-columns: 1fr 1.1fr; gap: 28px; align-items: center; padding: 28px; }
+.cs-hero h1 { font-size: clamp(44px, 5vw, 64px); }
+.cs-cover { aspect-ratio: 16 / 11; border-radius: 18px; }
+.wrap.wide .gallery { grid-template-columns: repeat(3, 1fr); }
+
+@media (max-width: 960px) {
+  .grid-2, .grid-2.wide-left, .contact-grid { grid-template-columns: 1fr; }
+  .page-head { grid-template-columns: 1fr; align-items: start; }
+  .steps-4 { grid-template-columns: 1fr 1fr; }
+  .cs-hero { grid-template-columns: 1fr; }
+  .cs-cover { order: -1; }
+  .work-grid .project.featured { grid-template-columns: 1fr; }
+  .work-grid .project.featured .project-meta { padding: 18px 8px 6px; }
+  .wrap.wide .gallery { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 680px) {
+  .work-grid, .steps-4, .skills-2, .head-stats, .wrap.wide .gallery { grid-template-columns: 1fr; }
+  .head-stats { grid-template-columns: repeat(3, 1fr); }
+  .head-stats .stat { padding: 14px; } .head-stats .stat b { font-size: 26px; }
+  .about-intro { grid-template-columns: 1fr; }
+  .about-intro .portrait { max-height: 360px; }
+  .about-intro .inset { padding: 22px; }
+  .about-intro .inset > p:first-of-type + p { font-size: 26px !important; }
+  .page-head, .cs-hero { padding: 22px; }
+  .work-grid .project.featured h2 { font-size: 32px; }
+}
+.wrap.wide .tools { grid-template-columns: repeat(8, 1fr); }
+@media (max-width: 1100px) { .wrap.wide .tools { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 560px) { .wrap.wide .tools { grid-template-columns: repeat(2, 1fr); } }
+.wrap.wide .gallery { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.wrap.wide .gallery .thumb { aspect-ratio: 16 / 9; }
+
+/* ============ No dead space: side-by-side cards share one height ============ */
+.grid-2, .grid-2.wide-left, .contact-grid, .mag-cols { align-items: stretch; }
+.grid-2 > .card, .mag-cols > .card, .mag-cols > .col-stack > .card { display: flex; flex-direction: column; }
+/* About: skills fill the card beside Experience */
+.grid-2 .skills-2 { flex: 1; grid-auto-rows: 1fr; }
+/* Case studies: challenge text box and bars spread to the card's height */
+.grid-2 > .card > .inset { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.grid-2 > .card > .bars { flex: 1; justify-content: space-evenly; }
+.grid-2 > .card > .steps { flex: 1; }
+.grid-2 > .card > .steps .step { flex: 1; }
+/* Contact: FAQ card ends with availability, pinned to the bottom */
+.faq-foot { margin-top: auto; padding-top: 22px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 14px; }
+.reply-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.contact-grid form { flex: 1; }
+.contact-grid form label:has(textarea) { flex: 1; }
+.contact-grid form textarea { flex: 1; }
+/* Resources: columns share a height; their contents stretch to fill it */
+.mag-cols > .col-stack { height: 100%; }
+.mag-cols > .col-stack > .promo { flex: 1; }
+.mag-cols > .col-stack > .promo .btn { margin-top: auto; }
+.mag-cols > .col .promo-art { flex: 1 1 auto; min-height: 180px; aspect-ratio: auto; }
+.mag-cols > .col .promo-art .art { position: absolute; inset: 0; }
+.mag-cols > .col { justify-content: space-between; }
+@media (max-width: 680px) { .reply-facts { grid-template-columns: 1fr; } }

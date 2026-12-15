@@ -117,24 +117,23 @@ for i, p in enumerate(projects):
     services = "".join(f'<span class="tag-pill">{e(s)}</span>' for s in p["services"])
     tools = "".join(f'<span class="tag-pill">{e(s)}</span>' for s in p["tools"])
     body = f"""
-<main class="wrap">
+<main class="wrap wide">
   <a class="btn ghost hover-lift reveal" href="work.html" style="align-self: flex-start"><span class="ico sm" data-icon="back"></span>All work</a>
 
-  <header class="card cs-head reveal">
-    <p class="eyebrow" style="margin: 0">Case study · {e(p["year"])}</p>
-    <h1>{e(p["title"])}</h1>
-    <p class="lede">{e(p["tagline"])}</p>
-    <div class="facts">
-      <div class="fact"><span>Client</span><strong>{e(p["client"])}</strong></div>
-      <div class="fact"><span>Role</span><strong>{e(p["role"])}</strong></div>
-      <div class="fact"><span>Timeline</span><strong>{e(p["length"])}</strong></div>
+  <header class="card cs-hero reveal" data-no-tilt>
+    <div class="cs-head">
+      <p class="eyebrow" style="margin: 0">Case study · {e(p["year"])}</p>
+      <h1>{e(p["title"])}</h1>
+      <p class="lede">{e(p["tagline"])}</p>
+      <div class="facts">
+        <div class="fact"><span>Client</span><strong>{e(p["client"])}</strong></div>
+        <div class="fact"><span>Role</span><strong>{e(p["role"])}</strong></div>
+        <div class="fact"><span>Timeline</span><strong>{e(p["length"])}</strong></div>
+      </div>
+      <div class="tags-row">{services}</div>
     </div>
-    <div class="tags-row">{services}</div>
+    <div class="thumb cs-cover"><img class="art" src="{p["cover"]}" alt="{e(p["cover_alt"])}"></div>
   </header>
-
-  <div class="card reveal" style="padding: 14px" data-no-tilt>
-    <div class="thumb" style="aspect-ratio: 16 / 10"><img class="art" src="{p["cover"]}" alt="{e(p["cover_alt"])}"></div>
-  </div>
 
   <section class="card reveal">
     <p class="eyebrow">Results</p>
@@ -143,29 +142,33 @@ for i, p in enumerate(projects):
     </div>
   </section>
 
-  <section class="card reveal">
-    <p class="eyebrow">Overview</p>
-    <p style="font-family: var(--serif); font-size: 24px; line-height: 1.35">{e(p["overview"])}</p>
-  </section>
+  <div class="grid-2 wide-left">
+    <section class="card reveal">
+      <p class="eyebrow">Overview</p>
+      <p style="font-family: var(--serif); font-size: 26px; line-height: 1.35">{e(p["overview"])}</p>
+    </section>
 
-  <section class="card reveal">
-    <p class="eyebrow">The challenge</p>
-    <div class="inset"><p class="muted">{e(p["challenge"])}</p></div>
-  </section>
+    <section class="card reveal">
+      <p class="eyebrow">The challenge</p>
+      <div class="inset"><p class="muted">{e(p["challenge"])}</p></div>
+    </section>
+  </div>
 
-  <section class="card reveal">
-    <p class="eyebrow">Approach</p>
-    <div class="steps">
+  <div class="grid-2">
+    <section class="card reveal">
+      <p class="eyebrow">Approach</p>
+      <div class="steps">
 {steps}
-    </div>
-  </section>
+      </div>
+    </section>
 
-  <section class="card reveal">
-    <p class="eyebrow">Before &amp; after</p>
-    <div class="bars">
+    <section class="card reveal">
+      <p class="eyebrow">Before &amp; after</p>
+      <div class="bars">
 {bars}
-    </div>
-  </section>
+      </div>
+    </section>
+  </div>
 
   <section class="card reveal" data-no-tilt>
     <p class="eyebrow">Inside the project</p>
