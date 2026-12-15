@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is a title tag? How to write one that gets clicks</title>
+<meta name="description" content="What is a title tag, where does it show up, and why does Google rewrite so many? A plain guide with formulas, a checklist and the fixes that matter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "What is a title tag? How to write one that earns the click", "description": "What is a title tag, where does it show up, and why does Google rewrite so many? A plain guide with formulas, a checklist and the fixes that matter.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "image": "assets/brief.svg", "author": {"@type": "Person", "name": "Zahida Misher", "url": "about.html"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "index.html"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "resources.html"}, {"@type": "ListItem", "position": 3, "name": "What is a title tag? How to write one that earns the click"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should the title tag and the H1 be the same?", "acceptedAnswer": {"@type": "Answer", "text": "They should make the same promise, but they don't need identical wording. Google's documentation says the main title should be the most prominent text on the page, such as the first visible H1. If the two disagree, Google is more likely to swap your title tag for the H1 in search results."}}, {"@type": "Question", "name": "What happens if a page has no title tag?", "acceptedAnswer": {"@type": "Answer", "text": "Google still shows a title link. It builds one from other sources on the page, such as the main visual heading, H1 elements, the og:title tag or prominent text. You lose control of the wording, and the result is often vague, so every indexable page should have its own title tag."}}, {"@type": "Question", "name": "Can two pages have the same title tag?", "acceptedAnswer": {"@type": "Answer", "text": "They can, but they shouldn't. Google asks for distinct, descriptive title text on every page and names near-identical titles, which it calls micro-boilerplate, as a reason it rewrites them. Duplicate titles also make it harder for searchers to tell your pages apart in results and in their browser tabs."}}, {"@type": "Question", "name": "Should I put my brand name in the title tag?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, once, if it fits. Google's guidance is to brand titles concisely, at the start or end, separated by a delimiter such as a pipe or hyphen. For most pages, put the brand last so the topic stays visible if Google truncates the title link on a narrow screen."}}, {"@type": "Question", "name": "Do title tags matter for accessibility?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The W3C's WCAG success criterion 2.4.2 is a Level A requirement that every web page has a title describing its topic or purpose. Screen reader users rely on the title to identify a page, so a clear, unique title helps people using assistive technology understand where they are before they read anything else."}}]}]}</script>
+</head>
+<body data-page="post">
+<main class="wrap wide">
+
+  <header class="card post-hero reveal" data-no-tilt>
+    <div class="post-hero-text">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>›</span><a href="resources.html">Resources</a><span>›</span><span aria-current="page">What is a title tag</span></nav>
+      <h1>What is a title tag? How to write one that earns the click</h1>
+      <p class="dek">What is a title tag, where does it show up, and why does Google rewrite so many? A plain guide with formulas, a checklist and the fixes that matter.</p>
+      <div class="byline">
+        <img src="assets/portrait.svg" alt="">
+        <span><strong>Zahida Misher</strong></span>
+        <span class="dot">·</span><span>16 Dec 2026</span>
+        <span class="dot">·</span><span>11 min read</span>
+      </div>
+    </div>
+    <div class="post-hero-art thumb"><img class="art" src="assets/brief.svg" alt=""><span class="label">Guide</span></div>
+  </header>
+
+  <div class="post-layout">
+    <aside class="toc-wrap">
+      <nav class="card toc" aria-label="On this page" data-no-tilt data-toc>
+        <p class="eyebrow">On this page</p>
+        <ol>
+          <li><a href="#what-does-a-title-tag-actually-do">What does a title tag actually do?</a></li>
+          <li><a href="#when-does-google-rewrite-your-title-tag">When does Google rewrite your title tag?</a></li>
+          <li><a href="#how-long-should-a-title-tag-be">How long should a title tag be?</a></li>
+          <li><a href="#how-do-you-write-a-good-title-tag">How do you write a good title tag?</a></li>
+          <li><a href="#how-do-you-check-that-your-title-tags-are-working">How do you check that your title tags are working?</a></li>
+          <li><a href="#the-short-verdict-on-title-tags">The short verdict on title tags</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ol>
+        <div class="toc-progress" aria-hidden="true"><span data-progress></span></div>
+      </nav>
+    </aside>
+
+    <article class="card article reveal" data-no-tilt>
+<p class="lede">When Google changed how it builds the blue headline on search results in 2021, it said the HTML title was still the text it used most of the time. That small line of code is the first thing most searchers read about your page, and you get to write it.</p>
+<p>So, <strong>what is a title tag?</strong> It's the HTML element that names a page. It sits in the page code, shows in the browser tab, and is Google's first choice for the clickable headline in search results. Write it well and more of the people who see your result click it. Write it badly and Google may quietly swap it for something else.</p>
+<p>This guide covers what the tag is, how it differs from the H1 and the meta description, when and why Google rewrites it, how long it should be, and a formula plus checklist for writing one. It's the hub for everything on-page on this site, so each section points to a deeper post where there is one.</p>
+<h2 id="what-does-a-title-tag-actually-do">What does a title tag actually do?</h2>
+<p>A title tag tells browsers, search engines and screen readers what a page is called. It lives in the page's head section, shows in the browser tab, and is the main source Google uses for the clickable headline of your search result.</p>
+<p>That's the whole job: name the page, accurately and briefly, so a person scanning ten results can tell yours is the one they want.</p>
+<h3 id="where-the-title-tag-sits-in-the-code">Where the title tag sits in the code</h3>
+<p>The <strong>html title tag</strong> is a pair of <code>&lt;title&gt;</code> tags inside the <code>&lt;head&gt;</code> of the page. Here is the smallest working example:</p>
+<pre><code class="language-html">&lt;head&gt;
+  &lt;title&gt;Title tag guide: what it is and how to write one | Search Notes&lt;/title&gt;
+&lt;/head&gt;
+</code></pre>
+<p>A few rules make the <strong>title tag in html</strong> different from other elements. There can be only one per page, it must sit in the head, and it holds plain text only, so any formatting tags you put inside it show up as literal characters. Most content management systems write this line for you from a "SEO title" or "page title" field, which is why many site owners never see it.</p>
+<p>That field is also why people search <strong>what is SEO title</strong> as if it were a different thing. It isn't. "SEO title" is the label many CMS settings and SEO plugins put on the field that fills the title tag. Same text, different name.</p>
+<h3 id="where-people-see-it">Where people see it</h3>
+<p>The same short line turns up in several places:</p>
+<ul>
+<li><strong>Search results.</strong> Google calls the clickable headline a "title link," and the title tag is its first source.</li>
+<li><strong>Browser tabs.</strong> With 20 tabs open, the title is how someone finds yours again.</li>
+<li><strong>Screen readers.</strong> People using assistive technology rely on the title to know which page they're on.</li>
+</ul>
+<h3 id="title-tag-vs-h1-vs-meta-description">Title tag vs H1 vs meta description</h3>
+<p>These three get mixed up all the time, so here they are side by side.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Title tag</th>
+<th>H1</th>
+<th>Meta description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where it lives</td>
+<td><code>&lt;head&gt;</code>, inside <code>&lt;title&gt;</code></td>
+<td>Page body, the main heading</td>
+<td><code>&lt;head&gt;</code>, inside <code>&lt;meta name="description"&gt;</code></td>
+</tr>
+<tr>
+<td>Who sees it</td>
+<td>Searchers, browser tab, screen readers</td>
+<td>Visitors on the page</td>
+<td>Searchers, as the snippet under the title (sometimes)</td>
+</tr>
+<tr>
+<td>Main job</td>
+<td>Win the click from the results page</td>
+<td>Confirm to the visitor they landed in the right place</td>
+<td>Add context that supports the click</td>
+</tr>
+<tr>
+<td>How many per page</td>
+<td>One</td>
+<td>One is cleanest</td>
+<td>One</td>
+</tr>
+<tr>
+<td>Does Google rewrite it?</td>
+<td>Sometimes</td>
+<td>No, it's your page content</td>
+<td>Often</td>
+</tr>
+</tbody>
+</table></div>
+<p>The title and the H1 should say the same thing, but they don't have to match word for word. The title is written for a results page full of competitors. The H1 is written for someone who already clicked.</p>
+<p class="post-cta"><a class="btn" href="contact.html"><span>Get your titles audited</span></a></p>
+<h2 id="when-does-google-rewrite-your-title-tag">When does Google rewrite your title tag?</h2>
+<p>Google rewrites a title when it thinks the tag doesn't describe the page well. Its own documentation lists the usual causes: half-empty titles, outdated dates, inaccurate text, near-identical titles across pages, and a page with no clear main heading.</p>
+<p>Before 2021, titles in results could change depending on what someone searched. Google's <a href="https://developers.google.com/search/blog/2021/08/update-to-generating-page-titles" target="_blank" rel="noopener">August 2021 announcement</a> ended most of that and said its new system leans on visible text like the main headline. The same post also said the HTML title is still used "more than 80% of the time." So the tag you write matters, but it isn't guaranteed.</p>
+<h3 id="where-google-looks-for-a-title">Where Google looks for a title</h3>
+<p>Google's <a href="https://developers.google.com/search/docs/appearance/title-link" target="_blank" rel="noopener">title link documentation</a> lists the sources it can pull from:</p>
+<ol>
+<li>The text inside the <code>&lt;title&gt;</code> element</li>
+<li>The main visual title on the page</li>
+<li>Heading elements such as the <code>&lt;h1&gt;</code></li>
+<li>The <code>og:title</code> meta tag</li>
+<li>Other large, prominent text on the page</li>
+<li>Anchor text on the page and in links pointing to it</li>
+<li><code>WebSite</code> structured data (for the site name)</li>
+</ol>
+<p>If your title tag disagrees with everything else on the page, Google has plenty of other text to choose from.</p>
+<h3 id="why-google-replaces-titles-and-the-fix-for-each">Why Google replaces titles, and the fix for each</h3>
+<p>This table maps each cause in Google's documentation to what I'd change first.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Problem Google names</th>
+<th>What it looks like</th>
+<th>The fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Half-empty title</td>
+<td><code>\| Acme Plumbing</code> with no page name</td>
+<td>Put the page topic first, brand last</td>
+</tr>
+<tr>
+<td>Obsolete date</td>
+<td>"Best CRMs 2024" on a page updated this year</td>
+<td>Update the year in the title and the H1 together, or drop it</td>
+</tr>
+<tr>
+<td>Inaccurate title</td>
+<td>The title promises a template the page doesn't have</td>
+<td>Rewrite the title to match what the page delivers</td>
+</tr>
+<tr>
+<td>Micro-boilerplate</td>
+<td>40 location pages titled "Plumber in [City] | Acme" that differ by one word</td>
+<td>Add a detail that is unique to each page</td>
+</tr>
+<tr>
+<td>No clear main title</td>
+<td>Three headings the same size at the top</td>
+<td>Make one H1 the most prominent text</td>
+</tr>
+<tr>
+<td>Language mismatch</td>
+<td>An English title on a Spanish page</td>
+<td>Write the title in the page's language</td>
+</tr>
+<tr>
+<td>Repeated site name</td>
+<td>"Acme | Plumbing tips | Acme"</td>
+<td>Use the brand once, at the start or end</td>
+</tr>
+</tbody>
+</table></div>
+<p>You can see a rewrite by searching your own URL and comparing the result to your code. If the result shows your H1 instead of your title, the two are probably saying different things.</p>
+<h2 id="how-long-should-a-title-tag-be">How long should a title tag be?</h2>
+<p>There is no character limit in the HTML spec or in Google's rules. Google says plainly there's no limit on how long a title element can be, but it truncates title links "as needed, typically to fit the device width."</p>
+<p>In practice, that means the end of a long title may never be seen. MDN's reference on the title element notes that results typically show about the first 55 to 60 characters, which is a sensible working target. I'd treat it as a target for the part that has to be read, not a hard ceiling:</p>
+<ul>
+<li><strong>Front-load the topic.</strong> The words that decide the click go in the first 50 or so characters.</li>
+<li><strong>Put the brand last.</strong> If the end gets cut, losing "| Brand" costs less than losing the subject.</li>
+<li><strong>Don't trim for the sake of it.</strong> A 65-character title that reads well beats a 50-character one that drops the qualifier searchers want ("free," "template," "2027," "for beginners").</li>
+</ul>
+<p>The question of exact length gets its own post later in this cluster, with examples cut at different widths.</p>
+<h2 id="how-do-you-write-a-good-title-tag">How do you write a good title tag?</h2>
+<p>Start with the search, not the page. A good title answers the query in the searcher's own words, adds the one detail that makes yours the better pick, and ends with the brand if there's room.</p>
+<p>Here's the process I'd use for any page, new or old.</p>
+<ol>
+<li><strong>Find the main query.</strong> Pick the one keyword the page is meant to rank for. If you haven't done that yet, the <a href="keyword-research-checklist.html">keyword research checklist</a> walks through it.</li>
+<li><strong>Search it and read the top ten titles.</strong> Note the words every result uses. Those are the terms Google and searchers expect.</li>
+<li><strong>Find the gap.</strong> Look for what none of them offer: a number, a template, a year, a specific audience, a faster answer.</li>
+<li><strong>Write the title with the keyword near the start.</strong> Say what the page is in plain language.</li>
+<li><strong>Add the hook.</strong> One qualifier from step 3, not three.</li>
+<li><strong>Add the brand at the end</strong> with a pipe or dash, if it fits.</li>
+<li><strong>Check it against the H1.</strong> Same promise, different phrasing is fine.</li>
+<li><strong>Read it out loud.</strong> If it sounds like a list of keywords, rewrite it.</li>
+</ol>
+<h3 id="title-formulas-by-page-type">Title formulas by page type</h3>
+<p>These are starting points. Swap in your own words.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Page type</th>
+<th>Formula</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blog post (how-to)</td>
+<td>How to [task]: [benefit or format]</td>
+<td>How to fix a leaking tap: 6 steps, no plumber</td>
+</tr>
+<tr>
+<td>Blog post (definition)</td>
+<td>What is [topic]? [What the reader gets]</td>
+<td>What is a title tag? How to write one that earns the click</td>
+</tr>
+<tr>
+<td>List or roundup</td>
+<td>[Number] best [things] for [audience]</td>
+<td>9 best CRMs for small agencies</td>
+</tr>
+<tr>
+<td>Template</td>
+<td>[Thing] template: free [format] with examples</td>
+<td>SEO report template: free Google Sheet with examples</td>
+</tr>
+<tr>
+<td>Product page</td>
+<td>[Product name], [key attribute] | [Brand]</td>
+<td>Merino crew sock, cushioned | Acme</td>
+</tr>
+<tr>
+<td>Category page</td>
+<td>[Category] for [use] | [Brand]</td>
+<td>Trail running shoes for wide feet | Acme</td>
+</tr>
+<tr>
+<td>Local service</td>
+<td>[Service] in [City] | [Business name]</td>
+<td>Emergency plumber in Austin | Acme Plumbing</td>
+</tr>
+<tr>
+<td>Home page</td>
+<td>[Brand]: [what you do, for whom]</td>
+<td>Acme: plumbing repairs for Austin homes</td>
+</tr>
+</tbody>
+</table></div>
+<p>For blog posts, the title is only one step. The full process for writing the post around it is in <a href="how-to-write-a-blog-post.html">how to write a blog post that ranks</a>.</p>
+<h3 id="title-tag-checklist">Title tag checklist</h3>
+<p>Run every new page through this before it goes live.</p>
+<ul class="checklist">
+<li>The page has exactly one <code>&lt;title&gt;</code> in the <code>&lt;head&gt;</code></li>
+<li>The main keyword appears once, near the start</li>
+<li>The title describes what's on the page, honestly</li>
+<li>The first 50 to 60 characters make sense on their own</li>
+<li>No other page on the site has the same title</li>
+<li>The brand appears once, at the start or end</li>
+<li>The title and the H1 make the same promise</li>
+<li>No year that will go stale before you update the page</li>
+<li>It's written in the same language as the page</li>
+</ul>
+<h3 id="mistakes-id-fix-first-on-an-existing-site">Mistakes I'd fix first on an existing site</h3>
+<p>If you're cleaning up a site rather than writing new pages, these are the problems worth fixing first, in order:</p>
+<ol>
+<li><strong>Missing or default titles.</strong> "Home," "Untitled" or "Products" tell nobody anything. Google also lists vague titles like "Home" as something to avoid.</li>
+<li><strong>Duplicates.</strong> Template-driven sites often give dozens of pages the same title. Google asks for distinct title text on each page.</li>
+<li><strong>Keyword stuffing.</strong> "Plumber Austin, Austin Plumber, Best Plumber Austin TX" reads as spam to people and to Google.</li>
+<li><strong>Stale years.</strong> A title that says last year signals an old page, even if you updated it.</li>
+</ol>
+<p>Most of these show up in a basic crawl or a site audit, which is why title tags are usually one of the first things I check when I'm <a href="how-to-do-seo-yourself.html">doing SEO for a small site without an agency</a>.</p>
+<h2 id="how-do-you-check-that-your-title-tags-are-working">How do you check that your title tags are working?</h2>
+<p>Search Console tells you. Open the Performance report, filter to a page, and watch its click-through rate before and after you change the title. If impressions hold steady and clicks rise, the new title is doing its job.</p>
+<p>Google's <a href="https://support.google.com/webmasters/answer/7576553" target="_blank" rel="noopener">Performance report help page</a> defines CTR as "the click count divided by the impression count." Here's the routine:</p>
+<ol>
+<li>In Search Console, open <strong>Performance</strong> &gt; <strong>Search results</strong>.</li>
+<li>Click the <strong>Average CTR</strong> and <strong>Average position</strong> cards so they show on the chart.</li>
+<li>Add a <strong>Page</strong> filter with the URL you changed.</li>
+<li>Set the date range to compare the weeks before and after the change.</li>
+<li>Open the <strong>Queries</strong> tab to see which searches the page shows for.</li>
+</ol>
+<p>Two cautions. Give it a few weeks, because CTR moves with position, and position moves on its own. And change one thing at a time, or you won't know what worked.</p>
+<p>There's a second reason to care beyond clicks. The W3C's accessibility guidelines include <a href="https://www.w3.org/WAI/WCAG22/Understanding/page-titled.html" target="_blank" rel="noopener">Success Criterion 2.4.2, Page Titled</a>, a Level A requirement that pages "have titles that describe topic or purpose." A clear title helps screen reader users the same way it helps searchers. <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/title" target="_blank" rel="noopener">MDN's title element reference</a> recommends putting the page's main purpose first and the site name after it, which matches what works in search.</p>
+<h2 id="the-short-verdict-on-title-tags">The short verdict on title tags</h2>
+<p>So, what is a title tag in one line: the name you give a page, used by browsers, screen readers and Google's results. Write it for the person scanning the results page, keep the subject in the first 50 or so characters, and make it agree with your H1 so Google has no reason to replace it.</p>
+<p class="post-cta"><a class="btn" href="contact.html"><span>Book an SEO audit</span></a></p>
+<p>Next, see how title tags fit into the rest of the page in <a href="how-to-write-a-blog-post.html">how to write a blog post that ranks</a>, or step back to the <a href="content-strategy.html">content strategy guide</a> to plan which pages need titles first.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq">
+<details><summary>Should the title tag and the H1 be the same?<span class="plus">+</span></summary><p>They should make the same promise, but they don't need identical wording. Google's documentation says the main title should be the most prominent text on the page, such as the first visible H1. If the two disagree, Google is more likely to swap your title tag for the H1 in search results.</p></details>
+<details><summary>What happens if a page has no title tag?<span class="plus">+</span></summary><p>Google still shows a title link. It builds one from other sources on the page, such as the main visual heading, H1 elements, the og:title tag or prominent text. You lose control of the wording, and the result is often vague, so every indexable page should have its own title tag.</p></details>
+<details><summary>Can two pages have the same title tag?<span class="plus">+</span></summary><p>They can, but they shouldn't. Google asks for distinct, descriptive title text on every page and names near-identical titles, which it calls micro-boilerplate, as a reason it rewrites them. Duplicate titles also make it harder for searchers to tell your pages apart in results and in their browser tabs.</p></details>
+<details><summary>Should I put my brand name in the title tag?<span class="plus">+</span></summary><p>Yes, once, if it fits. Google's guidance is to brand titles concisely, at the start or end, separated by a delimiter such as a pipe or hyphen. For most pages, put the brand last so the topic stays visible if Google truncates the title link on a narrow screen.</p></details>
+<details><summary>Do title tags matter for accessibility?<span class="plus">+</span></summary><p>Yes. The W3C's WCAG success criterion 2.4.2 is a Level A requirement that every web page has a title describing its topic or purpose. Screen reader users rely on the title to identify a page, so a clear, unique title helps people using assistive technology understand where they are before they read anything else.</p></details>
+</div>
+
+      <div class="author-card">
+        <img src="assets/portrait.svg" alt="">
+        <div>
+          <p class="eyebrow" style="margin-bottom: 6px">Written by</p>
+          <h3>Zahida Misher</h3>
+          <p class="muted">SEO Content Manager at ImagineArt. I build topical authority and the content systems that keep it growing.</p>
+          <a class="more" href="about.html">More about Zahida →</a>
+        </div>
+      </div>
+    </article>
+
+    <aside class="side-wrap">
+      <div class="card side reveal" data-no-tilt>
+        <p class="eyebrow">Share</p>
+        <div class="share">
+          <a class="share-btn" href="#" data-share="x" aria-label="Share on X"><span data-icon="x"></span></a>
+          <a class="share-btn" href="#" data-share="linkedin" aria-label="Share on LinkedIn"><span data-icon="linkedin"></span></a>
+          <a class="share-btn" href="#" data-share="email" aria-label="Share by email"><span data-icon="contact"></span></a>
+          <button class="share-btn" type="button" data-share="copy" aria-label="Copy link"><span data-icon="link"></span></button>
+        </div>
+        <p class="form-note" data-share-note aria-live="polite"></p>
+      </div>
+      <div class="card side promo reveal" data-no-tilt>
+        <div class="promo-tiles"><span class="ico" data-icon="search"></span><span class="ico" data-icon="chart"></span><span class="ico" data-icon="doc"></span></div>
+        <h3>Want a hand with this?</h3>
+        <p class="muted">Tell me what you’re working on and I’ll reply with a short, prioritized plan.</p>
+        <a class="btn" href="contact.html"><span>Get in touch</span></a>
+      </div>
+    </aside>
+  </div>
+
+  <section class="card recent reveal" data-no-tilt>
+    <div class="recent-head"><h2>More from Search Notes</h2><a class="btn ghost" href="resources.html"><span data-icon="back"></span><span>All resources</span></a></div>
+    <div class="recent-grid">
+      <a class="img-story top" href="content-strategy.html"><div class="thumb"><img class="art" src="assets/p3-cluster.svg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>14 min read</span></div><h3>Content strategy: a framework, a worked example and a template</h3></a>
+      <a class="img-story top" href="how-to-do-seo-yourself.html"><div class="thumb"><img class="art" src="assets/p1-traffic.svg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>11 min read</span></div><h3>How to do SEO yourself: a step-by-step 90-day plan</h3></a>
+      <a class="img-story top" href="keyword-research-checklist.html"><div class="thumb"><img class="art" src="assets/kw-table.svg" alt=""></div><div class="meta"><span class="cat">Freebie</span><span>9 min read</span></div><h3>The keyword research checklist I&#x27;d use on any new site</h3></a>
+      <a class="img-story top" href="how-to-turn-off-ai-mode.html"><div class="thumb"><img class="art" src="assets/ai-overviews.svg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>8 min read</span></div><h3>How to turn off AI Mode on Google: what works in 2026</h3></a>
+    </div>
+  </section>
+
+  <p class="footer">© <span data-year></span> Zahida Misher</p>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
