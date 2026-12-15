@@ -8,6 +8,10 @@ Resources page so every card links to a real post.
     pip install markdown
     python3 scripts/build_posts.py [path/to/blogs/portfolio-seo]
 
+Each post's cover is assets/covers/<slug>.jpg: an abstract, text-free image
+generated with ImagineArt (Nano Banana Pro, 16:9) in the site's plum, amber
+and lilac palette.
+
 To publish more posts, add their slugs to POSTS (and to a slot in
 RESOURCES_SLOTS if they should appear on the Resources page) and re-run.
 """
@@ -38,14 +42,6 @@ POSTS = [
     "what-is-keyword-difficulty", "ahrefs-review",
 ]
 
-CLUSTER_ART = {
-    "A": "p1-traffic.svg", "B": "kw-table.svg", "C": "brief.svg", "D": "p3-cluster.svg",
-    "E": "writing-map.svg", "F": "schema.svg", "G": "p2-serp.svg", "H": "teardowns-dr.svg",
-    "I": "ai-overviews.svg", "J": "p4-calendar.svg", "K": "p5-audit.svg", "L": "refresh.svg",
-    "M": "toolkit.svg",
-}
-ART_OVERRIDE = {"seo-report-template": "report.svg", "content-audit": "p5-audit.svg",
-                "how-to-write-a-content-brief": "brief.svg"}
 CAT_LABEL = {"guide": "Guide", "tool": "Tool", "note": "Note", "freebie": "Freebie"}
 NOTE_ICON = {"A": "search", "B": "search", "C": "doc", "D": "target", "E": "doc", "F": "tool",
              "G": "chart", "H": "link", "I": "idea", "J": "chart", "K": "target", "L": "note", "M": "tool"}
@@ -99,7 +95,7 @@ def load(slug):
         "slug": slug, "h1": h1, "md": art, "words": words, "mins": max(3, round(words / 230)),
         "title": field("Meta title"), "desc": field("Meta description"),
         "cluster": brief["cluster"][0], "cat": cat,
-        "art": ART_OVERRIDE.get(slug, CLUSTER_ART[brief["cluster"][0]]),
+        "art": f"covers/{slug}.jpg",
     }
 
 
@@ -211,7 +207,7 @@ def write_post(post, posts, live):
         <span class="dot">·</span><span>{post["mins"]} min read</span>
       </div>
     </div>
-    <div class="post-hero-art thumb"><img class="art" src="assets/{post["art"]}" alt=""><span class="label">{label}</span></div>
+    <div class="post-hero-art thumb"><img class="art" src="assets/{post["art"]}" alt=""></div>
   </header>
 
   <div class="post-layout">
@@ -340,7 +336,7 @@ def write_resources(P):
   <!-- Lead row: main story + side story -->
   <section class="mag-lead" data-section>
     <a class="card story lead reveal" {a("content-strategy")}>
-      <div class="thumb"><img class="art" src="assets/{lead["art"]}" alt="Topic cluster map for a content strategy"><span class="label">Editor’s pick</span></div>
+      <div class="thumb"><img class="art" src="assets/{lead["art"]}" alt=""></div>
       <div class="story-body">
         {meta(lead)[:-6]}<span>· {lead["mins"]} min read</span></div>
         <h2>{e("content-strategy")}</h2>
@@ -351,7 +347,7 @@ def write_resources(P):
     </a>
 
     <a class="card story side reveal" {a("what-is-ai-seo")}>
-      <div class="thumb"><img class="art" src="assets/ai-overviews.svg" alt="A search result page with an AI overview citing a site"></div>
+      <div class="thumb"><img class="art" src="assets/{P["what-is-ai-seo"]["art"]}" alt=""></div>
       {meta(P["what-is-ai-seo"])}
       <h3>{e("what-is-ai-seo")}</h3>
       <p class="muted">{first_sentence(P["what-is-ai-seo"])}</p>
@@ -375,8 +371,7 @@ def write_resources(P):
         html += mini(s)
     html += f"""      </div>
       <a class="promo-art" {a("seo-report-template")}>
-        <img class="art" src="assets/report.svg" alt="SEO report template">
-        <span class="label">Free template</span>
+        <img class="art" src="assets/{P["seo-report-template"]["art"]}" alt="">
       </a>
       <div class="mini-grid">
 """
@@ -389,7 +384,7 @@ def write_resources(P):
     <div class="card col reveal" data-no-tilt data-section>
       <h2 class="col-head">Guides &amp; tools</h2>
       <a class="img-story top" {a("ahrefs-vs-semrush")}>
-        <div class="thumb"><img class="art" src="assets/{top["art"]}" alt="SEO toolkit"></div>
+        <div class="thumb"><img class="art" src="assets/{top["art"]}" alt=""></div>
         {meta(top)}
         <h3>{e("ahrefs-vs-semrush")}</h3>
       </a>
@@ -403,7 +398,7 @@ def write_resources(P):
 
     <div class="col-stack">
       <a class="card story reveal" {a("content-audit")}>
-        <div class="thumb"><img class="art" src="assets/{ca["art"]}" alt="Content audit sheet"></div>
+        <div class="thumb"><img class="art" src="assets/{ca["art"]}" alt=""></div>
         {meta(ca)}
         <h3>{e("content-audit")}</h3>
       </a>
@@ -431,7 +426,7 @@ def write_resources(P):
       <span class="i1">This</span><span class="i2">month’s</span><span class="i3">story</span><span class="i4">Dec/26</span>
     </div>
     <a class="issue-main" {a("seo-for-small-business")}>
-      <div class="thumb"><img class="art" src="assets/p1-traffic.svg" alt="Organic traffic chart climbing"></div>
+      <div class="thumb"><img class="art" src="assets/{P["seo-for-small-business"]["art"]}" alt=""></div>
       {meta(P["seo-for-small-business"])[:-6]}<span>· {P["seo-for-small-business"]["mins"]} min read</span></div>
       <h2>{e("seo-for-small-business")}</h2>
       <p class="muted">{first_sentence(P["seo-for-small-business"])}</p>
