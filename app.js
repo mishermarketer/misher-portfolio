@@ -62,7 +62,7 @@
   /* ---------- Nav ---------- */
   var page = document.body.getAttribute("data-page");
   var NAV = [
-    ["home", "index.html", "Home"],
+    ["home", "index.html", "Home", "Ava Moreno"],
     ["work", "work.html", "Work"],
     ["about", "about.html", "About"],
     ["resources", "resources.html", "Resources"],
@@ -74,13 +74,13 @@
   nav.innerHTML = NAV.map(function (n) {
     var current = n[0] === page || (page === "post" && n[0] === "resources") || (page === "project" && n[0] === "work");
     return (
-      '<a href="' + n[1] + '" data-label="' + n[2] + '" aria-label="' + n[2] + '"' +
+      '<a href="' + n[1] + '" data-label="' + (n[3] || n[2]) + '" aria-label="' + n[2] + '"' +
       (current ? ' aria-current="page"' : "") + ">" + iconSVG(n[0]) + "</a>"
     );
   }).join("");
-  // Brand mark at the start of the nav
+  // Spider mark at the start of the nav: a teaser for something not built yet, so it links nowhere
   nav.insertAdjacentHTML("afterbegin",
-    '<a class="nav-brand" href="index.html" data-label="Ava Moreno" aria-label="Ava Moreno, home">' +
+    '<a class="nav-brand" tabindex="0" role="link" aria-disabled="true" data-label="Coming soon" aria-label="Spider, coming soon">' +
     '<img src="assets/logo-spider.svg" alt="" width="32" height="32"></a>');
   document.body.insertBefore(nav, document.body.firstChild);
 
