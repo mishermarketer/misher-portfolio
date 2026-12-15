@@ -271,7 +271,7 @@ def write_post(post, posts, live):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
 """)
@@ -459,7 +459,7 @@ def write_resources(P):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
 """

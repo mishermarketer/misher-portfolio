@@ -134,7 +134,9 @@
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
       });
-    }, { threshold: 0.12 });
+    // Trigger on any overlap, not a share of the element: a long article is
+    // taller than 0.12 / viewport, so a ratio threshold would never fire.
+    }, { threshold: 0, rootMargin: "0px 0px -8% 0px" });
     revealEls.forEach(function (el, i) {
       el.style.transitionDelay = Math.min(i, 4) * 60 + "ms";
       io.observe(el);

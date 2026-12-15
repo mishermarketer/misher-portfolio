@@ -192,7 +192,7 @@ for i, p in enumerate(projects):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
 """

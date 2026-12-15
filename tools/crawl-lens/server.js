@@ -218,7 +218,7 @@ function getBrowser() {
   if (!browserP) {
     const opts = { headless: true };
     if (process.env.CHROME_PATH) opts.executablePath = process.env.CHROME_PATH; else opts.channel = 'chrome';
-    browserP = chromium.launch(opts).catch(e => { browserP = null; throw new Error('Could not start Chrome. Install Google Chrome or set CHROME_PATH. (' + e.message.split('\n')[0] + ')'); });
+    browserP = chromium.launch(opts).then(b => { b.on('disconnected', () => { browserP = null; }); return b; }).catch(e => { browserP = null; throw new Error('Could not start Chrome. Install Google Chrome or set CHROME_PATH. (' + e.message.split('\n')[0] + ')'); });
   }
   return browserP;
 }
@@ -430,7 +430,7 @@ async function crawlInternal(links, robots, selfUrl, emit) {
       if (!rv.allowed) node = { href, status: 0, blocked: true, rule: rv.rule };
       else {
         try {
-          const r = await fetchChain(href, UA_BOT, { maxBytes: 400e3, timeout: 12000 });
+          const r = await fetchChain(href, UA_USER, { maxBytes: 400e3, timeout: 12000 });
           const robotsTxt = (metaRobotsRaw(r.body) + ' ' + (r.headers['x-robots-tag'] || '')).toLowerCase();
           node = {
             href, status: r.status, redirected: r.chain.length > 1, finalUrl: r.finalUrl, ms: r.ms,
@@ -515,13 +515,15 @@ function crawlReport({ main, raw, ren, robots, robotsStatus, sitemap, nodes, pas
 
   if (nodes?.length) {
     const hrefEls = h => visibleLinks.filter(l => l.href === h).map(l => l.id);
-    const broken = nodes.filter(n => n.status >= 400 || n.error);
+    const refused = nodes.filter(n => [401, 403, 429].includes(n.status));
+    const broken = nodes.filter(n => (n.status >= 400 && !refused.includes(n)) || n.error);
     const redir = nodes.filter(n => n.redirected && n.status < 400);
     const blocked = nodes.filter(n => n.blocked);
     const noidx = nodes.filter(n => n.noindex);
-    if (broken.length) add('high', `${broken.length} broken internal link${broken.length > 1 ? 's' : ''}`, broken.map(n => `${n.status || n.error} ${n.href}`).join(' · '), 'Update each link to a live URL, or 301 the dead URL to its replacement.', broken.flatMap(n => hrefEls(n.href)));
-    else pass(`${nodes.length} internal links checked, none broken`);
-    if (redir.length) add('low', `${redir.length} internal link${redir.length > 1 ? 's go' : ' goes'} through a redirect`, redir.slice(0, 4).map(n => `${n.href} → ${n.finalUrl}`).join(' · '), 'Link straight to the final URL to save crawl budget and keep link equity.', redir.flatMap(n => hrefEls(n.href)));
+    if (refused.length) add('low', `${refused.length} linked page${refused.length > 1 ? 's' : ''} refused the scanner`, refused.map(n => `${n.status} ${n.href}`), 'These returned 401/403/429 to an automated request. Usually that is login walls or bot protection rather than a dead page, but check that Googlebot is not caught by the same rule (Search Console → URL Inspection).', refused.flatMap(n => hrefEls(n.href)));
+    if (broken.length) add('high', `${broken.length} broken internal link${broken.length > 1 ? 's' : ''}`, broken.map(n => `${n.status || n.error} ${n.href}`), 'Update each link to a live URL, or 301 the dead URL to its replacement.', broken.flatMap(n => hrefEls(n.href)));
+    else if (!refused.length) pass(`${nodes.length} internal links checked, none broken`);
+    if (redir.length) add('low', `${redir.length} internal link${redir.length > 1 ? 's go' : ' goes'} through a redirect`, redir.map(n => `${n.href} → ${n.finalUrl}`), 'Link straight to the final URL to save crawl budget and keep link equity.', redir.flatMap(n => hrefEls(n.href)));
     if (blocked.length) add('medium', `${blocked.length} linked page${blocked.length > 1 ? 's are' : ' is'} blocked by robots.txt`, blocked.slice(0, 4).map(n => `${n.href} (${n.rule})`).join(' · '), 'Either unblock them or stop linking to them from crawlable pages.', blocked.flatMap(n => hrefEls(n.href)));
     if (noidx.length) add('low', `${noidx.length} linked page${noidx.length > 1 ? 's are' : ' is'} noindex`, noidx.slice(0, 4).map(n => n.href).join(' · '), 'Check these are meant to stay out of search.', noidx.flatMap(n => hrefEls(n.href)));
   }
@@ -563,6 +565,15 @@ function jaccard(a, b) {
 }
 
 function cloakReport({ uFetch, bFetch, uRaw, bRaw, uRen, bRen }) {
+  if (uFetch.status < 400 && [401, 403, 429, 503].includes(bFetch.status)) {
+    return {
+      pct: null, blocked: true,
+      verdict: { level: 'minor', label: 'Can’t test from outside', text: `The site answered our Googlebot request with HTTP ${bFetch.status} but served visitors normally. Sites like Wikipedia and many Cloudflare setups check that “Googlebot” really comes from Google’s IP addresses and block impostors. That is good bot protection, not cloaking, but it means this comparison cannot run.` },
+      signals: [], botOnlyText: [], userOnlyBlocks: [], botOnlyLinks: [], userOnlyLinks: [], hiddenText: uRen.hiddenText,
+      fixes: ['Nothing to fix from this test. To see exactly what Google gets, use Search Console → URL Inspection → View crawled page, and compare it with the live page.'],
+      caveat: 'Only Google’s own crawler, from Google’s IP addresses, can see a page the way Google does when a site verifies bots by IP.',
+    };
+  }
   const sig = [];
   const s = (name, weight, user, bot, diff, note) => sig.push({ name, weight, user, bot, diff: Math.round(diff * 100) / 100, note });
   const same = (a, b) => (a || '').trim() === (b || '').trim();

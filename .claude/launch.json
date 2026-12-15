@@ -4,8 +4,20 @@
     {
       "name": "site",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "4173"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4173"
+      ],
       "port": 4173
+    },
+    {
+      "name": "crawl-lens",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "tools/crawl-lens/server.js"
+      ],
+      "port": 4174
     }
   ]
 }
