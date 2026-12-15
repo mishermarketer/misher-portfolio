@@ -728,3 +728,6 @@ img.portrait { width: 100%; height: auto; object-fit: cover; }
 .ico.photo::before { opacity: .12; z-index: 1; }
 .hero-line .ico.sm.photo { width: 46px; height: 46px; border-radius: 14px; }
 .ico.photo::after { z-index: 1; }
+
+/* About photo: keep the face in frame when the box is short */
+.about-intro img.portrait { object-position: center 18%; }
