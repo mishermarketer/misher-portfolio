@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#E9DDE7"/>
+  <rect x="40" y="36" width="720" height="428" rx="22" fill="#1B181D"/>
+  <circle cx="74" cy="68" r="6" fill="#FF8552"/><circle cx="94" cy="68" r="6" fill="#D3AED3"/><circle cx="114" cy="68" r="6" fill="#F2C766"/>
+  <text x="72" y="114" fill="#B8ADB6" font-size="15">22 page-one winners by domain rating</text>
+  <text x="72" y="158" fill="#F4EEF2" font-size="40" font-weight="700">10 of 22</text>
+  <text x="268" y="158" fill="#B8ADB6" font-size="16">rank with DR under 15</text>
+  <g font-size="12" fill="#B8ADB6">
+    <rect x="512" y="96" width="218" height="78" rx="14" fill="#252128"/>
+    <text x="530" y="124">SERPs pulled</text><text x="530" y="156" fill="#F4EEF2" font-size="24" font-weight="700">220</text>
+    <text x="640" y="124">Industries</text><text x="640" y="156" fill="#F4EEF2" font-size="24" font-weight="700">11</text>
+  </g>
+  <path d="M90 410H730" stroke="#302B33"/>
+  <rect x="90" y="263" width="144" height="147" rx="10" fill="#FF8552"/>
+  <text x="162" y="253" fill="#F4EEF2" font-size="15" font-weight="700" text-anchor="middle">6 sites</text>
+  <text x="162" y="436" fill="#B8ADB6" font-size="12" text-anchor="middle">DR 0–5</text>
+  <rect x="256" y="312" width="144" height="98" rx="10" fill="#FFB48E"/>
+  <text x="327" y="302" fill="#F4EEF2" font-size="15" font-weight="700" text-anchor="middle">4 sites</text>
+  <text x="327" y="436" fill="#B8ADB6" font-size="12" text-anchor="middle">DR 5–15</text>
+  <rect x="421" y="214" width="144" height="196" rx="10" fill="#D3AED3"/>
+  <text x="493" y="204" fill="#F4EEF2" font-size="15" font-weight="700" text-anchor="middle">8 sites</text>
+  <text x="493" y="436" fill="#B8ADB6" font-size="12" text-anchor="middle">DR 15–30</text>
+  <rect x="586" y="312" width="144" height="98" rx="10" fill="#860E4E"/>
+  <text x="658" y="302" fill="#F4EEF2" font-size="15" font-weight="700" text-anchor="middle">4 sites</text>
+  <text x="658" y="436" fill="#B8ADB6" font-size="12" text-anchor="middle">DR 30–60</text>
+</svg>

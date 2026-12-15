@@ -62,7 +62,7 @@
   /* ---------- Nav ---------- */
   var page = document.body.getAttribute("data-page");
   var NAV = [
-    ["home", "index.html", "Home", "Ava Moreno"],
+    ["home", "index.html", "Home", "Zahida Misher"],
     ["work", "work.html", "Work"],
     ["about", "about.html", "About"],
     ["resources", "resources.html", "Resources"],

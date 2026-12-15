@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+<rect width="800" height="500" fill="#E9DDE7"/>
+<rect x="40" y="36" width="720" height="428" rx="22" fill="#1B181D"/>
+<text x="72" y="80" fill="#B8ADB6" font-size="15">Five clusters · 25+ articles · every link points to a service page</text>
+<path d="M400 262 L400 114" stroke="#FF8552" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+<path d="M400 114 L387 70" stroke="#5A4A5E" stroke-width="1.5"/><circle cx="387" cy="70" r="6" fill="#D3AED3"/>
+<path d="M400 114 L413 70" stroke="#5A4A5E" stroke-width="1.5"/><circle cx="413" cy="70" r="6" fill="#D3AED3"/>
+<path d="M400 262 L643 216" stroke="#FF8552" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+<path d="M643 216 L699 159" stroke="#5A4A5E" stroke-width="1.5"/><circle cx="699" cy="159" r="6" fill="#D3AED3"/>
+<path d="M643 216 L713 247" stroke="#5A4A5E" stroke-width="1.5"/><circle cx="713" cy="247" r="6" fill="#D3AED3"/>
+<path d="M400 262 L550 382" stroke="#FF8552" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+<path d="M550 382 L607 409" stroke="#5A4A5E" stroke-width="1.5"/><circle cx="607" cy="409" r="6" fill="#D3AED3"/>
+<path d="M550 382 L571 426" stroke="#5A4A5E" stroke-width="1.5"/><circle cx="571" cy="426" r="6" fill="#D3AED3"/>
+<path d="M400 262 L250 382" stroke="#FF8552" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+<path d="M250 382 L229 426" stroke="#5A4A5E" stroke-width="1.5"/><circle cx="229" cy="426" r="6" fill="#D3AED3"/>
+<path d="M250 382 L193 409" stroke="#5A4A5E" stroke-width="1.5"/><circle cx="193" cy="409" r="6" fill="#D3AED3"/>
+<path d="M400 262 L157 216" stroke="#FF8552" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+<path d="M157 216 L87 187" stroke="#5A4A5E" stroke-width="1.5"/><circle cx="87" cy="187" r="6" fill="#D3AED3"/>
+<path d="M157 216 L101 219" stroke="#5A4A5E" stroke-width="1.5"/><circle cx="101" cy="219" r="6" fill="#D3AED3"/>
+<circle cx="400" cy="262" r="62" fill="#860E4E"/><circle cx="400" cy="262" r="62" fill="none" stroke="#D45C9E" stroke-width="2"/>
+<text x="400" y="258" fill="#F4EEF2" font-size="17" font-weight="700" text-anchor="middle">Service</text><text x="400" y="280" fill="#F4EEF2" font-size="17" font-weight="700" text-anchor="middle">pages</text>
+<rect x="302" y="84" width="196" height="60" rx="16" fill="#252128" stroke="#3A333E"/>
+<text x="400" y="108" fill="#FFB48E" font-size="15" font-weight="700" text-anchor="middle">TMJ &amp; jaw pain</text>
+<text x="400" y="129" fill="#B8ADB6" font-size="12" text-anchor="middle">temple headache · #4</text>
+<rect x="545" y="186" width="196" height="60" rx="16" fill="#252128" stroke="#3A333E"/>
+<text x="643" y="210" fill="#FFB48E" font-size="15" font-weight="700" text-anchor="middle">Tooth pain relief</text>
+<text x="643" y="231" fill="#B8ADB6" font-size="12" text-anchor="middle">best otc for tooth pain · #5</text>
+<rect x="452" y="352" width="196" height="60" rx="16" fill="#252128" stroke="#3A333E"/>
+<text x="550" y="376" fill="#FFB48E" font-size="15" font-weight="700" text-anchor="middle">Fillings</text>
+<text x="550" y="397" fill="#B8ADB6" font-size="12" text-anchor="middle">metal fillings · #1</text>
+<rect x="152" y="352" width="196" height="60" rx="16" fill="#252128" stroke="#3A333E"/>
+<text x="250" y="376" fill="#FFB48E" font-size="15" font-weight="700" text-anchor="middle">Sparkling water</text>
+<text x="250" y="397" fill="#B8ADB6" font-size="12" text-anchor="middle">sparkling water &amp; teeth · #9</text>
+<rect x="59" y="186" width="196" height="60" rx="16" fill="#252128" stroke="#3A333E"/>
+<text x="157" y="210" fill="#FFB48E" font-size="15" font-weight="700" text-anchor="middle">Oil pulling</text>
+<text x="157" y="231" fill="#B8ADB6" font-size="12" text-anchor="middle">how oil pulling works · #1</text>
+</svg>

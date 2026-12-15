@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#E9DDE7"/>
+  <rect x="40" y="36" width="720" height="428" rx="22" fill="#1B181D"/>
+  <circle cx="74" cy="68" r="6" fill="#FF8552"/><circle cx="94" cy="68" r="6" fill="#D3AED3"/><circle cx="114" cy="68" r="6" fill="#F2C766"/>
+  <text x="72" y="114" fill="#B8ADB6" font-size="15">Published writing · 2022 – 2026</text>
+  <text x="72" y="152" fill="#F4EEF2" font-size="30" font-weight="700">Eleven pieces, six industries</text>
+  <rect x="310" y="274" width="180" height="52" rx="26" fill="#FF8552"/>
+  <text x="400" y="306" fill="#2A0A1C" font-size="16" font-weight="700" text-anchor="middle">Selected writing</text>
+  <path d="M400 300 L197 206" stroke="#860E4E" stroke-width="3"/>
+  <path d="M400 300 L410 206" stroke="#860E4E" stroke-width="3"/>
+  <path d="M400 300 L623 206" stroke="#860E4E" stroke-width="3"/>
+  <path d="M400 300 L197 394" stroke="#860E4E" stroke-width="3"/>
+  <path d="M400 300 L410 394" stroke="#860E4E" stroke-width="3"/>
+  <path d="M400 300 L623 394" stroke="#860E4E" stroke-width="3"/>
+  <rect x="310" y="274" width="180" height="52" rx="26" fill="#FF8552"/>
+  <text x="400" y="306" fill="#2A0A1C" font-size="16" font-weight="700" text-anchor="middle">Selected writing</text>
+  <rect x="105" y="182" width="184" height="48" rx="14" fill="#252128" stroke="#D3AED3" stroke-opacity=".35"/>
+  <text x="117" y="211" fill="#F4EEF2" font-size="12" font-weight="700">AI &amp; creative tech</text>
+  <rect x="235" y="193" width="46" height="26" rx="13" fill="#F2C766"/>
+  <text x="258" y="211" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">3</text>
+  <rect x="318" y="182" width="184" height="48" rx="14" fill="#252128" stroke="#D3AED3" stroke-opacity=".35"/>
+  <text x="330" y="211" fill="#F4EEF2" font-size="12" font-weight="700">Logistics &amp; GPS</text>
+  <rect x="448" y="193" width="46" height="26" rx="13" fill="#F2C766"/>
+  <text x="471" y="211" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">4</text>
+  <rect x="531" y="182" width="184" height="48" rx="14" fill="#252128" stroke="#D3AED3" stroke-opacity=".35"/>
+  <text x="543" y="211" fill="#F4EEF2" font-size="12" font-weight="700">Lifestyle</text>
+  <rect x="661" y="193" width="46" height="26" rx="13" fill="#F2C766"/>
+  <text x="684" y="211" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">1</text>
+  <rect x="105" y="370" width="184" height="48" rx="14" fill="#252128" stroke="#D3AED3" stroke-opacity=".35"/>
+  <text x="117" y="399" fill="#F4EEF2" font-size="12" font-weight="700">Education</text>
+  <rect x="235" y="381" width="46" height="26" rx="13" fill="#F2C766"/>
+  <text x="258" y="399" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">1</text>
+  <rect x="318" y="370" width="184" height="48" rx="14" fill="#252128" stroke="#D3AED3" stroke-opacity=".35"/>
+  <text x="330" y="399" fill="#F4EEF2" font-size="12" font-weight="700">Finance</text>
+  <rect x="448" y="381" width="46" height="26" rx="13" fill="#F2C766"/>
+  <text x="471" y="399" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">1</text>
+  <rect x="531" y="370" width="184" height="48" rx="14" fill="#252128" stroke="#D3AED3" stroke-opacity=".35"/>
+  <text x="543" y="399" fill="#F4EEF2" font-size="12" font-weight="700">Data &amp; BI</text>
+  <rect x="661" y="381" width="46" height="26" rx="13" fill="#F2C766"/>
+  <text x="684" y="399" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">1</text>
+</svg>

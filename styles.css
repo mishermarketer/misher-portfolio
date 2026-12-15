@@ -695,3 +695,29 @@ img.portrait { width: 100%; height: auto; object-fit: cover; }
 .mag-cols > .col .promo-art .art { position: absolute; inset: 0; }
 .mag-cols > .col { justify-content: space-between; }
 @media (max-width: 680px) { .reply-facts { grid-template-columns: 1fr; } }
+
+/* ============ Long-form case studies ============ */
+.cs-intro { margin: 0; font-size: 18px; line-height: 1.65; color: var(--ink); }
+.cs-intro em { font-family: var(--serif); font-size: 1.15em; color: var(--amber-soft, #FFB48E); }
+.cs-outcomes .grid-2 { align-items: center; }
+.stats-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cs-outcomes .checklist { margin: 0; font-size: 16px; line-height: 1.55; }
+.cs-outcomes .checklist strong { color: #fff; }
+.cs-timeline { list-style: none; padding: 0 !important; margin: 20px 0; display: flex; flex-direction: column; gap: 0; }
+.cs-timeline li { display: grid; grid-template-columns: 104px 1fr; gap: 18px; padding: 0 0 22px; margin: 0; position: relative; }
+.cs-timeline li::before { content: ""; position: absolute; left: 115px; top: 10px; bottom: -4px; width: 2px; background: rgba(255,133,82,.35); }
+.cs-timeline li:last-child::before { display: none; }
+.cs-timeline span { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--amber); padding-top: 3px; }
+.cs-timeline div { padding-left: 22px; position: relative; }
+.cs-timeline div::before { content: ""; position: absolute; left: -12px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 4px var(--black); }
+.glance { margin: 0 0 16px; display: flex; flex-direction: column; gap: 12px; }
+.glance div { display: flex; flex-direction: column; gap: 2px; }
+.glance dt { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.glance dd { margin: 0; font-size: 15px; font-weight: 600; }
+@media (max-width: 680px) {
+  .stats-2 { grid-template-columns: 1fr 1fr; }
+  .cs-timeline li { grid-template-columns: 1fr; gap: 6px; }
+  .cs-timeline li::before { display: none; }
+  .cs-timeline div { padding-left: 0; }
+  .cs-timeline div::before { display: none; }
+}
