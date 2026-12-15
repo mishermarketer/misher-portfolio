@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#F2C766"/>
+  <rect x="150" y="30" width="500" height="470" rx="20" fill="#FFFFFF"/>
+  <rect x="150" y="30" width="500" height="70" rx="20" fill="#1B181D"/><rect x="150" y="80" width="500" height="20" fill="#1B181D"/>
+  <text x="182" y="74" fill="#F4EEF2" font-size="20" font-weight="700">Content brief</text>
+  <rect x="520" y="52" width="100" height="28" rx="14" fill="#FF8552"/><text x="570" y="71" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">READY</text>
+  <g font-size="12" font-weight="700" fill="#6B3A55"><text x="182" y="136">TARGET KEYWORD</text><text x="440" y="136">WORD COUNT</text><text x="182" y="206">SEARCH INTENT</text><text x="440" y="206">FORMAT</text><text x="182" y="276">OUTLINE</text></g>
+  <g font-size="16" fill="#2A0A1C"><text x="182" y="162">topic clusters for seo</text><text x="440" y="162">1,800–2,200</text><text x="182" y="232">Informational</text><text x="440" y="232">How-to guide</text></g>
+  <g font-size="14" fill="#2A0A1C">
+    <rect x="182" y="292" width="436" height="34" rx="8" fill="#F4EEF2"/><text x="196" y="314">H2 · What is a topic cluster?</text>
+    <rect x="182" y="334" width="436" height="34" rx="8" fill="#F4EEF2"/><text x="196" y="356">H2 · Choosing your pillar page</text>
+    <rect x="182" y="376" width="436" height="34" rx="8" fill="#F4EEF2"/><text x="196" y="398">H2 · Mapping supporting articles</text>
+    <rect x="182" y="418" width="436" height="34" rx="8" fill="#F4EEF2"/><text x="196" y="440">H2 · Internal linking rules</text>
+  </g>
+  <circle cx="604" cy="309" r="7" fill="#FF8552"/><circle cx="604" cy="351" r="7" fill="#FF8552"/><circle cx="604" cy="393" r="7" fill="#D3AED3"/><circle cx="604" cy="435" r="7" fill="#D3AED3"/>
+</svg>

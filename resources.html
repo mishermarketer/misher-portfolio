@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources — Ava Moreno</title>
+<meta name="description" content="Guides, tools, notes and freebies from Ava Moreno.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="resources">
+
+<main class="wrap">
+  <header class="card reveal hover-lift">
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 14px">
+      <h1>Resources</h1>
+      <span class="ico" data-icon="resources"></span>
+    </div>
+    <p class="muted">Guides, templates and notes on SEO and content strategy, from eight years of client work. Take what’s useful.</p>
+    <div class="chips" data-filters role="group" aria-label="Filter posts" style="margin-top: 20px">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="guide" aria-pressed="false">Guides</button>
+      <button class="chip" data-filter="tool" aria-pressed="false">Tools</button>
+      <button class="chip" data-filter="note" aria-pressed="false">Notes</button>
+      <button class="chip" data-filter="freebie" aria-pressed="false">Freebies</button>
+    </div>
+  </header>
+
+  <!-- Featured post -->
+  <a class="card feature reveal" href="post.html" data-cat="guide">
+    <div class="thumb"><img class="art" src="assets/brief.svg" alt="Content brief document with target keyword and outline"><span class="label">Featured</span></div>
+    <div class="feature-body">
+      <div class="meta"><span class="cat">Guide</span><span>2 Dec 2026</span><span>· 12 min read</span></div>
+      <h2>The 2026 on-page SEO checklist</h2>
+      <p class="muted">Twenty checks I run on every page before it goes live, from search intent to internal links. Free printable version included.</p>
+    </div>
+  </a>
+
+  <div class="posts">
+    <a class="card post reveal hover-lift" href="post.html" data-cat="tool">
+      <span class="ico" data-icon="tool"></span>
+      <div>
+        <div class="meta"><span class="cat">Tool</span><span>28 Nov 2026</span><span>· 6 min read</span></div>
+        <h3>My SEO toolkit: what I actually use every week</h3>
+        <p>The seven tools that earn their subscription, and the ones I quietly cancelled.</p>
+      </div>
+      <span class="ico sm go" data-icon="open"></span>
+    </a>
+
+    <a class="card post reveal hover-lift" href="post.html" data-cat="note">
+      <span class="ico" data-icon="target"></span>
+      <div>
+        <div class="meta"><span class="cat">Note</span><span>19 Nov 2026</span><span>· 4 min read</span></div>
+        <h3>Why I stopped chasing keyword volume</h3>
+        <p>High-volume keywords look great in a deck. Low-volume, high-intent ones pay the bills.</p>
+      </div>
+      <span class="ico sm go" data-icon="open"></span>
+    </a>
+
+    <a class="card post reveal hover-lift" href="post.html" data-cat="freebie">
+      <span class="ico" data-icon="gift"></span>
+      <div>
+        <div class="meta"><span class="cat">Freebie</span><span>12 Nov 2026</span><span>· 2 min read</span></div>
+        <h3>Free content brief template (Notion + Docs)</h3>
+        <p>The exact brief I send writers: keyword, intent, outline, links and examples.</p>
+      </div>
+      <span class="ico sm go" data-icon="open"></span>
+    </a>
+
+    <a class="card post reveal hover-lift" href="post.html" data-cat="guide">
+      <span class="ico" data-icon="brand"></span>
+      <div>
+        <div class="meta"><span class="cat">Guide</span><span>3 Nov 2026</span><span>· 10 min read</span></div>
+        <h3>How to build topic clusters that actually rank</h3>
+        <p>Choosing a pillar, mapping supporting posts and wiring internal links that make sense.</p>
+      </div>
+      <span class="ico sm go" data-icon="open"></span>
+    </a>
+
+    <a class="card post reveal hover-lift" href="post.html" data-cat="note">
+      <span class="ico" data-icon="search"></span>
+      <div>
+        <div class="meta"><span class="cat">Note</span><span>24 Oct 2026</span><span>· 5 min read</span></div>
+        <h3>Writing for AI Overviews without losing your voice</h3>
+        <p>What changes when answers appear above the results — and what doesn’t.</p>
+      </div>
+      <span class="ico sm go" data-icon="open"></span>
+    </a>
+
+    <a class="card post reveal hover-lift" href="post.html" data-cat="guide">
+      <span class="ico" data-icon="chart"></span>
+      <div>
+        <div class="meta"><span class="cat">Guide</span><span>10 Oct 2026</span><span>· 7 min read</span></div>
+        <h3>A simple monthly SEO report clients actually read</h3>
+        <p>One page, five numbers and the story behind them.</p>
+      </div>
+      <span class="ico sm go" data-icon="open"></span>
+    </a>
+
+    <p class="card empty" data-empty hidden>Nothing here yet — check back soon.</p>
+  </div>
+
+  <section class="card reveal" data-no-tilt>
+    <div style="display: flex; align-items: center; gap: 16px">
+      <span class="ico" data-icon="contact"></span>
+      <div><h2 style="font-size: 26px">The Search Notes newsletter</h2><p class="muted">One practical SEO tip every other Tuesday. No spam, unsubscribe anytime.</p></div>
+    </div>
+    <form class="newsletter" data-newsletter>
+      <label style="flex: 1 1 220px"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email address</span><input type="email" name="email" placeholder="you@email.com" autocomplete="email" required></label>
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
+    <p class="form-note" aria-live="polite" style="margin-top: 10px"></p>
+  </section>
+
+  <p class="sample-note">Sample posts for layout preview.</p>
+  <p class="footer">© <span data-year></span> Ava Moreno</p>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#3A1430"/>
+  <g stroke="#D3AED3" stroke-width="2" opacity=".7">
+    <path d="M400 250L180 110M400 250L400 80M400 250L620 110M400 250L680 250M400 250L620 390M400 250L400 420M400 250L180 390M400 250L120 250"/>
+  </g>
+  <g stroke="#D3AED3" stroke-width="1.2" opacity=".35">
+    <path d="M180 110L90 60M180 110L110 160M620 110L710 60M620 390L710 440M180 390L90 440"/>
+  </g>
+  <g fill="#D3AED3"><circle cx="90" cy="60" r="7"/><circle cx="110" cy="160" r="7"/><circle cx="710" cy="60" r="7"/><circle cx="710" cy="440" r="7"/><circle cx="90" cy="440" r="7"/></g>
+  <g font-size="15" font-weight="700" text-anchor="middle" fill="#2A0A1C">
+    <rect x="120" y="90" width="120" height="40" rx="20" fill="#F4EEF2"/><text x="180" y="115">Boots</text>
+    <rect x="340" y="60" width="120" height="40" rx="20" fill="#F4EEF2"/><text x="400" y="85">Backpacks</text>
+    <rect x="560" y="90" width="120" height="40" rx="20" fill="#F4EEF2"/><text x="620" y="115">Tents</text>
+    <rect x="620" y="230" width="120" height="40" rx="20" fill="#F4EEF2"/><text x="680" y="255">Layering</text>
+    <rect x="560" y="370" width="120" height="40" rx="20" fill="#F4EEF2"/><text x="620" y="395">Rain gear</text>
+    <rect x="340" y="400" width="120" height="40" rx="20" fill="#F4EEF2"/><text x="400" y="425">Trail food</text>
+    <rect x="120" y="370" width="120" height="40" rx="20" fill="#F4EEF2"/><text x="180" y="395">Navigation</text>
+    <rect x="40" y="230" width="160" height="40" rx="20" fill="#F4EEF2"/><text x="120" y="255">Beginner trails</text>
+  </g>
+  <circle cx="400" cy="250" r="78" fill="#FF8552"/>
+  <circle cx="400" cy="250" r="78" fill="none" stroke="#F2C766" stroke-width="4" stroke-dasharray="4 8"/>
+  <text x="400" y="244" fill="#2A0A1C" font-size="18" font-weight="700" text-anchor="middle">Hiking gear</text>
+  <text x="400" y="266" fill="#2A0A1C" font-size="14" text-anchor="middle">pillar guide</text>
+</svg>

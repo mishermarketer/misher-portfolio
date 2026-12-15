@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#2A2530"/>
+  <rect x="60" y="40" width="680" height="440" rx="22" fill="#F4EEF2"/>
+  <rect x="92" y="70" width="616" height="50" rx="25" fill="#FFFFFF" stroke="#E2D3DE"/>
+  <circle cx="124" cy="95" r="9" fill="none" stroke="#860E4E" stroke-width="3"/><path d="M131 102l7 7" stroke="#860E4E" stroke-width="3" stroke-linecap="round"/>
+  <text x="150" y="101" fill="#2A0A1C" font-size="17">what is accrual accounting</text>
+  <rect x="92" y="142" width="616" height="176" rx="16" fill="#FFFFFF" stroke="#FF8552" stroke-width="2"/>
+  <rect x="112" y="158" width="150" height="26" rx="13" fill="#FF8552"/>
+  <text x="187" y="176" fill="#2A0A1C" font-size="12" font-weight="700" text-anchor="middle">FEATURED SNIPPET</text>
+  <text x="112" y="214" fill="#2A0A1C" font-size="15">Accrual accounting records revenue when it is earned and</text>
+  <text x="112" y="236" fill="#2A0A1C" font-size="15">expenses when they are incurred — not when cash moves.</text>
+  <rect x="112" y="252" width="420" height="9" rx="4.5" fill="#E7D9E5"/>
+  <text x="112" y="294" fill="#6B3A55" font-size="13">ledgerly.com › glossary › accrual-accounting</text>
+  <text x="112" y="310" fill="#860E4E" font-size="15" font-weight="700" dy="0"></text>
+  <g fill="#E7D9E5">
+    <rect x="92" y="346" width="180" height="10" rx="5" fill="#C49AC4"/><rect x="92" y="366" width="420" height="10" rx="5"/><rect x="92" y="384" width="360" height="10" rx="5"/>
+    <rect x="92" y="420" width="200" height="10" rx="5" fill="#C49AC4"/><rect x="92" y="440" width="400" height="10" rx="5"/>
+  </g>
+  <rect x="580" y="360" width="128" height="80" rx="14" fill="#1B181D"/>
+  <text x="644" y="392" fill="#B8ADB6" font-size="12" text-anchor="middle">CTR</text>
+  <text x="644" y="424" fill="#FF8552" font-size="26" font-weight="700" text-anchor="middle">5.8%</text>
+</svg>
