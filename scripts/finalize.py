@@ -29,6 +29,8 @@ CORE = {"work", "about", "contact", "resources"}
 WORK_SLUGS = {"imagineart-programmatic": "imagineart-programmatic-seo"}
 NAV = [("home", "/", "Home"), ("work", "/work/", "Work"), ("about", "/about/", "About"),
        ("resources", "/resources/", "Resources"), ("contact", "/contact/", "Contact")]
+# Pages that were live at a folder URL and then moved: old path -> new path.
+MOVED = {"/resources/seo-is-dead/": "/resources/seo-zombie/"}
 SKIP_DIRS = {"tools", "news-desk", "scripts", "assets", "node_modules", ".git", ".claude"}
 
 
@@ -131,6 +133,7 @@ def main():
         f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
     redirects = [{"source": f"/{old}.html", "destination": new, "permanent": True}
                  for old, new in sorted(old_to_new.items())]
+    redirects += [{"source": old, "destination": new, "permanent": True} for old, new in MOVED.items()]
     (ROOT / "vercel.json").write_text(json.dumps(
         {"trailingSlash": True, "redirects": redirects}, indent=2) + "\n")
     print(f"{len(urls)} pages finalized for {SITE_URL}; sitemap.xml, robots.txt, vercel.json written")
