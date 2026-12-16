@@ -161,8 +161,9 @@ def main():
                  for old, new in sorted(old_to_new.items())]
     redirects += [{"source": old, "destination": new, "permanent": True} for old, new in MOVED.items()]
     # Send every request on an old host to the same path on the real domain, first.
-    redirects = [{"source": "/:path*", "has": [{"type": "host", "value": host}],
-                  "destination": f"{SITE_URL}/:path*", "permanent": True}
+    # A regex catch-all: "/:path*" skips URLs that end in "/", which is every page here.
+    redirects = [{"source": "/(.*)", "has": [{"type": "host", "value": host}],
+                  "destination": f"{SITE_URL}/$1", "permanent": True}
                  for host in OLD_HOSTS if host not in SITE_URL] + redirects
     (ROOT / "vercel.json").write_text(json.dumps(
         {"trailingSlash": True, "redirects": redirects}, indent=2) + "\n")
