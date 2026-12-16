@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 502" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="502" fill="#E9DDE7"/>
+  <rect x="40" y="36" width="720" height="430" rx="22" fill="#1B181D"/>
+  <circle cx="74" cy="68" r="6" fill="#FF8552"/><circle cx="94" cy="68" r="6" fill="#D3AED3"/><circle cx="114" cy="68" r="6" fill="#F2C766"/>
+  <text x="72" y="112" fill="#F4EEF2" font-size="24" font-weight="700">The setup guide, then and now</text>
+  <text x="72" y="138" fill="#B8ADB6" font-size="14">OpenAI&#x27;s Business Hub guide on December 3 versus December 16, 2026</text>
+  <text x="256" y="178" fill="#B8ADB6" font-size="12" font-weight="700" letter-spacing="1">DECEMBER 3</text>
+  <text x="494" y="178" fill="#FF8552" font-size="12" font-weight="700" letter-spacing="1">NOW</text>
+  <rect x="64" y="194" width="672" height="48" rx="12" fill="#252128"/>
+  <text x="78" y="223" fill="#F4EEF2" font-size="14" font-weight="700">Publishing</text>
+  <text x="256" y="223" fill="#7E7480" font-size="13">Owner selects Publish</text>
+  <path d="M468 218h12m-5 -5l5 5l-5 5" stroke="#FF8552" stroke-width="2" fill="none"/>
+  <text x="494" y="223" fill="#F4EEF2" font-size="13">Goes live 3 days after it is ready</text>
+  <rect x="64" y="252" width="672" height="48" rx="12" fill="#252128"/>
+  <text x="78" y="281" fill="#F4EEF2" font-size="14" font-weight="700">Identity check</text>
+  <text x="256" y="281" fill="#7E7480" font-size="13">Persona approval first</text>
+  <path d="M468 276h12m-5 -5l5 5l-5 5" stroke="#FF8552" stroke-width="2" fill="none"/>
+  <text x="494" y="281" fill="#F4EEF2" font-size="13">Can come after, within 30 days</text>
+  <rect x="64" y="310" width="672" height="48" rx="12" fill="#252128"/>
+  <text x="78" y="339" fill="#F4EEF2" font-size="14" font-weight="700">Domain verification</text>
+  <text x="256" y="339" fill="#7E7480" font-size="13">DNS TXT record only</text>
+  <path d="M468 334h12m-5 -5l5 5l-5 5" stroke="#FF8552" stroke-width="2" fill="none"/>
+  <text x="494" y="339" fill="#F4EEF2" font-size="13">DNS, meta tag, file upload, Cloudflare</text>
+  <rect x="64" y="368" width="672" height="48" rx="12" fill="#252128"/>
+  <text x="78" y="397" fill="#F4EEF2" font-size="14" font-weight="700">Phone verification</text>
+  <text x="256" y="397" fill="#7E7480" font-size="13">No WhatsApp option</text>
+  <path d="M468 392h12m-5 -5l5 5l-5 5" stroke="#FF8552" stroke-width="2" fill="none"/>
+  <text x="494" y="397" fill="#F4EEF2" font-size="13">Text message, WhatsApp or call</text>
+  <text x="72" y="450" fill="#7E7480" font-size="11">December 3 version as reported by Search Engine Journal from an archived copy. Current version: OpenAI help center.</text>
+</svg>

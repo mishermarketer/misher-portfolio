@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="400" fill="#E9DDE7"/>
+  <rect x="40" y="36" width="720" height="328" rx="22" fill="#1B181D"/>
+  <circle cx="74" cy="68" r="6" fill="#FF8552"/><circle cx="94" cy="68" r="6" fill="#D3AED3"/><circle cx="114" cy="68" r="6" fill="#F2C766"/>
+  <text x="72" y="112" fill="#F4EEF2" font-size="24" font-weight="700">Lots of mentions, few clicks</text>
+  <text x="72" y="138" fill="#B8ADB6" font-size="14">Search Engine Journal’s own Business Hub and analytics, October 26 to November 22, 2026</text>
+  <rect x="72" y="168" width="216" height="120" rx="16" fill="#252128"/>
+  <rect x="72" y="168" width="6" height="120" rx="3" fill="#D3AED3"/>
+  <text x="96" y="214" fill="#F4EEF2" font-size="32" font-weight="700">399,145</text>
+  <text x="96" y="238" fill="#D3AED3" font-size="14" font-weight="700">mentions</text>
+  <text x="96" y="260" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Times ChatGPT linked to,</text><text x="96" y="276" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">cited or showed SEJ</text>
+  <rect x="300" y="168" width="216" height="120" rx="16" fill="#252128"/>
+  <rect x="300" y="168" width="6" height="120" rx="3" fill="#F2C766"/>
+  <text x="324" y="214" fill="#F4EEF2" font-size="32" font-weight="700">3,110</text>
+  <text x="324" y="238" fill="#F2C766" font-size="14" font-weight="700">clicks</text>
+  <text x="324" y="260" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Website clicks reported</text><text x="324" y="276" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">by Business Hub</text>
+  <rect x="528" y="168" width="216" height="120" rx="16" fill="#252128"/>
+  <rect x="528" y="168" width="6" height="120" rx="3" fill="#FF8552"/>
+  <text x="552" y="214" fill="#F4EEF2" font-size="32" font-weight="700">4,094</text>
+  <text x="552" y="238" fill="#FF8552" font-size="14" font-weight="700">sessions</text>
+  <text x="552" y="260" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Visits from chatgpt.com</text><text x="552" y="276" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">recorded in analytics</text>
+  <text x="72" y="338" fill="#F4EEF2" font-size="14" font-weight="700">About 8 clicks for every 1,000 mentions.</text>
+  <text x="72" y="356" fill="#7E7480" font-size="11">Rate is our calculation from SEJ’s figures. Business Hub clicks and analytics sessions are counted differently.</text>
+</svg>
