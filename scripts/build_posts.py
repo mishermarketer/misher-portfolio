@@ -41,7 +41,7 @@ POSTS = [
     "ahrefs-vs-semrush-vs-moz", "content-marketing-tools",
     "what-is-keyword-difficulty", "ahrefs-review",
     # SEO Zombie news, newest last.
-    "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit",
+    "google-serpapi-lawsuit", "chatgpt-business-hub-auto-publish", "google-december-2026-core-update",
 ]
 
 CAT_LABEL = {"guide": "Guide", "tool": "Tool", "note": "Note", "freebie": "Freebie", "news": "News"}
@@ -604,7 +604,7 @@ def write_archive_pages(items, first, base, folder, label, eyebrow, back_label, 
 # The News chip on Resources opens this page (/resources/seo-zombie/).
 # Primary keyword: "seo is dead".
 NEWS_SLUG = "seo-zombie"
-# Slugs of published news posts (from POSTS). They fill "Latest dispatches",
+# Slugs of published news posts (from POSTS). The newest lead the page,
 # 8 to a page, newest first; older ones go to /resources/seo-zombie/page/<n>/.
 NEWS_POSTS = ["google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit"]
 NEWS_BEATS = [("algorithm", "chart", "Algorithm weather",
@@ -644,6 +644,44 @@ NEWS_FAQ = [
 ]
 
 
+BEAT_LABEL = {key: label for key, _, label, _ in NEWS_BEATS}
+
+
+def news_top(P):
+    """The news itself, first: newest dispatch as the lead story, the next as
+    the side story (the same layout as the top of Search Notes), then the rest
+    in a grid. Every card carries its beat so the masthead filters work."""
+    dispatches = [P[s] for s in reversed(POSTS) if s in NEWS_POSTS]
+    if not dispatches:
+        return ('  <p class="card empty" data-empty>The first dispatch rises soon. '
+                'Subscribe below and it lands in your inbox.</p>\n')
+
+    def when(p):
+        return f'<div class="meta"><span class="cat">{BEAT_LABEL.get(p["beat"], "News")}</span><span>{p["date_label"]}</span>'
+
+    lead = dispatches[0]
+    html = (f'  <!-- Latest news -->\n  <section class="mag-lead{" solo" if len(dispatches) == 1 else ""}" data-section>\n'
+            f'    <a class="card story lead reveal" href="{lead["slug"]}.html" data-cat="{lead["beat"]}">\n'
+            f'      <div class="thumb"><img class="art" src="assets/{lead["art"]}" alt=""></div>\n'
+            f'      <div class="story-body">\n'
+            f'        {when(lead)}<span>· {lead["mins"]} min read</span></div>\n'
+            f'        <h2>{escape(lead["h1"])}</h2>\n'
+            f'        <p class="muted">{escape(lead["desc"])}</p>\n'
+            f'        <span class="read">Read the story <span class="ico sm" data-icon="open"></span></span>\n'
+            f'      </div>\n    </a>\n')
+    if len(dispatches) > 1:
+        side = dispatches[1]
+        html += (f'\n    <a class="card story side reveal" href="{side["slug"]}.html" data-cat="{side["beat"]}">\n'
+                 f'      <div class="thumb"><img class="art" src="assets/{side["art"]}" alt=""></div>\n'
+                 f'      {when(side)}</div>\n'
+                 f'      <h3>{escape(side["h1"])}</h3>\n'
+                 f'      <p class="muted">{first_sentence(side)}</p>\n    </a>\n')
+    html += "  </section>\n\n"
+    html += archive(dispatches, 1, f"{NEWS_SLUG}.html", f"/resources/{NEWS_SLUG}/", "More dispatches",
+                    skip={p["slug"] for p in dispatches[:2]}, key="beat")[0]
+    return html
+
+
 def write_news(P):
     a = lambda s: f'href="{s}.html"'
     title = "SEO is dead? Not quite. Welcome to SEO Zombie"
@@ -677,11 +715,16 @@ def write_news(P):
       <a class="chip" href="resources.html"><span class="ico sm" data-icon="back"></span>Search Notes</a>
       <button class="chip" data-filter="all" aria-pressed="true">All news</button>
 """
+    # Only beats that have stories get a filter (a filter that shows nothing is a dead end).
+    live_beats = {P[s]["beat"] for s in NEWS_POSTS}
     for key, icon, label, _ in NEWS_BEATS:
+        if key not in live_beats:
+            continue
         html += f'      <button class="chip" data-filter="{key}" aria-pressed="false"><span class="ico sm" data-icon="{icon}"></span>{label}</button>\n'
     html += f"""    </div>
   </header>
 
+{news_top(P)}
   <!-- Is SEO dead? -->
   <section class="card issue reveal" data-no-tilt>
     <div class="issue-cover" aria-hidden="true">
@@ -712,31 +755,17 @@ def write_news(P):
                  f'<ul class="ticks">{lis}</ul></div>\n')
     html += """  </section>
 
-  <!-- Beats and dispatches -->
-  <section class="mag-cols zombie-desk">
-    <div class="card col reveal" data-no-tilt>
-      <h2 class="col-head">What we cover</h2>
+  <!-- What we cover -->
+  <section class="card col zombie-desk reveal" data-no-tilt>
+    <h2 class="col-head">What we cover</h2>
+    <div class="beats">
 """
     for _, icon, label, text in NEWS_BEATS:
         html += (f'      <div class="note-row"><span class="ico sm" data-icon="{icon}"></span>'
                  f'<div><h4>{label}</h4><p class="muted" style="font-size: 14px; margin: 4px 0 0">{text}</p></div></div>\n')
-    dispatches = [P[s] for s in reversed(POSTS) if s in NEWS_POSTS]
-    if dispatches:
-        latest = "".join(f'      <a class="note-row" href="{p["slug"]}.html"><span class="ico sm" data-icon="clock"></span>'
-                         f'<div><span class="who">News · {p["mins"]} min</span><h4>{escape(p["h1"])}</h4></div></a>\n'
-                         for p in dispatches[:3])
-        listing = archive(dispatches, 1, f"{NEWS_SLUG}.html", f"/resources/{NEWS_SLUG}/", "All dispatches", key="beat")[0]
-    else:
-        latest = ('      <p class="empty" data-empty>The first dispatch rises soon. '
-                  'Subscribe below and it lands in your inbox.</p>\n')
-        listing = ""
-    html += f"""    </div>
-    <div class="card col reveal" data-no-tilt>
-      <h2 class="col-head">Latest dispatches</h2>
-{latest}    </div>
+    html += """    </div>
   </section>
 
-{listing}
   <!-- FAQ -->
   <section class="card col reveal" data-no-tilt>
     <h2 class="col-head">SEO is dead: questions people ask</h2>
