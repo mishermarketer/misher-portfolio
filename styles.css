@@ -432,6 +432,11 @@ img.portrait { width: 100%; height: auto; object-fit: cover; }
 
 /* Lead row */
 .mag-lead { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; }
+.mag-lead.solo { grid-template-columns: 1fr; }
+.zombie-desk .beats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 24px; }
+.zombie-desk .beats .note-row { border-top: 0; padding: 0; }
+@media (max-width: 1080px) { .zombie-desk .beats { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .zombie-desk .beats { grid-template-columns: 1fr; } }
 .story { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
 .story > .meta, .story > h3, .story > p { padding: 0 8px; }
 .story > p:last-child { padding-bottom: 8px; }
