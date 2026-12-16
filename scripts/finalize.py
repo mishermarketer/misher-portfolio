@@ -74,6 +74,17 @@ def lastmod(path):
     return datetime.date.today().isoformat()
 
 
+# Google tag (GTM container), placed right after <head> on every page, as Google asks.
+GOOGLE_TAG = """<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W7FC65R2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google tag -->"""
+
+
 def all_pages():
     for p in sorted(ROOT.rglob("index.html")):
         if not SKIP_DIRS & set(p.relative_to(ROOT).parts):
@@ -129,6 +140,9 @@ def main():
             v = resolve(m.group(2), url)
             return f'"{m.group(1)}": "{SITE_URL + v if v.startswith("/") else v}"'
         s = re.sub(r'"(item|url|image|@id)": "([^"]+)"', ld, s)
+
+        s = re.sub(r"\n?<!-- Google tag -->.*?<!-- End Google tag -->", "", s, flags=re.S)
+        s = re.sub(r"(<head(?:\s[^>]*)?>)", lambda m: m.group(1) + "\n" + GOOGLE_TAG, s, count=1)
 
         s = re.sub(r'\n?<link rel="canonical"[^>]*>', "", s)
         canon = f'\n<link rel="canonical" href="{SITE_URL}{url}">'
