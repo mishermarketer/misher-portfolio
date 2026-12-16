@@ -32,6 +32,11 @@
       "permanent": true
     },
     {
+      "source": "/authors.html",
+      "destination": "/authors/",
+      "permanent": true
+    },
+    {
       "source": "/case-chatly.html",
       "destination": "/work/chatly/",
       "permanent": true

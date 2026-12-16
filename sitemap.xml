@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://misher-portfolio.vercel.app/</loc></url>
   <url><loc>https://misher-portfolio.vercel.app/about/</loc></url>
+  <url><loc>https://misher-portfolio.vercel.app/authors/</loc></url>
   <url><loc>https://misher-portfolio.vercel.app/contact/</loc></url>
   <url><loc>https://misher-portfolio.vercel.app/resources/</loc></url>
   <url><loc>https://misher-portfolio.vercel.app/work/</loc></url>
