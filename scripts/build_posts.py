@@ -40,6 +40,8 @@ POSTS = [
     "ahrefs-alternatives", "how-to-build-backlinks", "influencer-content-strategy",
     "ahrefs-vs-semrush-vs-moz", "content-marketing-tools",
     "what-is-keyword-difficulty", "ahrefs-review",
+    # 16 Dec 2026 batch (authors set in each brief).
+    "blog-post-examples", "what-is-an-seo-report", "link-building-tools",
     # SEO Zombie news, newest last.
     "google-serpapi-lawsuit", "chatgpt-business-hub-auto-publish", "google-december-2026-core-update",
 ]
@@ -206,7 +208,7 @@ def schema(post, faqs):
     crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": post["h1"]})
     article = {"@type": "NewsArticle" if news else "BlogPosting", "headline": post["h1"], "description": post["desc"],
                "datePublished": post["published"], "dateModified": post["modified"], "image": f"assets/{post['art']}",
-               "author": {"@type": "Person", "name": NAME, "url": "about.html"}}
+               "author": author_schema(post)}
     if news:
         article["publisher"] = {"@type": "Person", "name": NAME, "url": "about.html"}
         article["articleSection"] = "SEO Zombie"
@@ -217,6 +219,18 @@ def schema(post, faqs):
              "acceptedAnswer": {"@type": "Answer", "text": unescape(a)}} for q, a in faqs]})
     data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
     return f'<script type="application/ld+json">{data}</script>'
+
+
+def author_of(post):
+    return next(a for a in AUTHORS if a["slug"] == post["author"])
+
+
+def author_schema(post):
+    au = author_of(post)
+    person = {"@type": "Person", "name": au["name"], "url": f"authors.html#{au['slug']}"}
+    if au["same_as"]:
+        person["sameAs"] = au["same_as"]
+    return person
 
 
 def short(h1):
@@ -231,6 +245,11 @@ def write_post(post, posts, live):
                              key=lambda p: p["cluster"] != post["cluster"])
     recent = recent[:4]
     label = CAT_LABEL[post["cat"]]
+    au = author_of(post)
+    first = au["name"].split()[0]
+    card = au.get("card") or re.split(r"(?<=[.:])\s", au["bio"])[0]
+    extra = ('\n          <a class="more" href="case-writing.html">Read my writing samples →</a>'
+             if au["slug"] == "zahida-misher" else "")
     zombie = f'<a href="{NEWS_SLUG}.html">SEO Zombie</a><span>›</span>' if post["cat"] == "news" else ""
     dated = f'<time datetime="{post["published"]}">{post["date_label"]}</time>'
     if post.get("updated_label"):
@@ -247,8 +266,8 @@ def write_post(post, posts, live):
       <h1>{escape(post["h1"])}</h1>
       <p class="dek">{escape(post["desc"])}</p>
       <div class="byline">
-        <img src="assets/portrait.svg" alt="">
-        <span><strong>{NAME}</strong></span>
+        <img src="assets/authors/{au["slug"]}.jpg" alt="">
+        <span><strong><a href="authors.html#{au["slug"]}">{escape(au["name"])}</a></strong></span>
         <span class="dot">·</span><span>{dated}</span>
         <span class="dot">·</span><span>{post["mins"]} min read</span>
       </div>
@@ -274,13 +293,12 @@ def write_post(post, posts, live):
     out.append(body)
     out.append(f"""
       <div class="author-card">
-        <img src="assets/portrait.svg" alt="">
+        <img src="assets/authors/{au["slug"]}.jpg" alt="">
         <div>
           <p class="eyebrow" style="margin-bottom: 6px">Written by</p>
-          <h3>{NAME}</h3>
-          <p class="muted">SEO Content Manager at ImagineArt. I build topical authority and the content systems that keep it growing.</p>
-          <a class="more" href="authors.html#zahida-misher">More about Zahida →</a>
-          <a class="more" href="case-writing.html">Read my writing samples →</a>
+          <h3>{escape(au["name"])}</h3>
+          <p class="muted">{escape(card)}</p>
+          <a class="more" href="authors.html#{au["slug"]}">More about {escape(first)} →</a>{extra}
         </div>
       </div>
     </article>
@@ -815,7 +833,9 @@ AUTHORS = [
             "not optimizing pages, she’s bringing marketers and founders together for small community events "
             "and hanging out with her cats.",
      "knows": ["SEO", "Content strategy", "Growth marketing", "Keyword research"],
-     "links": [("More about Zahida", "about.html")], "same_as": []},
+     "card": "SEO Content Manager at ImagineArt. I build topical authority and the content systems that keep it growing.",
+     "links": [("More about Zahida", "about.html"), ("LinkedIn", "https://www.linkedin.com/in/misher/")],
+     "same_as": ["https://www.linkedin.com/in/misher/"]},
     {"slug": "nauman-chaudhry", "name": "Nauman Chaudhry", "niche": "Product engineering", "color": "ink",
      "role": "Product agnostic engineer",
      "bio": "Nauman Chaudhry is a product agnostic engineer: give Nauman any product, in any field, and it gets "

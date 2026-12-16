@@ -48,6 +48,11 @@
       "permanent": true
     },
     {
+      "source": "/blog-post-examples.html",
+      "destination": "/resources/blog-post-examples/",
+      "permanent": true
+    },
+    {
       "source": "/case-chatly.html",
       "destination": "/work/chatly/",
       "permanent": true
@@ -173,6 +178,11 @@
       "permanent": true
     },
     {
+      "source": "/link-building-tools.html",
+      "destination": "/resources/link-building-tools/",
+      "permanent": true
+    },
+    {
       "source": "/resources.html",
       "destination": "/resources/",
       "permanent": true
@@ -220,6 +230,11 @@
     {
       "source": "/what-is-ai-seo.html",
       "destination": "/resources/what-is-ai-seo/",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-an-seo-report.html",
+      "destination": "/resources/what-is-an-seo-report/",
       "permanent": true
     },
     {
