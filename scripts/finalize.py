@@ -7,7 +7,7 @@ Run it after any build script (they write flat name.html files at the root):
 
 It is safe to re-run. It:
   - moves flat pages to folder URLs: case-*.html -> /work/<slug>/,
-    posts -> /resources/<slug>/, work/about/contact/resources -> /<name>/
+    posts -> /resources/<slug>/, work/about/contact/resources/authors -> /<name>/
   - rewrites relative links and asset paths to root-relative ones
   - adds a self-referencing canonical tag and a plain HTML main nav to every page
   - writes sitemap.xml, robots.txt and vercel.json (301s from the old .html URLs)
@@ -24,7 +24,7 @@ from pathlib import Path
 SITE_URL = os.environ.get("SITE_URL", "https://misher-portfolio.vercel.app").rstrip("/")
 
 ROOT = Path(__file__).resolve().parent.parent
-CORE = {"work", "about", "contact", "resources"}
+CORE = {"work", "about", "contact", "resources", "authors"}
 # Case study file slug -> URL slug, where they differ.
 WORK_SLUGS = {"imagineart-programmatic": "imagineart-programmatic-seo"}
 NAV = [("home", "/", "Home"), ("work", "/work/", "Work"), ("about", "/about/", "About"),

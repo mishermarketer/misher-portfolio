@@ -111,6 +111,7 @@ def load(slug):
         "cluster": brief["cluster"][0], "cat": cat,
         "art": f"covers/{slug}.jpg",
         "published": PUBLISHED[0], "modified": PUBLISHED[0], "date_label": PUBLISHED[1],
+        "author": brief.get("author", "zahida-misher"),
     }
     if cat == "news":
         # News posts carry their own dates and beat in the front matter. The
@@ -278,7 +279,7 @@ def write_post(post, posts, live):
           <p class="eyebrow" style="margin-bottom: 6px">Written by</p>
           <h3>{NAME}</h3>
           <p class="muted">SEO Content Manager at ImagineArt. I build topical authority and the content systems that keep it growing.</p>
-          <a class="more" href="about.html">More about Zahida →</a>
+          <a class="more" href="authors.html#zahida-misher">More about Zahida →</a>
           <a class="more" href="case-writing.html">Read my writing samples →</a>
         </div>
       </div>
@@ -377,6 +378,7 @@ def write_resources(P):
       <button class="chip" data-filter="note" aria-pressed="false"><span class="ico sm" data-icon="note"></span>Notes</button>
       <button class="chip" data-filter="freebie" aria-pressed="false"><span class="ico sm" data-icon="gift"></span>Freebies</button>
       <a class="chip" href="{NEWS_SLUG}.html"><span class="ico sm" data-icon="clock"></span>News</a>
+      <a class="chip" href="authors.html"><span class="ico sm" data-icon="doc"></span>Authors</a>
     </div>
   </header>
 
@@ -721,7 +723,8 @@ def write_news(P):
         if key not in live_beats:
             continue
         html += f'      <button class="chip" data-filter="{key}" aria-pressed="false"><span class="ico sm" data-icon="{icon}"></span>{label}</button>\n'
-    html += f"""    </div>
+    html += f"""      <a class="chip" href="authors.html"><span class="ico sm" data-icon="doc"></span>Authors</a>
+    </div>
   </header>
 
 {news_top(P)}
@@ -801,6 +804,188 @@ def write_news(P):
     (ROOT / f"{NEWS_SLUG}.html").write_text(html)
 
 
+# The authors shelf (/authors/). Each author is a book: spine on the shelf,
+# bio on the first page, their posts as a table of contents after it.
+# A post's author comes from "author" in its brief (default: zahida-misher).
+AUTHORS = [
+    {"slug": "zahida-misher", "name": "Zahida Misher", "niche": "SEO, content & growth", "color": "lilac",
+     "role": "SEO, content and growth marketer",
+     "bio": "Zahida Misher is an SEO, content and growth marketer. She builds content systems that rank, "
+            "writes copy that sounds human, and gets oddly excited about a clean keyword cluster. When she’s "
+            "not optimizing pages, she’s bringing marketers and founders together for small community events "
+            "and hanging out with her cats.",
+     "knows": ["SEO", "Content strategy", "Growth marketing", "Keyword research"],
+     "links": [("More about Zahida", "about.html")], "same_as": []},
+    {"slug": "nauman-chaudhry", "name": "Nauman Chaudhry", "niche": "Product engineering", "color": "ink",
+     "role": "Product agnostic engineer",
+     "bio": "Nauman Chaudhry is a product agnostic engineer: give Nauman any product, in any field, and it gets "
+            "built with whatever stack it needs. That has meant 25+ shipped products across health, education, "
+            "events, retail and law, six of them Nauman’s own under Opstin Technologies, including AutoCaption "
+            "Studio and Brinn. The rules: small first, working software often, and write everything down so the "
+            "next developer never has to guess.",
+     "knows": ["Product engineering", "Next.js", "React", "Node.js", "AI products"],
+     "links": [("naumanchaudhry.me", "https://www.naumanchaudhry.me/about")],
+     "same_as": ["https://www.naumanchaudhry.me/about"]},
+    {"slug": "shayan-shahzad", "name": "Shayan Shahzad", "niche": "Organic growth & SEO", "color": "gold",
+     "role": "Organic growth and SEO specialist",
+     "bio": "Shayan Shahzad has spent seven years turning search engines into growth engines. The way Shayan "
+            "sees it, SEO today is less about keywords and more about how people and algorithms think, and the "
+            "work sits where the two meet: content that blends creativity, data and AI, built to be found on "
+            "Google and in LLM answers alike. Based in Karachi, with a habit of asking LinkedIn the questions "
+            "everyone else is quietly thinking.",
+     "knows": ["SEO", "Organic growth", "Content writing", "AI search"],
+     "links": [("LinkedIn", "https://www.linkedin.com/in/shayan-shahzad1/")],
+     "same_as": ["https://www.linkedin.com/in/shayan-shahzad1/"]},
+    {"slug": "jazib-ali", "name": "Jazib Ali", "niche": "Creative tech & VFX", "color": "amber",
+     "role": "Creative technologist and director",
+     "bio": "Jazib Ali is a self-taught creative technologist and director from Karachi who builds moving images, "
+            "live environments and the systems behind them, from the first idea to the final frame. The work runs "
+            "from music films and projection mapping to realtime visuals, 3D and VFX, including stage visuals for "
+            "Coachella 2025. Half art, half engineering: build the setup, then perform it.",
+     "knows": ["VFX", "Motion design", "Realtime visuals", "Projection mapping", "Generative pipelines"],
+     "links": [("jazibali360.com", "https://jazibali360.com/")], "same_as": ["https://jazibali360.com/"]},
+]
+BOOK_ROWS = 6  # contents entries per page
+
+
+def write_authors(P):
+    title = "Authors: the people behind Search Notes and SEO Zombie"
+    desc = ("Meet the authors of Search Notes and SEO Zombie: SEO, content, growth, product engineering and "
+            "creative technology. Pick a book off the shelf to read their bio and everything they’ve written.")
+    posts = list(reversed(list(P.values())))  # newest first
+    people = []
+    for au in AUTHORS:
+        au["posts"] = [p for p in posts if p["author"] == au["slug"]]
+        people.append({"@type": "Person", "@id": f"#{au['slug']}", "name": au["name"], "jobTitle": au["role"],
+                       "description": au["bio"], "image": f"assets/authors/{au['slug']}.jpg",
+                       "knowsAbout": au["knows"], **({"sameAs": au["same_as"]} if au["same_as"] else {})})
+    data = json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": "Authors", "headline": title, "description": desc,
+         "mainEntity": {"@type": "ItemList", "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "item": person} for i, person in enumerate(people)]}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "index.html"},
+            {"@type": "ListItem", "position": 2, "name": "Resources", "item": "resources.html"},
+            {"@type": "ListItem", "position": 3, "name": "Authors"}]}]},
+        ensure_ascii=False).replace("</", "<\\/")
+    html = HEAD.format(title=escape(title), desc=escape(desc),
+                       schema=f'<script type="application/ld+json">{data}</script>', page="authors")
+    html += """
+<main class="wrap wide mag">
+
+  <!-- Masthead -->
+  <header class="card masthead reveal" data-no-tilt>
+    <div class="mast-title">
+      <p class="eyebrow">Resources · Who writes this</p>
+      <h1>The <em>Authors</em></h1>
+      <p class="muted">Every guide, note and dispatch on this site has a person behind it. Pick a book off the shelf to read who they are and everything they’ve written.</p>
+    </div>
+    <div class="mast-cats chips">
+      <a class="chip" href="resources.html"><span class="ico sm" data-icon="back"></span>Search Notes</a>
+      <a class="chip" href="seo-zombie.html"><span class="ico sm" data-icon="clock"></span>SEO Zombie</a>
+    </div>
+  </header>
+
+  <!-- The shelf -->
+  <section class="card shelf-card reveal" data-no-tilt aria-label="Bookshelf of authors">
+    <div class="shelf" data-shelf>
+      <span class="bookend" aria-hidden="true"></span>
+"""
+    heights = [404, 436, 416, 372]
+    for i, au in enumerate(AUTHORS):
+        n = len(au["posts"])
+        count = f"{n} {'story' if n == 1 else 'stories'}" if n else "Chapter one soon"
+        html += (f'      <a class="spine c-{au["color"]}" href="#{au["slug"]}" data-book="{au["slug"]}" '
+                 f'style="--h: {heights[i % 4]}px" aria-label="Open {escape(au["name"])}’s book: {escape(au["niche"])}">\n'
+                 f'        <span class="sp-band" aria-hidden="true"></span>\n'
+                 f'        <span class="sp-text"><span class="sp-name">{escape(au["name"])}</span>'
+                 f'<span class="sp-niche">{escape(au["niche"])}</span></span>\n'
+                 f'        <span class="sp-count">{count}</span>\n'
+                 f'        <span class="sp-tip" aria-hidden="true"><b>{escape(au["niche"])}</b>{escape(au["name"])}'
+                 f'<i>{count} · Open the book</i></span>\n'
+                 f'      </a>\n')
+    html += """      <a class="spine pub c-orchid" href="resources.html" style="--h: 352px">
+        <span class="sp-band" aria-hidden="true"></span><span class="sp-text"><span class="sp-name">Search Notes</span><span class="sp-niche">Guides, tools, notes</span></span>
+      </a>
+      <a class="spine pub c-dark" href="seo-zombie.html" style="--h: 330px">
+        <span class="sp-band" aria-hidden="true"></span><span class="sp-text"><span class="sp-name">SEO Zombie</span><span class="sp-niche">The news desk</span></span>
+      </a>
+      <span class="plant" aria-hidden="true"><i></i><i></i><i></i><b></b></span>
+    </div>
+    <div class="plank" aria-hidden="true"></div>
+    <p class="shelf-hint muted">Click a book to open it</p>
+  </section>
+
+  <!-- Book pages: read by authors.js, and the plain-HTML version of each book. -->
+  <div class="book-src" hidden>
+"""
+    for au in AUTHORS:
+        links = " ".join(f'<a href="{u}"{"" if u.endswith(".html") else " rel=\"noopener\""}>{escape(t)} ↗</a>'
+                         for t, u in au["links"])
+        pages = [f"""      <section class="pg pg-bio">
+        <img src="assets/authors/{au["slug"]}.jpg" alt="{escape(au["name"])}" width="640" height="640" loading="lazy">
+        <p class="pg-eyebrow">{escape(au["niche"])}</p>
+        <h2>{escape(au["name"])}</h2>
+        <p>{escape(au["bio"])}</p>
+        <p class="pg-links">{links}</p>
+      </section>
+"""]
+        items = au["posts"]
+        chunks = [items[i:i + BOOK_ROWS] for i in range(0, len(items), BOOK_ROWS)]
+        for ci, chunk in enumerate(chunks):
+            rows = "".join(
+                f'<li><a href="{p["slug"]}.html"><span class="toc-meta">{CAT_LABEL[p["cat"]]} · {p["date_label"]}</span>'
+                f'<span class="toc-title">{escape(p["h1"])}</span></a></li>' for p in chunk)
+            head = (f'<p class="pg-eyebrow">Contents</p><h3>{len(items)} {"story" if len(items) == 1 else "stories"} '
+                    f'by {escape(au["name"].split()[0])}</h3>' if ci == 0 else
+                    f'<p class="pg-eyebrow">Contents, continued</p>')
+            pages.append(f'      <section class="pg pg-toc">{head}<ol start="{ci * BOOK_ROWS + 1}">{rows}</ol></section>\n')
+        if not items:
+            pages.append(f"""      <section class="pg pg-soon">
+        <p class="pg-eyebrow">Contents</p>
+        <h3>Chapter one is being written</h3>
+        <p>{escape(au["name"].split()[0])}’s first pieces for Search Notes and SEO Zombie are on the way. Until then, the shelf has plenty to read.</p>
+        <p class="pg-links"><a href="resources.html">Read Search Notes →</a> <a href="seo-zombie.html">Read SEO Zombie →</a></p>
+      </section>
+""")
+        elif len(pages) % 2:
+            pages.append("""      <section class="pg pg-end">
+        <p class="pg-eyebrow">The end, for now</p>
+        <h3>More chapters every week</h3>
+        <p class="pg-links"><a href="resources.html">All of Search Notes →</a> <a href="seo-zombie.html">The latest news →</a></p>
+      </section>
+""")
+        html += (f'    <article class="book" id="{au["slug"]}" data-author="{au["slug"]}" data-color="{au["color"]}" '
+                 f'data-name="{escape(au["name"])}" data-niche="{escape(au["niche"])}">\n' + "".join(pages) + "    </article>\n")
+    html += f"""  </div>
+
+  <p class="footer">© <span data-year></span> {NAME}</p>
+</main>
+
+<!-- The reading room: the opened book lives here -->
+<div class="reader" data-reader hidden role="dialog" aria-modal="true" aria-label="Author book">
+  <button class="reader-close btn" type="button" data-close aria-label="Close the book"><span>Close</span></button>
+  <div class="book3d" data-book3d>
+    <div class="b-spine" data-spine></div>
+    <div class="b-page b-left" data-left></div>
+    <div class="b-page b-right" data-right></div>
+    <div class="b-leaf b-cover" data-cover><div class="b-face b-front" data-cover-front></div><div class="b-face b-back b-page" data-cover-back></div></div>
+  </div>
+  <div class="reader-nav">
+    <button class="btn" type="button" data-prev aria-label="Previous page"><span>← Back</span></button>
+    <span class="reader-folio" data-folio aria-live="polite"></span>
+    <button class="btn" type="button" data-next aria-label="Next page"><span>Next →</span></button>
+  </div>
+</div>
+
+<script src="app.js?v=2"></script>
+<script src="authors.js?v=2"></script>
+</body>
+</html>
+"""
+    (ROOT / "authors.html").write_text(html)
+
+
 def main():
     posts = [load(s) for s in POSTS]
     live = set(POSTS)
@@ -808,6 +993,7 @@ def main():
         write_post(p, posts, live)
     write_resources({p["slug"]: p for p in posts})
     write_news({p["slug"]: p for p in posts})
+    write_authors({p["slug"]: p for p in posts})
     pages = write_archive_pages(list(reversed(posts)), "resources.html", "/resources/", "resources",
                                 "Search Notes", "Resources", "Search Notes home", "All posts")
     write_archive_pages([p for p in reversed(posts) if p["slug"] in NEWS_POSTS], f"{NEWS_SLUG}.html",
