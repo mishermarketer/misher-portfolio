@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="470" fill="#E9DDE7"/>
+  <rect x="40" y="36" width="720" height="398" rx="22" fill="#1B181D"/>
+  <circle cx="74" cy="68" r="6" fill="#FF8552"/><circle cx="94" cy="68" r="6" fill="#D3AED3"/><circle cx="114" cy="68" r="6" fill="#F2C766"/>
+  <text x="72" y="112" fill="#F4EEF2" font-size="24" font-weight="700">Google v. SerpApi: the case so far</text>
+  <text x="72" y="138" fill="#B8ADB6" font-size="14">US District Court, N.D. California, No. 4:25-cv-10826</text>
+  <path d="M200 178V400" stroke="#302B33" stroke-width="3"/>
+  <text x="180" y="183" fill="#B8ADB6" font-size="13" text-anchor="end">Dec 19, 2025</text>
+  <circle cx="200" cy="178" r="7" fill="#D3AED3"/>
+  <text x="224" y="179" fill="#F4EEF2" font-size="15" font-weight="700">Google sues SerpApi</text>
+  <text x="224" y="197" fill="#7E7480" font-size="12">DMCA claims over getting around SearchGuard</text>
+  <text x="180" y="227" fill="#B8ADB6" font-size="13" text-anchor="end">Jul 20, 2026</text>
+  <circle cx="200" cy="222" r="7" fill="#D3AED3"/>
+  <text x="224" y="223" fill="#F4EEF2" font-size="15" font-weight="700">First complaint dismissed</text>
+  <text x="224" y="241" fill="#7E7480" font-size="12">Google allowed to amend</text>
+  <text x="180" y="272" fill="#B8ADB6" font-size="13" text-anchor="end">Aug 10, 2026</text>
+  <circle cx="200" cy="267" r="7" fill="#D3AED3"/>
+  <text x="224" y="268" fill="#F4EEF2" font-size="15" font-weight="700">Amended complaint filed</text>
+  <text x="224" y="286" fill="#7E7480" font-size="12"></text>
+  <text x="180" y="316" fill="#B8ADB6" font-size="13" text-anchor="end">Nov 9, 2026</text>
+  <circle cx="200" cy="311" r="7" fill="#D3AED3"/>
+  <text x="224" y="312" fill="#F4EEF2" font-size="15" font-weight="700">Amended complaint dismissed</text>
+  <text x="224" y="330" fill="#7E7480" font-size="12">Leave to amend again</text>
+  <text x="180" y="361" fill="#B8ADB6" font-size="13" text-anchor="end">Dec 10, 2026</text>
+  <circle cx="200" cy="356" r="9" fill="#FF8552"/>
+  <text x="224" y="357" fill="#F4EEF2" font-size="15" font-weight="700">Second amended complaint</text>
+  <text x="224" y="375" fill="#7E7480" font-size="12">24 pages; names Getty Images and Musixmatch</text>
+  <text x="180" y="405" fill="#B8ADB6" font-size="13" text-anchor="end">Jan 11, 2027</text>
+  <circle cx="200" cy="400" r="9" fill="#F2C766"/>
+  <text x="224" y="401" fill="#F4EEF2" font-size="15" font-weight="700">SerpApi&#x27;s response due</text>
+  <text x="224" y="419" fill="#7E7480" font-size="12">Answer or a new motion to dismiss</text>
+</svg>

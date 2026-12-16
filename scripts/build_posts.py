@@ -40,6 +40,8 @@ POSTS = [
     "ahrefs-alternatives", "how-to-build-backlinks", "influencer-content-strategy",
     "ahrefs-vs-semrush-vs-moz", "content-marketing-tools",
     "what-is-keyword-difficulty", "ahrefs-review",
+    # SEO Zombie news, newest last.
+    "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit",
 ]
 
 CAT_LABEL = {"guide": "Guide", "tool": "Tool", "note": "Note", "freebie": "Freebie", "news": "News"}
@@ -65,6 +67,8 @@ FIXUPS = {
 
 def category(fmt):
     f = fmt.lower()
+    if f.startswith("news"):
+        return "news"
     if "template" in f:
         return "freebie"
     if any(k in f for k in ("comparison", "pricing", "review", "roundup")):
@@ -101,12 +105,30 @@ def load(slug):
     h1 = h1.replace("**", "").strip()
     words = len(re.findall(r"\b\w+\b", art))
     cat = category(brief["format"])
-    return {
+    post = {
         "slug": slug, "h1": h1, "md": art, "words": words, "mins": max(3, round(words / 230)),
         "title": field("Meta title"), "desc": field("Meta description"),
         "cluster": brief["cluster"][0], "cat": cat,
         "art": f"covers/{slug}.jpg",
+        "published": PUBLISHED[0], "modified": PUBLISHED[0], "date_label": PUBLISHED[1],
     }
+    if cat == "news":
+        # News posts carry their own dates and beat in the front matter. The
+        # cover is shared by every post on the same beat (assets/covers/news-<beat>.jpg).
+        front = dict(re.findall(r"^(\w+):\s*(.+)$", raw.split("---")[1], re.M))
+        post.update(beat=front["beat"], art=f"covers/news-{front['beat']}.jpg",
+                    published=front["published"], modified=front.get("updated", front["published"]),
+                    developing=front.get("developing") == "true")
+        post["date_label"] = day_label(post["published"])
+        post["updated_label"] = day_label(post["modified"]) if post["modified"] != post["published"] else ""
+    return post
+
+
+def day_label(iso):
+    """2026-12-16 -> 16 Dec 2026, matching PUBLISHED[1]."""
+    from datetime import date
+    d = date.fromisoformat(iso)
+    return f"{d.day} {d.strftime('%b %Y')}"
 
 
 def render_body(post, live):
@@ -175,15 +197,19 @@ HEAD = """<!doctype html>
 
 
 def schema(post, faqs):
-    graph = [
-        {"@type": "BlogPosting", "headline": post["h1"], "description": post["desc"],
-         "datePublished": PUBLISHED[0], "dateModified": PUBLISHED[0], "image": f"assets/{post['art']}",
-         "author": {"@type": "Person", "name": NAME, "url": "about.html"}},
-        {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": "index.html"},
-            {"@type": "ListItem", "position": 2, "name": "Resources", "item": "resources.html"},
-            {"@type": "ListItem", "position": 3, "name": post["h1"]}]},
-    ]
+    news = post["cat"] == "news"
+    crumbs = [{"@type": "ListItem", "position": 1, "name": "Home", "item": "index.html"},
+              {"@type": "ListItem", "position": 2, "name": "Resources", "item": "resources.html"}]
+    if news:
+        crumbs.append({"@type": "ListItem", "position": 3, "name": "SEO Zombie", "item": f"{NEWS_SLUG}.html"})
+    crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": post["h1"]})
+    article = {"@type": "NewsArticle" if news else "BlogPosting", "headline": post["h1"], "description": post["desc"],
+               "datePublished": post["published"], "dateModified": post["modified"], "image": f"assets/{post['art']}",
+               "author": {"@type": "Person", "name": NAME, "url": "about.html"}}
+    if news:
+        article["publisher"] = {"@type": "Person", "name": NAME, "url": "about.html"}
+        article["articleSection"] = "SEO Zombie"
+    graph = [article, {"@type": "BreadcrumbList", "itemListElement": crumbs}]
     if faqs:
         graph.append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": unescape(q),
@@ -204,19 +230,25 @@ def write_post(post, posts, live):
                              key=lambda p: p["cluster"] != post["cluster"])
     recent = recent[:4]
     label = CAT_LABEL[post["cat"]]
+    zombie = f'<a href="{NEWS_SLUG}.html">SEO Zombie</a><span>›</span>' if post["cat"] == "news" else ""
+    dated = f'<time datetime="{post["published"]}">{post["date_label"]}</time>'
+    if post.get("updated_label"):
+        dated += f' · Updated <time datetime="{post["modified"]}">{post["updated_label"]}</time>'
+    if post.get("developing"):
+        dated += " · Developing story"
     out = [HEAD.format(title=escape(post["title"]), desc=escape(post["desc"]),
                        schema=schema(post, faqs), page="post")]
     out.append(f"""<main class="wrap wide">
 
   <header class="card post-hero reveal" data-no-tilt>
     <div class="post-hero-text">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>›</span><a href="resources.html">Resources</a><span>›</span><span aria-current="page">{escape(short(post["h1"]))}</span></nav>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>›</span><a href="resources.html">Resources</a><span>›</span>{zombie}<span aria-current="page">{escape(short(post["h1"]))}</span></nav>
       <h1>{escape(post["h1"])}</h1>
       <p class="dek">{escape(post["desc"])}</p>
       <div class="byline">
         <img src="assets/portrait.svg" alt="">
         <span><strong>{NAME}</strong></span>
-        <span class="dot">·</span><span>{PUBLISHED[1]}</span>
+        <span class="dot">·</span><span>{dated}</span>
         <span class="dot">·</span><span>{post["mins"]} min read</span>
       </div>
     </div>
@@ -295,7 +327,7 @@ def write_post(post, posts, live):
 # ---------- Resources page ----------
 
 def meta(p, date=True):
-    extra = f"<span>{PUBLISHED[1]}</span>" if date else ""
+    extra = f"<span>{p['date_label']}</span>" if date else ""
     return f'<div class="meta"><span class="cat">{CAT_LABEL[p["cat"]]}</span>{extra}</div>'
 
 
@@ -454,7 +486,8 @@ def write_resources(P):
     html += f"""    </div>
   </section>
 
-{archive(list(reversed(P.values())), 1, "resources.html", "/resources/", "All posts")[0]}
+{archive(list(reversed(P.values())), 1, "resources.html", "/resources/", "All posts",
+         skip=set(re.findall(r'href="([a-z0-9-]+)\.html" data-cat', html)))[0]}
   <p class="card empty" data-empty hidden>Nothing here yet. Check back soon.</p>
 
   <!-- Newsletter -->
@@ -506,19 +539,27 @@ def pager(first, base, n, total):
     return "".join(out)
 
 
-def card(p):
-    return (f'      <a class="img-story top" href="{p["slug"]}.html" data-cat="{p["cat"]}"><div class="thumb"><img class="art" src="assets/{p["art"]}" alt=""></div>'
+def card(p, key="cat"):
+    return (f'      <a class="img-story top" href="{p["slug"]}.html" data-cat="{p.get(key, p["cat"])}"><div class="thumb"><img class="art" src="assets/{p["art"]}" alt=""></div>'
             f'<div class="meta"><span class="cat">{CAT_LABEL[p["cat"]]}</span><span>{p["mins"]} min read</span></div><h3>{escape(p["h1"])}</h3></a>\n')
 
 
-def archive(items, n, first, base, heading):
-    """One page of a paginated list, newest first. Returns (html, total pages)."""
+def archive(items, n, first, base, heading, skip=(), key="cat"):
+    """One page of a paginated list, newest first. Returns (html, total pages).
+
+    skip: slugs already shown elsewhere on the same page (the Resources
+    magazine layout), left out so no post appears twice. If that leaves
+    nothing, only the heading and the page links show.
+    """
     total = max(1, -(-len(items) // PER_PAGE))
-    chunk = items[(n - 1) * PER_PAGE:n * PER_PAGE]
-    html = (f'  <section class="card recent reveal" id="all-posts" data-no-tilt data-section>\n'
-            f'    <div class="recent-head"><h2>{heading}</h2><span class="muted">Page {n} of {total}</span></div>\n'
-            f'    <div class="recent-grid">\n' + "".join(card(p) for p in chunk) + "    </div>\n"
-            + pager(first, base, n, total) + "  </section>\n")
+    chunk = [p for p in items[(n - 1) * PER_PAGE:n * PER_PAGE] if p["slug"] not in skip]
+    if not chunk and total < 2:
+        return "", total
+    grid = ('    <div class="recent-grid">\n' + "".join(card(p, key) for p in chunk) + "    </div>\n") if chunk else ""
+    head = heading if chunk else "Browse every post"
+    html = (f'  <section class="card recent reveal" id="all-posts" data-no-tilt{" data-section" if chunk else ""}>\n'
+            f'    <div class="recent-head"><h2>{head}</h2><span class="muted">Page {n} of {total}</span></div>\n'
+            + grid + pager(first, base, n, total) + "  </section>\n")
     return html, total
 
 
@@ -565,7 +606,7 @@ def write_archive_pages(items, first, base, folder, label, eyebrow, back_label, 
 NEWS_SLUG = "seo-zombie"
 # Slugs of published news posts (from POSTS). They fill "Latest dispatches",
 # 8 to a page, newest first; older ones go to /resources/seo-zombie/page/<n>/.
-NEWS_POSTS = []
+NEWS_POSTS = ["google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit"]
 NEWS_BEATS = [("algorithm", "chart", "Algorithm weather",
                "Core and spam updates, ranking volatility and what Google actually confirmed."),
               ("ai", "search", "AI search",
@@ -684,7 +725,7 @@ def write_news(P):
         latest = "".join(f'      <a class="note-row" href="{p["slug"]}.html"><span class="ico sm" data-icon="clock"></span>'
                          f'<div><span class="who">News · {p["mins"]} min</span><h4>{escape(p["h1"])}</h4></div></a>\n'
                          for p in dispatches[:3])
-        listing = archive(dispatches, 1, f"{NEWS_SLUG}.html", f"/resources/{NEWS_SLUG}/", "All dispatches")[0]
+        listing = archive(dispatches, 1, f"{NEWS_SLUG}.html", f"/resources/{NEWS_SLUG}/", "All dispatches", key="beat")[0]
     else:
         latest = ('      <p class="empty" data-empty>The first dispatch rises soon. '
                   'Subscribe below and it lands in your inbox.</p>\n')

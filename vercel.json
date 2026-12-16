@@ -72,6 +72,11 @@
       "permanent": true
     },
     {
+      "source": "/chatgpt-business-hub-auto-publish.html",
+      "destination": "/resources/chatgpt-business-hub-auto-publish/",
+      "permanent": true
+    },
+    {
       "source": "/contact.html",
       "destination": "/contact/",
       "permanent": true
@@ -92,8 +97,18 @@
       "permanent": true
     },
     {
+      "source": "/google-december-2026-core-update.html",
+      "destination": "/resources/google-december-2026-core-update/",
+      "permanent": true
+    },
+    {
       "source": "/google-search-console-vs-google-analytics.html",
       "destination": "/resources/google-search-console-vs-google-analytics/",
+      "permanent": true
+    },
+    {
+      "source": "/google-serpapi-lawsuit.html",
+      "destination": "/resources/google-serpapi-lawsuit/",
       "permanent": true
     },
     {
