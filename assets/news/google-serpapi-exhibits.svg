@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="380" fill="#E9DDE7"/>
+  <rect x="40" y="36" width="720" height="308" rx="22" fill="#1B181D"/>
+  <circle cx="74" cy="68" r="6" fill="#FF8552"/><circle cx="94" cy="68" r="6" fill="#D3AED3"/><circle cx="114" cy="68" r="6" fill="#F2C766"/>
+  <text x="72" y="112" fill="#F4EEF2" font-size="24" font-weight="700">20 examples, four kinds of content</text>
+  <text x="72" y="138" fill="#B8ADB6" font-size="14">What Google says SerpApi scraped, per the exhibits to its new complaint</text>
+  <rect x="72" y="166" width="159" height="134" rx="16" fill="#252128"/>
+  <rect x="72" y="166" width="159" height="5" rx="2.5" fill="#D3AED3"/>
+  <text x="90" y="206" fill="#F4EEF2" font-size="15" font-weight="700">Getty Images</text>
+  <text x="90" y="228" fill="#D3AED3" font-size="12" font-weight="700">5 examples</text>
+  <text x="90" y="252" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Photos in Knowledge</text><text x="90" y="268" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Panels, e.g. Muhammad</text><text x="90" y="284" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Ali, Jerry Rice</text>
+  <rect x="243" y="166" width="159" height="134" rx="16" fill="#252128"/>
+  <rect x="243" y="166" width="159" height="5" rx="2.5" fill="#F2C766"/>
+  <text x="261" y="206" fill="#F4EEF2" font-size="15" font-weight="700">Musixmatch</text>
+  <text x="261" y="228" fill="#F2C766" font-size="12" font-weight="700">5 examples</text>
+  <text x="261" y="252" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Song lyrics shown</text><text x="261" y="268" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">in Search, e.g.</text><text x="261" y="284" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">“Stairway to Heaven”</text>
+  <rect x="414" y="166" width="159" height="134" rx="16" fill="#252128"/>
+  <rect x="414" y="166" width="159" height="5" rx="2.5" fill="#FF8552"/>
+  <text x="432" y="206" fill="#F4EEF2" font-size="15" font-weight="700">Reddit</text>
+  <text x="432" y="228" fill="#FF8552" font-size="12" font-weight="700">5 examples</text>
+  <text x="432" y="252" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Reddit content</text><text x="432" y="268" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">shown in Google</text><text x="432" y="284" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">results</text>
+  <rect x="585" y="166" width="159" height="134" rx="16" fill="#252128"/>
+  <rect x="585" y="166" width="159" height="5" rx="2.5" fill="#D3AED3"/>
+  <text x="603" y="206" fill="#F4EEF2" font-size="15" font-weight="700">Google reviews</text>
+  <text x="603" y="228" fill="#D3AED3" font-size="12" font-weight="700">5 examples</text>
+  <text x="603" y="252" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">User reviews</text><text x="603" y="268" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">shown in Google</text><text x="603" y="284" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">results</text>
+  <text x="72" y="328" fill="#7E7480" font-size="11">Five per exhibit, as counted by Search Engine Roundtable. PPC Land counts 23, including three in the complaint itself.</text>
+</svg>
