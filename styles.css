@@ -334,6 +334,7 @@ details p { padding-bottom: 18px; color: var(--muted); }
 .article ul { padding-left: 20px; }
 .article li { margin-bottom: 6px; }
 .article figure { margin: 24px 0; }
+.article figure img { width: 100%; height: auto; border-radius: 14px; }
 .article figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .pager a { padding: 18px 20px; text-decoration: none; color: var(--ink); }
