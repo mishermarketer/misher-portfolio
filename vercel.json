@@ -1,0 +1,205 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/about.html",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/ahrefs-alternatives.html",
+      "destination": "/resources/ahrefs-alternatives/",
+      "permanent": true
+    },
+    {
+      "source": "/ahrefs-pricing.html",
+      "destination": "/resources/ahrefs-pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/ahrefs-review.html",
+      "destination": "/resources/ahrefs-review/",
+      "permanent": true
+    },
+    {
+      "source": "/ahrefs-vs-semrush.html",
+      "destination": "/resources/ahrefs-vs-semrush/",
+      "permanent": true
+    },
+    {
+      "source": "/ahrefs-vs-semrush-vs-moz.html",
+      "destination": "/resources/ahrefs-vs-semrush-vs-moz/",
+      "permanent": true
+    },
+    {
+      "source": "/case-chatly.html",
+      "destination": "/work/chatly/",
+      "permanent": true
+    },
+    {
+      "source": "/case-downtown-dental.html",
+      "destination": "/work/downtown-dental/",
+      "permanent": true
+    },
+    {
+      "source": "/case-imagineart.html",
+      "destination": "/work/imagineart/",
+      "permanent": true
+    },
+    {
+      "source": "/case-imagineart-programmatic.html",
+      "destination": "/work/imagineart-programmatic-seo/",
+      "permanent": true
+    },
+    {
+      "source": "/case-imagineart-recovery.html",
+      "destination": "/work/imagineart-recovery/",
+      "permanent": true
+    },
+    {
+      "source": "/case-seo-teardowns.html",
+      "destination": "/work/seo-teardowns/",
+      "permanent": true
+    },
+    {
+      "source": "/case-vios.html",
+      "destination": "/work/vios/",
+      "permanent": true
+    },
+    {
+      "source": "/case-writing.html",
+      "destination": "/work/writing/",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/content-audit.html",
+      "destination": "/resources/content-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/content-marketing-tools.html",
+      "destination": "/resources/content-marketing-tools/",
+      "permanent": true
+    },
+    {
+      "source": "/content-strategy.html",
+      "destination": "/resources/content-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/google-search-console-vs-google-analytics.html",
+      "destination": "/resources/google-search-console-vs-google-analytics/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-become-an-seo-specialist.html",
+      "destination": "/resources/how-to-become-an-seo-specialist/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-build-backlinks.html",
+      "destination": "/resources/how-to-build-backlinks/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-do-seo-yourself.html",
+      "destination": "/resources/how-to-do-seo-yourself/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-turn-off-ai-mode.html",
+      "destination": "/resources/how-to-turn-off-ai-mode/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-write-a-blog-post.html",
+      "destination": "/resources/how-to-write-a-blog-post/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-write-a-content-brief.html",
+      "destination": "/resources/how-to-write-a-content-brief/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/influencer-content-strategy.html",
+      "destination": "/resources/influencer-content-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/keyword-research-checklist.html",
+      "destination": "/resources/keyword-research-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/resources.html",
+      "destination": "/resources/",
+      "permanent": true
+    },
+    {
+      "source": "/seo-content-strategy.html",
+      "destination": "/resources/seo-content-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/seo-for-small-business.html",
+      "destination": "/resources/seo-for-small-business/",
+      "permanent": true
+    },
+    {
+      "source": "/seo-is-dead.html",
+      "destination": "/resources/seo-is-dead/",
+      "permanent": true
+    },
+    {
+      "source": "/seo-report-template.html",
+      "destination": "/resources/seo-report-template/",
+      "permanent": true
+    },
+    {
+      "source": "/technical-seo-vs-on-page-seo.html",
+      "destination": "/resources/technical-seo-vs-on-page-seo/",
+      "permanent": true
+    },
+    {
+      "source": "/what-are-backlinks.html",
+      "destination": "/resources/what-are-backlinks/",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-a-content-calendar.html",
+      "destination": "/resources/what-is-a-content-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-a-title-tag.html",
+      "destination": "/resources/what-is-a-title-tag/",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-ai-seo.html",
+      "destination": "/resources/what-is-ai-seo/",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-keyword-difficulty.html",
+      "destination": "/resources/what-is-keyword-difficulty/",
+      "permanent": true
+    },
+    {
+      "source": "/work.html",
+      "destination": "/work/",
+      "permanent": true
+    }
+  ]
+}

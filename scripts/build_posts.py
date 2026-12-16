@@ -42,7 +42,17 @@ POSTS = [
     "what-is-keyword-difficulty", "ahrefs-review",
 ]
 
-CAT_LABEL = {"guide": "Guide", "tool": "Tool", "note": "Note", "freebie": "Freebie"}
+CAT_LABEL = {"guide": "Guide", "tool": "Tool", "note": "Note", "freebie": "Freebie", "news": "News"}
+
+# Posts that few other pages link to. Each is pinned into the "More from
+# Search Notes" row of the related posts listed here, so it gets real
+# internal links from pages on the same topic.
+PIN_RELATED = {
+    "how-to-become-an-seo-specialist": ["how-to-do-seo-yourself", "seo-for-small-business", "what-is-ai-seo"],
+    "how-to-build-backlinks": ["what-are-backlinks", "seo-for-small-business", "ahrefs-review"],
+    "how-to-write-a-content-brief": ["how-to-write-a-blog-post", "content-strategy", "seo-content-strategy"],
+    "what-is-keyword-difficulty": ["keyword-research-checklist", "ahrefs-vs-semrush", "how-to-do-seo-yourself"],
+}
 NOTE_ICON = {"A": "search", "B": "search", "C": "doc", "D": "target", "E": "doc", "F": "tool",
              "G": "chart", "H": "link", "I": "idea", "J": "chart", "K": "target", "L": "note", "M": "tool"}
 
@@ -189,7 +199,10 @@ def short(h1):
 def write_post(post, posts, live):
     body, toc, faqs = render_body(post, live)
     others = [p for p in posts if p["slug"] != post["slug"]]
-    recent = sorted(others, key=lambda p: p["cluster"] != post["cluster"])[:4]
+    pinned = [p for p in others if post["slug"] in PIN_RELATED.get(p["slug"], [])]
+    recent = pinned + sorted((p for p in others if p not in pinned),
+                             key=lambda p: p["cluster"] != post["cluster"])
+    recent = recent[:4]
     label = CAT_LABEL[post["cat"]]
     out = [HEAD.format(title=escape(post["title"]), desc=escape(post["desc"]),
                        schema=schema(post, faqs), page="post")]
@@ -234,6 +247,7 @@ def write_post(post, posts, live):
           <h3>{NAME}</h3>
           <p class="muted">SEO Content Manager at ImagineArt. I build topical authority and the content systems that keep it growing.</p>
           <a class="more" href="about.html">More about Zahida →</a>
+          <a class="more" href="case-writing.html">Read my writing samples →</a>
         </div>
       </div>
     </article>
@@ -330,6 +344,7 @@ def write_resources(P):
       <button class="chip" data-filter="tool" aria-pressed="false"><span class="ico sm" data-icon="tool"></span>Tools</button>
       <button class="chip" data-filter="note" aria-pressed="false"><span class="ico sm" data-icon="note"></span>Notes</button>
       <button class="chip" data-filter="freebie" aria-pressed="false"><span class="ico sm" data-icon="gift"></span>Freebies</button>
+      <a class="chip" href="{NEWS_SLUG}.html"><span class="ico sm" data-icon="clock"></span>News</a>
     </div>
   </header>
 
@@ -466,13 +481,172 @@ def write_resources(P):
     (ROOT / "resources.html").write_text(html)
 
 
+# ---------- SEO Zombie (news) page ----------
+# The News chip on Resources opens this page. Primary keyword: "seo is dead".
+NEWS_SLUG = "seo-is-dead"
+NEWS_BEATS = [("algorithm", "chart", "Algorithm weather",
+               "Core and spam updates, ranking volatility and what Google actually confirmed."),
+              ("ai", "search", "AI search",
+               "AI Overviews, AI Mode, ChatGPT and Perplexity: who gets cited, and why."),
+              ("tools", "tool", "Tools and data",
+               "Changes in Search Console, Ahrefs, Semrush and the data you report on."),
+              ("action", "target", "What to do now",
+               "Every story ends with the one or two things worth doing this week.")]
+NEWS_GRAVE = [
+    ("Dead", "x", "Buried for good", [
+        "Keyword stuffing and exact-match tricks",
+        "Buying links by the hundred",
+        "Thin pages made only to rank",
+        "Changing the date without changing the page"]),
+    ("Undead", "clock", "Still walking, losing ground", [
+        "3,000 words that answer in paragraph nine",
+        "Rankings as the only number you report",
+        "Template pages with nothing unique on them",
+        "Content written for a bot, not a reader"]),
+    ("Alive", "heart", "Very much alive", [
+        "Answering the whole question, fast",
+        "First-hand experience, examples and original data",
+        "Clean technical basics: crawlable, fast, indexable",
+        "Being the source AI answers cite"]),
+]
+NEWS_FAQ = [
+    ("Is SEO dead in 2026?",
+     "No. The tactics that gamed rankings are dead, but people still search, and Google and AI tools still need pages to rank and cite. SEO has moved from chasing positions to being the most useful, most trusted answer."),
+    ("Why do people keep saying SEO is dead?",
+     "Every big change in search starts the same headline: mobile, voice, featured snippets, and now AI Overviews and chatbots. Each one killed some tactics. None of them killed the need to be found."),
+    ("Will AI replace SEO?",
+     "AI changes where answers appear, not whether they need sources. AI Overviews, ChatGPT and Perplexity pull from web pages, so the work now includes being cited in those answers as well as ranking for clicks."),
+    ("What is SEO Zombie?",
+     "SEO Zombie is the news section of Search Notes. It tracks algorithm updates, AI search changes and tool news, and says what each one means for your site."),
+]
+
+
+def write_news(P):
+    a = lambda s: f'href="{s}.html"'
+    title = "SEO is dead? Not quite. Welcome to SEO Zombie"
+    desc = ("SEO is dead, or so the headlines say. SEO Zombie tracks what really died, what is still "
+            "walking and what works now: algorithm updates, AI search and tool news, with what to do next.")
+    data = json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": "SEO Zombie", "headline": title, "description": desc,
+         "about": "SEO is dead", "author": {"@type": "Person", "name": NAME, "url": "about.html"}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "index.html"},
+            {"@type": "ListItem", "position": 2, "name": "Resources", "item": "resources.html"},
+            {"@type": "ListItem", "position": 3, "name": "SEO Zombie"}]}]},
+        ensure_ascii=False).replace("</", "<\\/")
+    html = HEAD.format(title=escape(title), desc=escape(desc),
+                       schema=f'<script type="application/ld+json">{data}</script>', page="news")
+    html += f"""
+<main class="wrap wide mag">
+
+  <!-- Masthead -->
+  <header class="card masthead reveal" data-no-tilt>
+    <div class="mast-top">
+      <span class="mast-date"><span class="ico sm" data-icon="clock"></span><span data-today>Wednesday, 16 December 2026</span></span>
+      <a class="btn" href="#newsletter"><span>Subscribe</span></a>
+    </div>
+    <div class="mast-title">
+      <p class="eyebrow">Search news · SEO is dead, long live SEO</p>
+      <h1>SEO <em>Zombie</em></h1>
+      <p class="muted">SEO is dead. You’ve read it every year since 1997, yet here it is, still shuffling through every search result and every AI answer. Welcome to SEO Zombie: the news desk for what really died, what refuses to stay buried and what to do about it.</p>
+    </div>
+    <div class="mast-cats chips" data-filters role="group" aria-label="Filter news">
+      <a class="chip" href="resources.html"><span class="ico sm" data-icon="back"></span>Search Notes</a>
+      <button class="chip" data-filter="all" aria-pressed="true">All news</button>
+"""
+    for key, icon, label, _ in NEWS_BEATS:
+        html += f'      <button class="chip" data-filter="{key}" aria-pressed="false"><span class="ico sm" data-icon="{icon}"></span>{label}</button>\n'
+    html += f"""    </div>
+  </header>
+
+  <!-- Is SEO dead? -->
+  <section class="card issue reveal" data-no-tilt>
+    <div class="issue-cover" aria-hidden="true">
+      <span class="i1">SEO</span><span class="i2">is</span><span class="i3">dead</span><span class="i4">(ish)</span>
+    </div>
+    <div class="issue-main">
+      <p class="eyebrow">The short answer</p>
+      <h2>Is SEO dead? No. The cheap tricks are.</h2>
+      <p class="muted">What died is the SEO of stuffed keywords, bought links and pages written for a crawler. People still search, and Google and AI assistants still need pages to rank and to cite. The work moved from gaming positions to being the answer worth showing.</p>
+      <p class="muted">That shift is what this desk follows: each update, each AI search change, and what it means for your pages.</p>
+    </div>
+    <div class="issue-list">
+      <p class="eyebrow">Still alive: start here</p>
+"""
+    for s in ["what-is-ai-seo", "how-to-turn-off-ai-mode", "seo-for-small-business"]:
+        html += (f'      <a class="img-story" {a(s)}><div class="thumb"><img class="art" src="assets/{P[s]["art"]}" alt=""></div>'
+                 f'<div>{meta(P[s], False)}<h4>{escape(P[s]["h1"])}</h4></div></a>\n')
+    html += """    </div>
+  </section>
+
+  <!-- Dead / undead / alive -->
+  <section class="mag-cols">
+"""
+    for head, icon, sub, items in NEWS_GRAVE:
+        lis = "".join(f"<li>{t}</li>" for t in items)
+        html += (f'    <div class="card col reveal" data-no-tilt><h2 class="col-head">{head}</h2>'
+                 f'<div class="grave-head"><span class="ico lg" data-icon="{icon}"></span><h3>{sub}</h3></div>'
+                 f'<ul class="ticks">{lis}</ul></div>\n')
+    html += """  </section>
+
+  <!-- Beats and dispatches -->
+  <section class="mag-cols zombie-desk">
+    <div class="card col reveal" data-no-tilt>
+      <h2 class="col-head">What we cover</h2>
+"""
+    for _, icon, label, text in NEWS_BEATS:
+        html += (f'      <div class="note-row"><span class="ico sm" data-icon="{icon}"></span>'
+                 f'<div><h4>{label}</h4><p class="muted" style="font-size: 14px; margin: 4px 0 0">{text}</p></div></div>\n')
+    html += """    </div>
+    <div class="card col reveal" data-no-tilt>
+      <h2 class="col-head">Latest dispatches</h2>
+      <p class="empty" data-empty>The first dispatch rises soon. Subscribe below and it lands in your inbox.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="card col reveal" data-no-tilt>
+    <h2 class="col-head">SEO is dead: questions people ask</h2>
+    <div class="faq">
+"""
+    for q, ans in NEWS_FAQ:
+        html += f'      <details><summary>{q}<span class="plus">+</span></summary><p>{ans}</p></details>\n'
+    html += f"""    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="card news reveal" id="newsletter" data-no-tilt>
+    <div class="news-copy">
+      <span class="ico lg" data-icon="contact"></span>
+      <div><h2>The SEO Zombie dispatch</h2><p class="muted">The search news that matters and what to do about it. No spam, unsubscribe anytime.</p></div>
+    </div>
+    <div>
+      <form class="newsletter" data-newsletter>
+        <label style="flex: 1 1 220px"><span class="sr">Email address</span><input type="email" name="email" placeholder="you@email.com" autocomplete="email" required></label>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+      <p class="form-note" aria-live="polite" style="margin-top: 10px"></p>
+    </div>
+  </section>
+
+  <p class="footer">© <span data-year></span> {NAME}</p>
+</main>
+
+<script src="app.js?v=2"></script>
+</body>
+</html>
+"""
+    (ROOT / f"{NEWS_SLUG}.html").write_text(html)
+
+
 def main():
     posts = [load(s) for s in POSTS]
     live = set(POSTS)
     for p in posts:
         write_post(p, posts, live)
     write_resources({p["slug"]: p for p in posts})
-    print(f"{len(posts)} posts + resources.html written")
+    write_news({p["slug"]: p for p in posts})
+    print(f"{len(posts)} posts + resources.html + {NEWS_SLUG}.html written")
 
 
 if __name__ == "__main__":
