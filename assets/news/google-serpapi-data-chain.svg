@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="480" fill="#E9DDE7"/>
+  <rect x="40" y="36" width="720" height="408" rx="22" fill="#1B181D"/>
+  <circle cx="74" cy="68" r="6" fill="#FF8552"/><circle cx="94" cy="68" r="6" fill="#D3AED3"/><circle cx="114" cy="68" r="6" fill="#F2C766"/>
+  <text x="72" y="112" fill="#F4EEF2" font-size="24" font-weight="700">Where your SERP data comes from</text>
+  <text x="72" y="138" fill="#B8ADB6" font-size="14">How scraped Google results reach SEO tools and AI answers</text>
+  <rect x="72" y="176" width="128" height="66" rx="14" fill="#252128"/>
+  <rect x="72" y="176" width="5" height="66" rx="2.5" fill="#D3AED3"/>
+  <text x="88" y="202" fill="#F4EEF2" font-size="13" font-weight="700" text-anchor="start">Google Search</text>
+  <text x="88" y="220" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Results pages</text>
+  <rect x="220" y="176" width="128" height="66" rx="14" fill="#252128"/>
+  <rect x="220" y="176" width="5" height="66" rx="2.5" fill="#F2C766"/>
+  <text x="236" y="202" fill="#F4EEF2" font-size="13" font-weight="700" text-anchor="start">SearchGuard</text>
+  <text x="236" y="220" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Google says SerpApi</text><text x="236" y="234" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">got around it</text>
+  <rect x="368" y="176" width="132" height="66" rx="14" fill="#252128"/>
+  <rect x="368" y="176" width="5" height="66" rx="2.5" fill="#FF8552"/>
+  <text x="384" y="202" fill="#F4EEF2" font-size="13" font-weight="700" text-anchor="start">SERP APIs</text>
+  <text x="384" y="220" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">SerpApi and</text><text x="384" y="234" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">similar services</text>
+  <path d="M200 209.0h14m-5 -5l5 5l-5 5" stroke="#B8ADB6" stroke-width="2" fill="none"/>
+  <path d="M348 209.0h14m-5 -5l5 5l-5 5" stroke="#B8ADB6" stroke-width="2" fill="none"/>
+  <path d="M500 209.0h22" stroke="#B8ADB6" stroke-width="2"/>
+  <path d="M522 209.0L536 169" stroke="#302B33" stroke-width="2"/>
+  <rect x="540" y="160" width="196" height="20" rx="10" fill="#252128"/>
+  <text x="552" y="174" fill="#F4EEF2" font-size="11.5">Rank trackers</text>
+  <path d="M522 209.0L536 195" stroke="#302B33" stroke-width="2"/>
+  <rect x="540" y="186" width="196" height="20" rx="10" fill="#252128"/>
+  <text x="552" y="200" fill="#F4EEF2" font-size="11.5">SERP feature monitors</text>
+  <path d="M522 209.0L536 221" stroke="#302B33" stroke-width="2"/>
+  <rect x="540" y="212" width="196" height="20" rx="10" fill="#252128"/>
+  <text x="552" y="226" fill="#F4EEF2" font-size="11.5">AI-visibility tools</text>
+  <path d="M522 209.0L536 247" stroke="#302B33" stroke-width="2"/>
+  <rect x="540" y="238" width="196" height="20" rx="10" fill="#252128"/>
+  <text x="552" y="252" fill="#F4EEF2" font-size="11.5">AI chatbots<tspan fill="#7E7480"> (reported)</tspan></text>
+  <rect x="64" y="300" width="672" height="102" rx="14" fill="#252128"/>
+  <text x="82" y="328" fill="#F4EEF2" font-size="13" font-weight="700" text-anchor="start">The last warning: Google drops num=100, September 2025</text>
+  <text x="82" y="366" fill="#FF8552" font-size="24" font-weight="700">up to 10x</text>
+  <text x="82" y="386" fill="#7E7480" font-size="11">more requests for trackers</text>
+  <text x="302" y="366" fill="#F2C766" font-size="24" font-weight="700">87.7%</text>
+  <text x="302" y="386" fill="#7E7480" font-size="11">of 319 sites lost impressions</text>
+  <text x="522" y="366" fill="#D3AED3" font-size="24" font-weight="700">77.6%</text>
+  <text x="522" y="386" fill="#7E7480" font-size="11">lost ranking keywords</text>
+  <text x="72" y="422" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Site figures: Tyler Gargula’s analysis of 319 Search Console properties, via Search Engine Land.</text><text x="72" y="437" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">AI chatbot use as reported by The Information and Search Engine Roundtable.</text>
+</svg>

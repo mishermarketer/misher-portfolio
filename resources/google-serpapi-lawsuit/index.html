@@ -26,7 +26,7 @@
         <img src="/assets/portrait.svg" alt="">
         <span><strong>Zahida Misher</strong></span>
         <span class="dot">·</span><span><time datetime="2026-12-16">16 Dec 2026</time></span>
-        <span class="dot">·</span><span>5 min read</span>
+        <span class="dot">·</span><span>6 min read</span>
       </div>
     </div>
     <div class="post-hero-art thumb"><img class="art" src="/assets/covers/news-tools.jpg" alt=""></div>
@@ -51,21 +51,29 @@
 <p class="lede"><strong>Google has taken a third run at SerpApi, the company whose scraped search results power many SEO rank trackers and, reportedly, AI chatbots. Its new complaint, filed after a judge dismissed the previous two, names the licensing partners whose content Google says was taken.</strong></p>
 <p>Google filed a second amended complaint against SerpApi on December 10 in the US District Court for the Northern District of California, court records show. The case (No. 4:25-cv-10826), before Chief Judge Yvonne Gonzalez Rogers, accuses SerpApi of breaking the Digital Millennium Copyright Act by getting around SearchGuard, the system Google uses to block automated queries.</p>
 <p>The new complaint runs to 24 pages. Search Engine Roundtable and PPC Land, which reviewed the filing, report that it has 74 paragraphs, up from 15 pages and 60 paragraphs in the version the court dismissed in November. Under a court order of November 18, SerpApi must respond by January 11, 2027.</p>
+<figure><img src="/assets/news/google-serpapi-complaint-compared.svg" alt="Comparison of Google's August 2026 amended complaint and its December 10 second amended complaint against SerpApi" width="800" height="502" loading="lazy"><figcaption>What changed between Google's second and third complaints. Sources: court docket; Search Engine Roundtable; PPC Land.</figcaption></figure>
+
 <h2 id="what-google-is-now-alleging">What Google is now alleging</h2>
 <p>Earlier versions of the complaint said SerpApi took content that Google licenses from third parties, without naming them. The new filing names two.</p>
 <p><strong>Getty Images</strong> is identified as the licensing partner behind photos in Google's Knowledge Panels. Search Engine Roundtable reported examples involving Muhammad Ali and Jerry Rice. The complaint describes Getty as holding "copyrights to millions of images and exclusive license rights to many more," according to the reports.</p>
 <p><strong>Musixmatch</strong> is named as the source of song lyrics shown in Search, described as "an exclusive licensee and sublicensor of copyright rights to a host of lyrics."</p>
 <p>Four exhibits attached to the complaint set out 20 examples of content Google says SerpApi scraped, covering Getty images, Musixmatch lyrics, Reddit content and Google user reviews, Search Engine Roundtable reported. PPC Land counts 23, including three more in the body of the complaint.</p>
+<figure><img src="/assets/news/google-serpapi-exhibits.svg" alt="Four kinds of content in Google's exhibits: Getty Images photos, Musixmatch lyrics, Reddit content and Google user reviews, five examples each" width="800" height="380" loading="lazy"><figcaption>The 20 examples in Google's exhibits. Source: Search Engine Roundtable.</figcaption></figure>
+
 <p>Google says SearchGuard launched in January 2025 and describes it as "the product of tens of thousands of person-hours and millions of dollars of investment," according to PPC Land. The complaint quotes SerpApi chief executive Julien Khaleghy describing "creating fake browsers using a multitude of IP addresses that Google sees as normal users."</p>
 <p>Google is seeking an injunction, destruction of the technology it says SerpApi uses, and statutory damages of $200 to $2,500 per violation, according to the reports. Neither company has commented publicly on the new filing.</p>
 <h2 id="how-the-case-got-here">How the case got here</h2>
 <p>Google first sued on December 19, 2025. In a blog post that day, Google's general counsel, Halimah DeLaine Prado, wrote that "SerpApi deceptively takes content that Google licenses from others" and that "stealthy scrapers like SerpApi override those directives and give sites no choice at all."</p>
 <p>SerpApi said at the time that the data was "the same information any person can see in their browser without signing in," and called the suit "an effort to stifle competition from the innovators," Search Engine Roundtable reported.</p>
+<figure><img src="/assets/news/google-serpapi-lawsuit-timeline.svg" alt="Timeline of Google's lawsuit against SerpApi from December 2025 to January 2027" width="800" height="470" loading="lazy"><figcaption>Google v. SerpApi, from the first complaint to SerpApi's next deadline. Source: court docket via CourtListener.</figcaption></figure>
+
 <p>The court dismissed Google's first complaint on July 20, 2026. Khaleghy called it "a win not just for SerpApi, but for all who depend on an open internet," writing that "the court rejected Google's attempts to expand the DMCA to assert control over access to public pages." Google's spokesperson José Castañeda said the company was "pleased to see that the Court rejected nearly all of SerpApi's legal arguments" on standing, according to The Next Web.</p>
 <p>Google filed an amended complaint on August 10. The court dismissed that version on November 9, again with leave to amend, court records show. PPC Land reported that the order allowed changes "only to cure the identified defects". Naming the licensors appears to be Google's answer to that ruling.</p>
 <h2 id="why-it-matters-for-seos">Why it matters for SEOs</h2>
 <p><em>Analysis</em></p>
 <p>Most marketers never see SerpApi, but many use it indirectly. Scraped search results sit underneath a large share of rank trackers, SERP feature monitors and AI-visibility tools. If Google wins a broad ruling that getting around SearchGuard breaks the DMCA, the cost and legal risk of collecting Google results would rise for every vendor that does it.</p>
+<figure><img src="/assets/news/google-serpapi-data-chain.svg" alt="Diagram of scraped Google results passing through SERP APIs to rank trackers, SERP monitors, AI-visibility tools and AI chatbots, with figures from Google's num=100 change" width="800" height="480" loading="lazy"><figcaption>How SERP data reaches SEO tools, and what happened the last time Google changed access. Sources: Search Engine Land; The Information; Search Engine Roundtable.</figcaption></figure>
+
 <p>The industry has already had a warning. When Google stopped honoring the <code>num=100</code> parameter in September 2025, rank trackers that pulled 100 results per query suddenly needed up to ten requests, and many changed their pricing or data depth. An analysis of 319 Search Console properties by Tyler Gargula, reported by Search Engine Land, found 87.7% lost impressions after the change, which suggested a share of those impressions had come from scrapers.</p>
 <p>The case also reaches into AI search. The Information reported in August 2025 that OpenAI had used Google results scraped through SerpApi to answer some real-time questions in ChatGPT, and Search Engine Roundtable has reported that Perplexity is a SerpApi customer. Reddit separately sued SerpApi, Perplexity and two proxy firms in New York in October 2025, also citing SearchGuard. A judge allowed Reddit's core claims to proceed in July 2026, and Google's new complaint cites that ruling.</p>
 <p>The current filing is narrower than Google's original case. It focuses on licensed content rather than search results as a whole. A ruling limited to copyrighted images and lyrics would hurt scrapers less than one covering the results page itself.</p>
@@ -76,8 +84,6 @@
 <li><strong>Watch January 11, 2027,</strong> when SerpApi's response is due. Another motion to dismiss would push any ruling on the merits well into 2027.</li>
 </ol>
 <h2 id="key-dates">Key dates</h2>
-<figure><img src="/assets/news/google-serpapi-lawsuit-timeline.svg" alt="Timeline of Google's lawsuit against SerpApi from December 2025 to January 2027" width="800" height="470" loading="lazy"><figcaption>Google v. SerpApi, from the first complaint to SerpApi's next deadline. Source: court docket via CourtListener.</figcaption></figure>
-
 <ul>
 <li><strong>December 19, 2025:</strong> Google sues SerpApi.</li>
 <li><strong>July 20, 2026:</strong> first complaint dismissed.</li>
