@@ -482,8 +482,9 @@ def write_resources(P):
 
 
 # ---------- SEO Zombie (news) page ----------
-# The News chip on Resources opens this page. Primary keyword: "seo is dead".
-NEWS_SLUG = "seo-is-dead"
+# The News chip on Resources opens this page (/resources/seo-zombie/).
+# Primary keyword: "seo is dead".
+NEWS_SLUG = "seo-zombie"
 NEWS_BEATS = [("algorithm", "chart", "Algorithm weather",
                "Core and spam updates, ranking volatility and what Google actually confirmed."),
               ("ai", "search", "AI search",

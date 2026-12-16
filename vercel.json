@@ -157,13 +157,13 @@
       "permanent": true
     },
     {
-      "source": "/seo-is-dead.html",
-      "destination": "/resources/seo-is-dead/",
+      "source": "/seo-report-template.html",
+      "destination": "/resources/seo-report-template/",
       "permanent": true
     },
     {
-      "source": "/seo-report-template.html",
-      "destination": "/resources/seo-report-template/",
+      "source": "/seo-zombie.html",
+      "destination": "/resources/seo-zombie/",
       "permanent": true
     },
     {
@@ -199,6 +199,11 @@
     {
       "source": "/work.html",
       "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/seo-is-dead/",
+      "destination": "/resources/seo-zombie/",
       "permanent": true
     }
   ]
