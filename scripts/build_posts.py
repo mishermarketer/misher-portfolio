@@ -336,7 +336,7 @@ def write_post(post, posts, live):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
 """)
@@ -352,6 +352,20 @@ def meta(p, date=True):
 
 def first_sentence(p):
     return escape(re.split(r"(?<=[.?!])\s", p["desc"])[0])
+
+
+def search_box(posts):
+    """A title search over every published post. The index rides along in the page as JSON;
+    app.js filters it as the reader types (every word typed must appear in the title)."""
+    idx = [{"t": p["h1"], "u": f"/resources/{p['slug']}/", "c": CAT_LABEL[p["cat"]], "d": p["date_label"], "m": p["mins"]}
+           for p in reversed(list(posts))]
+    data = json.dumps(idx, ensure_ascii=False).replace("</", "<\\/")
+    return f"""    <div class="mast-search" data-search role="search">
+      <label class="search-field"><span class="ico sm" data-icon="search"></span><span class="sr">Search posts by title</span><input type="search" name="q" placeholder="Search every post by title" autocomplete="off" data-search-input></label>
+      <div class="search-results" data-search-results aria-live="polite" hidden></div>
+      <script type="application/json" data-search-index>{data}</script>
+    </div>
+"""
 
 
 def write_resources(P):
@@ -389,7 +403,7 @@ def write_resources(P):
       <h1>Search <em>Notes</em></h1>
       <p class="muted">Guides, tool comparisons and free templates on SEO and content strategy.</p>
     </div>
-    <div class="mast-cats chips" data-filters role="group" aria-label="Filter posts">
+{search_box(P.values())}    <div class="mast-cats chips" data-filters role="group" aria-label="Filter posts">
       <button class="chip" data-filter="all" aria-pressed="true">All</button>
       <button class="chip" data-filter="guide" aria-pressed="false"><span class="ico sm" data-icon="doc"></span>Guides</button>
       <button class="chip" data-filter="tool" aria-pressed="false"><span class="ico sm" data-icon="tool"></span>Tools</button>
@@ -528,7 +542,7 @@ def write_resources(P):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
 """
@@ -583,7 +597,7 @@ def archive(items, n, first, base, heading, skip=(), key="cat"):
     return html, total
 
 
-def write_archive_pages(items, first, base, folder, label, eyebrow, back_label, heading):
+def write_archive_pages(items, first, base, folder, label, eyebrow, back_label, heading, search_items=()):
     """Write pages 2..N of a list to <folder>/page/<n>/index.html."""
     import shutil
     shutil.rmtree(ROOT / folder / "page", ignore_errors=True)
@@ -601,7 +615,7 @@ def write_archive_pages(items, first, base, folder, label, eyebrow, back_label, 
       <p class="eyebrow">{eyebrow} · Page {n} of {total}</p>
       <h1>{label}</h1>
     </div>
-    <div class="mast-cats chips">
+{search_box(search_items) if search_items else ""}    <div class="mast-cats chips">
       <a class="chip" href="{first}"><span class="ico sm" data-icon="back"></span>{back_label}</a>
     </div>
   </header>
@@ -610,7 +624,7 @@ def write_archive_pages(items, first, base, folder, label, eyebrow, back_label, 
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
 """
@@ -731,7 +745,7 @@ def write_news(P):
       <h1>SEO <em>Zombie</em></h1>
       <p class="muted">SEO is dead. You’ve read it every year since 1997, yet here it is, still shuffling through every search result and every AI answer. Welcome to SEO Zombie: the news desk for what really died, what refuses to stay buried and what to do about it.</p>
     </div>
-    <div class="mast-cats chips" data-filters role="group" aria-label="Filter news">
+{search_box(P.values())}    <div class="mast-cats chips" data-filters role="group" aria-label="Filter news">
       <a class="chip" href="resources.html"><span class="ico sm" data-icon="back"></span>Search Notes</a>
       <button class="chip" data-filter="all" aria-pressed="true">All news</button>
 """
@@ -815,7 +829,7 @@ def write_news(P):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
 """
@@ -936,6 +950,26 @@ def write_authors(P):
     <p class="shelf-hint muted">Click a book to open it</p>
   </section>
 
+  <!-- Every author's posts as plain links: readable without opening a book, and crawlable. -->
+  <section class="card author-index reveal" data-no-tilt aria-labelledby="by-author">
+    <h2 class="col-head" id="by-author">Everything they’ve written</h2>
+    <div class="author-cols">
+"""
+    for au in AUTHORS:
+        n = len(au["posts"])
+        rows = "".join(f'          <li><a href="{p["slug"]}.html"><span class="meta"><span class="cat">{CAT_LABEL[p["cat"]]}</span>'
+                       f'<span>{p["date_label"]}</span></span><span class="ai-title">{escape(p["h1"])}</span></a></li>\n'
+                       for p in au["posts"])
+        body = (f'        <ul>\n{rows}        </ul>\n' if n else
+                f'        <p class="muted">{escape(au["name"].split()[0])}’s first story is on the way.</p>\n')
+        html += (f'      <div class="author-col">\n'
+                 f'        <a class="ai-head" href="#{au["slug"]}" data-open-book="{au["slug"]}">'
+                 f'<img src="assets/authors/{au["slug"]}.jpg" alt="" width="48" height="48" loading="lazy">'
+                 f'<span><strong>{escape(au["name"])}</strong><span class="muted">{escape(au["niche"])} · '
+                 f'{n} {"story" if n == 1 else "stories"}</span></span></a>\n' + body + '      </div>\n')
+    html += """    </div>
+  </section>
+
   <!-- Book pages: read by authors.js, and the plain-HTML version of each book. -->
   <div class="book-src" hidden>
 """
@@ -998,8 +1032,8 @@ def write_authors(P):
   </div>
 </div>
 
-<script src="app.js?v=3"></script>
-<script src="authors.js?v=2"></script>
+<script src="app.js?v=4"></script>
+<script src="authors.js?v=3"></script>
 </body>
 </html>
 """
@@ -1015,10 +1049,10 @@ def main():
     write_news({p["slug"]: p for p in posts})
     write_authors({p["slug"]: p for p in posts})
     pages = write_archive_pages(list(reversed(posts)), "resources.html", "/resources/", "resources",
-                                "Search Notes", "Resources", "Search Notes home", "All posts")
+                                "Search Notes", "Resources", "Search Notes home", "All posts", posts)
     write_archive_pages([p for p in reversed(posts) if p["slug"] in NEWS_POSTS], f"{NEWS_SLUG}.html",
                         f"/resources/{NEWS_SLUG}/", f"resources/{NEWS_SLUG}", "SEO Zombie",
-                        "Search news", "SEO Zombie home", "All dispatches")
+                        "Search news", "SEO Zombie home", "All dispatches", posts)
     print(f"{len(posts)} posts + resources.html ({pages} pages) + {NEWS_SLUG}.html written")
 
 

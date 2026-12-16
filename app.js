@@ -203,6 +203,44 @@
   });
 
 
+  /* ---------- Title search (Resources and SEO Zombie mastheads) ---------- */
+  // Every word typed has to appear somewhere in a post's title, in any order.
+  document.querySelectorAll("[data-search]").forEach(function (box) {
+    var input = box.querySelector("[data-search-input]");
+    var out = box.querySelector("[data-search-results]");
+    var items = JSON.parse(box.querySelector("[data-search-index]").textContent);
+    var esc = function (t) {
+      return t.replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; });
+    };
+    var reEsc = function (t) { return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); };
+    function run() {
+      var q = input.value.trim();
+      if (!q) { out.hidden = true; out.innerHTML = ""; return; }
+      var words = q.toLowerCase().split(/\s+/);
+      var hits = items.filter(function (it) {
+        var t = it.t.toLowerCase();
+        return words.every(function (w) { return t.indexOf(w) > -1; });
+      });
+      var mark = new RegExp("(" + words.map(function (w) { return reEsc(esc(w)); }).join("|") + ")", "gi");
+      var said = "\u201c" + esc(q) + "\u201d";
+      out.innerHTML = hits.length
+        ? '<p class="search-count">' + hits.length + (hits.length === 1 ? " post has " : " posts have ") + said + " in the title</p><ul>" +
+          hits.map(function (it) {
+            return '<li><a href="' + it.u + '"><span class="meta"><span class="cat">' + it.c + "</span><span>" + it.d +
+              " · " + it.m + ' min read</span></span><span class="search-title">' + esc(it.t).replace(mark, "<mark>$1</mark>") +
+              "</span></a></li>";
+          }).join("") + "</ul>"
+        : '<p class="search-count">No post has ' + said + " in the title yet. Try a shorter or different word.</p>";
+      out.hidden = false;
+    }
+    input.addEventListener("input", run);
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { input.value = ""; run(); }
+    });
+    if (input.value) run(); // the browser restored a query on Back
+  });
+
+
   /* ---------- Today's date (Resources masthead) ---------- */
   document.querySelectorAll("[data-today]").forEach(function (el) {
     el.textContent = new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
