@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to do a content audit: keep, refresh, merge or delete</title>
+<meta name="description" content="A step-by-step content audit that ends in one decision per URL: keep, refresh, merge or delete. Includes the decision rules and a spreadsheet template.">
+<link rel="canonical" href="https://misher-portfolio.vercel.app/resources/content-audit/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "How to do a content audit: keep, refresh, merge or delete", "description": "A step-by-step content audit that ends in one decision per URL: keep, refresh, merge or delete. Includes the decision rules and a spreadsheet template.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "image": "https://misher-portfolio.vercel.app/assets/covers/content-audit.jpg", "author": {"@type": "Person", "name": "Zahida Misher", "url": "https://misher-portfolio.vercel.app/about/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://misher-portfolio.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://misher-portfolio.vercel.app/resources/"}, {"@type": "ListItem", "position": 3, "name": "How to do a content audit: keep, refresh, merge or delete"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How often should you do a content audit?", "acceptedAnswer": {"@type": "Answer", "text": "Once a year is enough for most sites, with lighter checks every quarter on your top pages. Run a full one before a redesign, a migration or a change in what you sell, and whenever traffic flattens for several months without an obvious cause. Sites that publish many posts a month may need two a year."}}, {"@type": "Question", "name": "How long does an audit take?", "acceptedAnswer": {"@type": "Answer", "text": "A site with 50 pages can be done in an afternoon if you stick to the columns that drive decisions. Hundreds of URLs take a few days, mostly spent on the decisions, not the exports. The work after it, rewriting and merging pages, usually takes longer than the audit itself."}}, {"@type": "Question", "name": "Should I delete old blog posts with no traffic?", "acceptedAnswer": {"@type": "Answer", "text": "Delete them if they get no traffic, have no backlinks, don't convert and don't fit what your site is about now. If the topic still matters, refresh or merge instead. If other sites link to the post, redirect it to the closest related page rather than letting those links hit a 404."}}, {"@type": "Question", "name": "What tools do I need?", "acceptedAnswer": {"@type": "Answer", "text": "Google Search Console, an analytics tool, a crawler or a CMS export, and a spreadsheet cover the whole process. Paid SEO tools help with backlink counts and keyword overlap, but they aren't required for a first pass. Start free and add a tool only if a step is taking too long."}}, {"@type": "Question", "name": "Will merging pages hurt my rankings?", "acceptedAnswer": {"@type": "Answer", "text": "Merging done well usually consolidates signals rather than losing them. Combine the best content into the strongest URL, use a permanent 301 redirect from the others, and update internal links. Expect some movement for a few weeks while Google processes the change, then check the merged page's clicks and position in Search Console."}}]}]}</script>
+</head>
+<body data-page="post">
+<nav class="nav" aria-label="Main" data-static><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/resources/" aria-label="Resources" aria-current="page"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+<main class="wrap wide">
+
+  <header class="card post-hero reveal" data-no-tilt>
+    <div class="post-hero-text">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/resources/">Resources</a><span>›</span><span aria-current="page">How to do a content audit</span></nav>
+      <h1>How to do a content audit: keep, refresh, merge or delete</h1>
+      <p class="dek">A step-by-step content audit that ends in one decision per URL: keep, refresh, merge or delete. Includes the decision rules and a spreadsheet template.</p>
+      <div class="byline">
+        <img src="/assets/portrait.svg" alt="">
+        <span><strong>Zahida Misher</strong></span>
+        <span class="dot">·</span><span>16 Dec 2026</span>
+        <span class="dot">·</span><span>9 min read</span>
+      </div>
+    </div>
+    <div class="post-hero-art thumb"><img class="art" src="/assets/covers/content-audit.jpg" alt=""></div>
+  </header>
+
+  <div class="post-layout">
+    <aside class="toc-wrap">
+      <nav class="card toc" aria-label="On this page" data-no-tilt data-toc>
+        <p class="eyebrow">On this page</p>
+        <ol>
+          <li><a href="#what-is-the-audit-actually-for">What is the audit actually for?</a></li>
+          <li><a href="#how-do-you-run-the-audit-step-by-step">How do you run the audit step by step?</a></li>
+          <li><a href="#how-do-you-decide-between-keep-refresh-merge-and-delete">How do you decide between keep, refresh, merge and delete?</a></li>
+          <li><a href="#what-should-the-audit-spreadsheet-include">What should the audit spreadsheet include?</a></li>
+          <li><a href="#where-to-start-fixing">Where to start fixing</a></li>
+          <li><a href="#mistakes-that-undo-the-work">Mistakes that undo the work</a></li>
+          <li><a href="#the-short-version">The short version</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ol>
+        <div class="toc-progress" aria-hidden="true"><span data-progress></span></div>
+      </nav>
+    </aside>
+
+    <article class="card article reveal" data-no-tilt>
+<p class="lede">Most sites with more than 50 posts have a quiet problem: a handful of pages earn almost all the traffic, and the rest sit there, overlapping, aging, and splitting attention between pages that target the same thing. Nobody notices because nothing is broken.</p>
+<p>A content audit is how you find that out and fix it. It's a list of every indexable URL on your site, a few numbers next to each one, and one decision per row: keep, refresh, merge or delete. That last column is the point. An audit that ends in a spreadsheet of metrics and no decisions is just an inventory.</p>
+<p>This guide covers <strong>how to do a website content audit</strong> from export to redirect: the data to pull, the rules for each decision, a spreadsheet template, and the mistakes that undo the work. It fits inside a wider plan, so if you don't have one yet, start with the <a href="/resources/content-strategy/">content strategy guide</a> and come back.</p>
+<p class="post-cta"><a class="btn" href="/contact/"><span>Book an SEO audit</span></a></p>
+<h2 id="what-is-the-audit-actually-for">What is the audit actually for?</h2>
+<p>The audit exists to give every URL a decision. Keep pages that work, refresh pages with potential, merge pages that compete, and delete pages that serve nobody. Everything you export is there to support one of those four calls.</p>
+<p>That focus matters because audits sprawl. It's easy to add columns for word count, readability, image count and social shares, and then run out of energy before the decisions. Pull only what changes a decision.</p>
+<p>A <strong>content audit for SEO</strong> also has a narrower lens than a brand or messaging audit. You're asking three questions per page. Does it get search traffic or impressions? Does it target a keyword no other page on the site targets? Does it help a reader more than what already ranks?</p>
+<p>For that last question, a useful test is whether a reader would bookmark the page, share it or recommend it to someone. If you can't picture that, the page needs work or a merge.</p>
+<p>Run one when traffic has flattened, before a redesign or migration, or once a year if you publish often. On a small site, the first pass takes an afternoon. On a site with hundreds of posts, budget a few days.</p>
+<h2 id="how-do-you-run-the-audit-step-by-step">How do you run the audit step by step?</h2>
+<p>You run it in seven steps: list every URL, add search data, add engagement and conversion data, check indexing, note the target keyword, make the decision, then act and record what you changed. Steps 1 to 5 build the sheet; steps 6 and 7 do the work.</p>
+<p>This is <strong>how to perform a content audit</strong> without drowning in data:</p>
+<ol>
+<li><strong>List every indexable URL.</strong> Crawl the site with any SEO crawler, or export your CMS's post and page list. Keep only pages meant to be indexed. Add the publish date and the last-updated date.</li>
+<li><strong>Add search data from Search Console.</strong> Open <strong>Performance</strong>, then <strong>Search results</strong>, set the date range to the last 12 months, and open the <strong>Pages</strong> tab. Export clicks, impressions, CTR and average position for each URL. The <a href="https://support.google.com/webmasters/answer/7576553" target="_blank" rel="noopener">Performance report help page</a> explains each metric.</li>
+<li><strong>Add engagement and conversion data.</strong> From your analytics tool, pull sessions, engaged time and conversions (signups, inquiries, sales) per landing page. A page with little search traffic can still be worth keeping if it converts the visitors it does get.</li>
+<li><strong>Check indexing.</strong> Search Console's <a href="https://support.google.com/webmasters/answer/7440203" target="_blank" rel="noopener">Page indexing report</a> shows pages Google didn't index and why: a noindex tag, a robots.txt block, or a duplicate where Google picked a different canonical. Duplicates flagged there are often merge candidates.</li>
+<li><strong>Note each page's target keyword.</strong> Write the one query each page is meant to rank for. If two rows share a target, highlight both. That's overlap, and it's usually where a site loses the most.</li>
+<li><strong>Decide.</strong> Apply the rules in the next section and fill the decision column. Add a one-line reason for each.</li>
+<li><strong>Act, then log it.</strong> Make the changes, set up redirects, and record the date. Check the same pages in Search Console three months later.</li>
+</ol>
+<p class="post-cta"><a class="btn" href="/contact/"><span>Get help with your audit</span></a></p>
+<h2 id="how-do-you-decide-between-keep-refresh-merge-and-delete">How do you decide between keep, refresh, merge and delete?</h2>
+<p>Decide with two questions: does the page earn search traffic or conversions, and is its topic still worth covering? Earns and worth it means keep or refresh. Doesn't earn but worth it means refresh or merge. Doesn't earn and not worth it means delete.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>Use it when</th>
+<th>What you do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Keep</td>
+<td>Steady clicks or conversions, content still accurate</td>
+<td>Leave it; check internal links point to it</td>
+</tr>
+<tr>
+<td>Refresh</td>
+<td>Impressions but few clicks, rankings slipping, or facts out of date</td>
+<td>Update the content, the title and the examples; change the date only if the content really changed</td>
+</tr>
+<tr>
+<td>Merge</td>
+<td>Two or more pages target the same query, or several thin posts cover one topic</td>
+<td>Combine the best parts into the strongest URL, then 301 redirect the others to it</td>
+</tr>
+<tr>
+<td>Delete</td>
+<td>No traffic, no links, no conversions, and the topic doesn't fit the site</td>
+<td>Remove it; redirect only if a closely related page exists</td>
+</tr>
+</tbody>
+</table></div>
+<p>A few rules that keep these calls honest:</p>
+<ul>
+<li><strong>Refresh means real changes.</strong> Google's <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener">guidance on helpful content</a> lists changing a page's date to seem fresh, without substantially changing the content, as a warning sign. If you only edit a sentence, leave the date alone.</li>
+<li><strong>Merge into the URL with the most going for it.</strong> That's usually the one with the most links and the best ranking history. Then use a permanent redirect. Google says it treats a permanent redirect as <a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects" target="_blank" rel="noopener">a signal that the redirect target should be canonical</a>, and HTTP 301 and 308 are the server-side options it prefers.</li>
+<li><strong>Redirects beat canonical tags for merges.</strong> Google's page on <a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" target="_blank" rel="noopener">consolidating duplicate URLs</a> ranks redirects as a strong signal, rel="canonical" as a strong signal, and sitemap inclusion as a weak one. If the old page doesn't need to exist, redirect it.</li>
+<li><strong>Deleting is fine.</strong> A removed page that returns 404 or 410 drops out of the index, according to Google's <a href="https://developers.google.com/search/docs/crawling-indexing/http-network-errors" target="_blank" rel="noopener">documentation on HTTP status codes</a>. Don't redirect every deleted page to the homepage; redirect only when a close replacement exists.</li>
+</ul>
+<p>When you're unsure between refresh and delete, ask whether you'd write this page today if it didn't exist. If yes, refresh it. If no, it probably goes.</p>
+<h2 id="what-should-the-audit-spreadsheet-include">What should the audit spreadsheet include?</h2>
+<p>The spreadsheet needs one row per URL and columns for the data behind each decision: traffic, impressions, conversions, indexing status, target keyword, decision, reason and date done. Twelve columns is plenty.</p>
+<p>Use this as your <strong>SEO content audit checklist</strong> for the sheet:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Source</th>
+<th>Example row</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>URL</td>
+<td>Crawl or CMS export</td>
+<td>/blog/keyword-tips-2022</td>
+</tr>
+<tr>
+<td>Content type</td>
+<td>Your CMS</td>
+<td>Blog post</td>
+</tr>
+<tr>
+<td>Published / updated</td>
+<td>CMS</td>
+<td>2022-03-14 / 2022-03-14</td>
+</tr>
+<tr>
+<td>Target keyword</td>
+<td>Your notes</td>
+<td>keyword research tips</td>
+</tr>
+<tr>
+<td>Clicks (12 months)</td>
+<td>Search Console</td>
+<td>40</td>
+</tr>
+<tr>
+<td>Impressions (12 months)</td>
+<td>Search Console</td>
+<td>6,100</td>
+</tr>
+<tr>
+<td>Average position</td>
+<td>Search Console</td>
+<td>18.2</td>
+</tr>
+<tr>
+<td>Conversions</td>
+<td>Analytics</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Indexing status</td>
+<td>Page indexing report</td>
+<td>Indexed</td>
+</tr>
+<tr>
+<td>Overlaps with</td>
+<td>Your notes</td>
+<td>/blog/keyword-research-guide</td>
+</tr>
+<tr>
+<td>Decision</td>
+<td>You</td>
+<td>Merge</td>
+</tr>
+<tr>
+<td>Reason and date done</td>
+<td>You</td>
+<td>Same target as the guide; redirected 2027-01-10</td>
+</tr>
+</tbody>
+</table></div>
+<p>The example row is illustrative, not real data. It shows the pattern you're looking for: decent impressions, a poor average position, no conversions, and a sibling page that targets the same query.</p>
+<p>If you're auditing a site you didn't build, add an "Owner" column so each refresh has someone attached to it. Otherwise the sheet becomes a list of good intentions.</p>
+<h2 id="where-to-start-fixing">Where to start fixing</h2>
+<p>Fix the pages closest to paying off first. In practice that means three groups, in this order.</p>
+<ol>
+<li><strong>Refreshes with high impressions and a position between 5 and 20.</strong> Google already shows these pages; better content and a sharper title can move them onto page one or up it.</li>
+<li><strong>Merges where two pages split one query.</strong> Combining them removes the overlap in one move and gives you one stronger page.</li>
+<li><strong>Deletions.</strong> They're quick, but they rarely change traffic on their own, so they go last.</li>
+</ol>
+<p>Keep the first batch small, around ten pages, so you can see what changed when you check back. If you refresh a hundred pages at once, you won't know which edits helped.</p>
+<h2 id="mistakes-that-undo-the-work">Mistakes that undo the work</h2>
+<p>Most failed audits fail after the spreadsheet, not during it. These are the ones to watch for.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>Why it hurts</th>
+<th>Do this instead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Judging pages on one month of data</td>
+<td>Seasonal pages look dead in the off-season</td>
+<td>Use 12 months</td>
+</tr>
+<tr>
+<td>Deleting pages that have backlinks</td>
+<td>You throw away links other sites gave you</td>
+<td>Redirect to the closest relevant page</td>
+</tr>
+<tr>
+<td>Merging without redirecting</td>
+<td>The old URL lingers or 404s with links pointing at it</td>
+<td>301 the old URL to the merged page</td>
+</tr>
+<tr>
+<td>Refreshing by changing the date only</td>
+<td>Readers and Google see the same page</td>
+<td>Update content, examples and facts</td>
+</tr>
+<tr>
+<td>Forgetting internal links</td>
+<td>Menus and posts still point at removed URLs</td>
+<td>Update links to the new target</td>
+</tr>
+<tr>
+<td>Never checking results</td>
+<td>You can't tell what worked</td>
+<td>Recheck the same pages in three months</td>
+</tr>
+</tbody>
+</table></div>
+<p>Internal links are the easiest to miss. After merges, search your site for links to the old URLs and point them at the new one, so visitors and crawlers skip the redirect hop. If you're also tidying titles while you're in there, the guide on <a href="/resources/what-is-a-title-tag/">what a title tag is and how to write one</a> covers the rules.</p>
+<h2 id="the-short-version">The short version</h2>
+<p>A useful audit ends with one decision per URL and a log of what you changed. Pull 12 months of search and conversion data, flag overlapping targets, apply the keep, refresh, merge or delete rules, redirect what you merge, and check back in three months.</p>
+<p class="post-cta"><a class="btn" href="/contact/"><span>See the audit service</span></a></p>
+<p>To find what to publish next once the cleanup is done, use the <a href="/resources/keyword-research-checklist/">keyword research checklist</a>, or go back to the <a href="/resources/content-strategy/">content strategy hub</a>.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq">
+<details><summary>How often should you do a content audit?<span class="plus">+</span></summary><p>Once a year is enough for most sites, with lighter checks every quarter on your top pages. Run a full one before a redesign, a migration or a change in what you sell, and whenever traffic flattens for several months without an obvious cause. Sites that publish many posts a month may need two a year.</p></details>
+<details><summary>How long does an audit take?<span class="plus">+</span></summary><p>A site with 50 pages can be done in an afternoon if you stick to the columns that drive decisions. Hundreds of URLs take a few days, mostly spent on the decisions, not the exports. The work after it, rewriting and merging pages, usually takes longer than the audit itself.</p></details>
+<details><summary>Should I delete old blog posts with no traffic?<span class="plus">+</span></summary><p>Delete them if they get no traffic, have no backlinks, don't convert and don't fit what your site is about now. If the topic still matters, refresh or merge instead. If other sites link to the post, redirect it to the closest related page rather than letting those links hit a 404.</p></details>
+<details><summary>What tools do I need?<span class="plus">+</span></summary><p>Google Search Console, an analytics tool, a crawler or a CMS export, and a spreadsheet cover the whole process. Paid SEO tools help with backlink counts and keyword overlap, but they aren't required for a first pass. Start free and add a tool only if a step is taking too long.</p></details>
+<details><summary>Will merging pages hurt my rankings?<span class="plus">+</span></summary><p>Merging done well usually consolidates signals rather than losing them. Combine the best content into the strongest URL, use a permanent 301 redirect from the others, and update internal links. Expect some movement for a few weeks while Google processes the change, then check the merged page's clicks and position in Search Console.</p></details>
+</div>
+
+      <div class="author-card">
+        <img src="/assets/portrait.svg" alt="">
+        <div>
+          <p class="eyebrow" style="margin-bottom: 6px">Written by</p>
+          <h3>Zahida Misher</h3>
+          <p class="muted">SEO Content Manager at ImagineArt. I build topical authority and the content systems that keep it growing.</p>
+          <a class="more" href="/about/">More about Zahida →</a>
+          <a class="more" href="/work/writing/">Read my writing samples →</a>
+        </div>
+      </div>
+    </article>
+
+    <aside class="side-wrap">
+      <div class="card side reveal" data-no-tilt>
+        <p class="eyebrow">Share</p>
+        <div class="share">
+          <a class="share-btn" href="#" data-share="x" aria-label="Share on X"><span data-icon="x"></span></a>
+          <a class="share-btn" href="#" data-share="linkedin" aria-label="Share on LinkedIn"><span data-icon="linkedin"></span></a>
+          <a class="share-btn" href="#" data-share="email" aria-label="Share by email"><span data-icon="contact"></span></a>
+          <button class="share-btn" type="button" data-share="copy" aria-label="Copy link"><span data-icon="link"></span></button>
+        </div>
+        <p class="form-note" data-share-note aria-live="polite"></p>
+      </div>
+      <div class="card side promo reveal" data-no-tilt>
+        <div class="promo-tiles"><span class="ico" data-icon="search"></span><span class="ico" data-icon="chart"></span><span class="ico" data-icon="doc"></span></div>
+        <h3>Want a hand with this?</h3>
+        <p class="muted">Tell me what you’re working on and I’ll reply with a short, prioritized plan.</p>
+        <a class="btn" href="/contact/"><span>Get in touch</span></a>
+      </div>
+    </aside>
+  </div>
+
+  <section class="card recent reveal" data-no-tilt>
+    <div class="recent-head"><h2>More from Search Notes</h2><a class="btn ghost" href="/resources/"><span data-icon="back"></span><span>All resources</span></a></div>
+    <div class="recent-grid">
+      <a class="img-story top" href="/resources/content-strategy/"><div class="thumb"><img class="art" src="/assets/covers/content-strategy.jpg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>14 min read</span></div><h3>Content strategy: a framework, a worked example and a template</h3></a>
+      <a class="img-story top" href="/resources/seo-content-strategy/"><div class="thumb"><img class="art" src="/assets/covers/seo-content-strategy.jpg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>7 min read</span></div><h3>Content strategy SEO: how to plan content that ranks and converts</h3></a>
+      <a class="img-story top" href="/resources/influencer-content-strategy/"><div class="thumb"><img class="art" src="/assets/covers/influencer-content-strategy.jpg" alt=""></div><div class="meta"><span class="cat">Note</span><span>6 min read</span></div><h3>What is influencer content strategy? A plain-English guide</h3></a>
+      <a class="img-story top" href="/resources/how-to-do-seo-yourself/"><div class="thumb"><img class="art" src="/assets/covers/how-to-do-seo-yourself.jpg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>11 min read</span></div><h3>How to do SEO yourself: a step-by-step 90-day plan</h3></a>
+    </div>
+  </section>
+
+  <p class="footer">© <span data-year></span> Zahida Misher</p>
+</main>
+
+<script src="/app.js?v=2"></script>
+</body>
+</html>

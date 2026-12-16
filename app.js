@@ -62,17 +62,19 @@
   /* ---------- Nav ---------- */
   var page = document.body.getAttribute("data-page");
   var NAV = [
-    ["home", "index.html", "Home", "Zahida Misher"],
-    ["work", "work.html", "Work"],
-    ["about", "about.html", "About"],
-    ["resources", "resources.html", "Resources"],
-    ["contact", "contact.html", "Contact"]
+    ["home", "/", "Home", "Zahida Misher"],
+    ["work", "/work/", "Work"],
+    ["about", "/about/", "About"],
+    ["resources", "/resources/", "Resources"],
+    ["contact", "/contact/", "Contact"]
   ];
-  var nav = document.createElement("nav");
+  // Pages ship a plain HTML nav (added by scripts/finalize.py) so crawlers see the links;
+  // swap its contents for the icon nav.
+  var nav = document.querySelector("nav.nav[data-static]") || document.createElement("nav");
   nav.className = "nav";
   nav.setAttribute("aria-label", "Main");
   nav.innerHTML = NAV.map(function (n) {
-    var current = n[0] === page || (page === "post" && n[0] === "resources") || (page === "project" && n[0] === "work");
+    var current = n[0] === page || ((page === "post" || page === "news") && n[0] === "resources") || (page === "project" && n[0] === "work");
     return (
       '<a href="' + n[1] + '" data-label="' + (n[3] || n[2]) + '" aria-label="' + n[2] + '"' +
       (current ? ' aria-current="page"' : "") + ">" + iconSVG(n[0]) + "</a>"
@@ -81,8 +83,8 @@
   // Spider mark at the start of the nav: a teaser for something not built yet, so it links nowhere
   nav.insertAdjacentHTML("afterbegin",
     '<a class="nav-brand" tabindex="0" role="link" aria-disabled="true" data-label="Coming soon" aria-label="Spider, coming soon">' +
-    '<img src="assets/logo-spider.svg" alt="" width="32" height="32"></a>');
-  document.body.insertBefore(nav, document.body.firstChild);
+    '<img src="/assets/logo-spider.svg" alt="" width="32" height="32"></a>');
+  if (!nav.parentNode) document.body.insertBefore(nav, document.body.firstChild);
 
   /* ---------- Motion (skipped for reduced motion / touch) ---------- */
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
