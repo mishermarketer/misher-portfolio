@@ -454,6 +454,7 @@ def write_resources(P):
     html += f"""    </div>
   </section>
 
+{archive(list(reversed(P.values())), 1, "resources.html", "/resources/", "All posts")[0]}
   <p class="card empty" data-empty hidden>Nothing here yet. Check back soon.</p>
 
   <!-- Newsletter -->
@@ -481,10 +482,90 @@ def write_resources(P):
     (ROOT / "resources.html").write_text(html)
 
 
+# ---------- Numbered pages (Resources archive and SEO Zombie dispatches) ----------
+PER_PAGE = 8
+
+
+def page_href(first, base, n):
+    """Link to page n of a paginated list: page 1 is the section page itself."""
+    return first if n == 1 else f"{base}page/{n}/"
+
+
+def pager(first, base, n, total):
+    if total < 2:
+        return ""
+    out = ['    <nav class="pager" aria-label="Pages">\n']
+    if n > 1:
+        out.append(f'      <a class="chip" href="{page_href(first, base, n - 1)}#all-posts" rel="prev">← Newer</a>\n')
+    for k in range(1, total + 1):
+        cur = ' aria-current="page"' if k == n else ""
+        out.append(f'      <a class="chip" href="{page_href(first, base, k)}#all-posts"{cur}>{k}</a>\n')
+    if n < total:
+        out.append(f'      <a class="chip" href="{page_href(first, base, n + 1)}#all-posts" rel="next">Older →</a>\n')
+    out.append("    </nav>\n")
+    return "".join(out)
+
+
+def card(p):
+    return (f'      <a class="img-story top" href="{p["slug"]}.html" data-cat="{p["cat"]}"><div class="thumb"><img class="art" src="assets/{p["art"]}" alt=""></div>'
+            f'<div class="meta"><span class="cat">{CAT_LABEL[p["cat"]]}</span><span>{p["mins"]} min read</span></div><h3>{escape(p["h1"])}</h3></a>\n')
+
+
+def archive(items, n, first, base, heading):
+    """One page of a paginated list, newest first. Returns (html, total pages)."""
+    total = max(1, -(-len(items) // PER_PAGE))
+    chunk = items[(n - 1) * PER_PAGE:n * PER_PAGE]
+    html = (f'  <section class="card recent reveal" id="all-posts" data-no-tilt data-section>\n'
+            f'    <div class="recent-head"><h2>{heading}</h2><span class="muted">Page {n} of {total}</span></div>\n'
+            f'    <div class="recent-grid">\n' + "".join(card(p) for p in chunk) + "    </div>\n"
+            + pager(first, base, n, total) + "  </section>\n")
+    return html, total
+
+
+def write_archive_pages(items, first, base, folder, label, eyebrow, back_label, heading):
+    """Write pages 2..N of a list to <folder>/page/<n>/index.html."""
+    import shutil
+    shutil.rmtree(ROOT / folder / "page", ignore_errors=True)
+    total = max(1, -(-len(items) // PER_PAGE))
+    for n in range(2, total + 1):
+        section, _ = archive(items, n, first, base, heading)
+        html = HEAD.format(title=escape(f"{label}: page {n} of {total}"),
+                           desc=escape(f"{label}, page {n} of {total}: older posts from {NAME} on SEO and content strategy."),
+                           schema="", page="resources")
+        html += f"""
+<main class="wrap wide mag">
+
+  <header class="card masthead reveal" data-no-tilt>
+    <div class="mast-title" style="border-bottom: 0">
+      <p class="eyebrow">{eyebrow} · Page {n} of {total}</p>
+      <h1>{label}</h1>
+    </div>
+    <div class="mast-cats chips">
+      <a class="chip" href="{first}"><span class="ico sm" data-icon="back"></span>{back_label}</a>
+    </div>
+  </header>
+
+{section}
+  <p class="footer">© <span data-year></span> {NAME}</p>
+</main>
+
+<script src="app.js?v=2"></script>
+</body>
+</html>
+"""
+        out = ROOT / folder / "page" / str(n) / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(html)
+    return total
+
+
 # ---------- SEO Zombie (news) page ----------
 # The News chip on Resources opens this page (/resources/seo-zombie/).
 # Primary keyword: "seo is dead".
 NEWS_SLUG = "seo-zombie"
+# Slugs of published news posts (from POSTS). They fill "Latest dispatches",
+# 8 to a page, newest first; older ones go to /resources/seo-zombie/page/<n>/.
+NEWS_POSTS = []
 NEWS_BEATS = [("algorithm", "chart", "Algorithm weather",
                "Core and spam updates, ranking volatility and what Google actually confirmed."),
               ("ai", "search", "AI search",
@@ -598,13 +679,23 @@ def write_news(P):
     for _, icon, label, text in NEWS_BEATS:
         html += (f'      <div class="note-row"><span class="ico sm" data-icon="{icon}"></span>'
                  f'<div><h4>{label}</h4><p class="muted" style="font-size: 14px; margin: 4px 0 0">{text}</p></div></div>\n')
-    html += """    </div>
+    dispatches = [P[s] for s in reversed(POSTS) if s in NEWS_POSTS]
+    if dispatches:
+        latest = "".join(f'      <a class="note-row" href="{p["slug"]}.html"><span class="ico sm" data-icon="clock"></span>'
+                         f'<div><span class="who">News · {p["mins"]} min</span><h4>{escape(p["h1"])}</h4></div></a>\n'
+                         for p in dispatches[:3])
+        listing = archive(dispatches, 1, f"{NEWS_SLUG}.html", f"/resources/{NEWS_SLUG}/", "All dispatches")[0]
+    else:
+        latest = ('      <p class="empty" data-empty>The first dispatch rises soon. '
+                  'Subscribe below and it lands in your inbox.</p>\n')
+        listing = ""
+    html += f"""    </div>
     <div class="card col reveal" data-no-tilt>
       <h2 class="col-head">Latest dispatches</h2>
-      <p class="empty" data-empty>The first dispatch rises soon. Subscribe below and it lands in your inbox.</p>
-    </div>
+{latest}    </div>
   </section>
 
+{listing}
   <!-- FAQ -->
   <section class="card col reveal" data-no-tilt>
     <h2 class="col-head">SEO is dead: questions people ask</h2>
@@ -647,7 +738,12 @@ def main():
         write_post(p, posts, live)
     write_resources({p["slug"]: p for p in posts})
     write_news({p["slug"]: p for p in posts})
-    print(f"{len(posts)} posts + resources.html + {NEWS_SLUG}.html written")
+    pages = write_archive_pages(list(reversed(posts)), "resources.html", "/resources/", "resources",
+                                "Search Notes", "Resources", "Search Notes home", "All posts")
+    write_archive_pages([p for p in reversed(posts) if p["slug"] in NEWS_POSTS], f"{NEWS_SLUG}.html",
+                        f"/resources/{NEWS_SLUG}/", f"resources/{NEWS_SLUG}", "SEO Zombie",
+                        "Search news", "SEO Zombie home", "All dispatches")
+    print(f"{len(posts)} posts + resources.html ({pages} pages) + {NEWS_SLUG}.html written")
 
 
 if __name__ == "__main__":
