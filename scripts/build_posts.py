@@ -318,7 +318,7 @@ def write_post(post, posts, live):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
 """)
@@ -499,7 +499,7 @@ def write_resources(P):
       <div><h2>The Search Notes newsletter</h2><p class="muted">One practical SEO tip every other Tuesday. No spam, unsubscribe anytime.</p></div>
     </div>
     <div>
-      <form class="newsletter" data-newsletter>
+      <form class="newsletter" data-newsletter data-to="zahidamisher1@gmail.com">
         <label style="flex: 1 1 220px"><span class="sr">Email address</span><input type="email" name="email" placeholder="you@email.com" autocomplete="email" required></label>
         <button class="btn" type="submit">Subscribe</button>
       </form>
@@ -510,7 +510,7 @@ def write_resources(P):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
 """
@@ -592,7 +592,7 @@ def write_archive_pages(items, first, base, folder, label, eyebrow, back_label, 
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
 """
@@ -786,7 +786,7 @@ def write_news(P):
       <div><h2>The SEO Zombie dispatch</h2><p class="muted">The search news that matters and what to do about it. No spam, unsubscribe anytime.</p></div>
     </div>
     <div>
-      <form class="newsletter" data-newsletter>
+      <form class="newsletter" data-newsletter data-to="zahidamisher1@gmail.com">
         <label style="flex: 1 1 220px"><span class="sr">Email address</span><input type="email" name="email" placeholder="you@email.com" autocomplete="email" required></label>
         <button class="btn" type="submit">Subscribe</button>
       </form>
@@ -797,7 +797,7 @@ def write_news(P):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
 """
@@ -978,7 +978,7 @@ def write_authors(P):
   </div>
 </div>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 <script src="authors.js?v=2"></script>
 </body>
 </html>

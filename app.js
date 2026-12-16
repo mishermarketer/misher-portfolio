@@ -188,15 +188,19 @@
     });
   }
 
-  // Newsletter (no backend yet)
-  var news = document.querySelector("[data-newsletter]");
-  if (news) {
+  /* ---------- Newsletter: emails the sign-up to the address in data-to ---------- */
+  document.querySelectorAll("[data-newsletter]").forEach(function (news) {
     news.addEventListener("submit", function (e) {
       e.preventDefault();
+      var to = news.getAttribute("data-to");
+      var email = news.elements.email.value.trim();
+      window.location.href =
+        "mailto:" + to + "?subject=" + encodeURIComponent("Newsletter sign-up") +
+        "&body=" + encodeURIComponent("Please add me to the newsletter: " + email);
       var note = news.parentElement.querySelector(".form-note");
-      if (note) note.textContent = "Thanks! Hook this form up to your newsletter tool to collect sign-ups.";
+      if (note) note.textContent = "Opening your email app. Hit send to subscribe.";
     });
-  }
+  });
 
 
   /* ---------- Today's date (Resources masthead) ---------- */
