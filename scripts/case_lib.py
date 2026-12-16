@@ -96,7 +96,7 @@ def page(slug, *, title, desc, eyebrow, h1, intro, facts, tags, cover, cover_alt
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
 ''')

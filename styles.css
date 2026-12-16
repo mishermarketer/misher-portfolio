@@ -844,6 +844,10 @@ a.chip { text-decoration: none; }
 .b-left { left: -100%; border-radius: 10px 0 0 10px; background: linear-gradient(270deg, #ddd3cc, #F6F0EA 7%);
   box-shadow: 0 30px 60px rgba(0, 0, 0, .45); visibility: hidden; }
 .b-leaf { position: absolute; inset: 0; transform-origin: 0 50%; transform-style: preserve-3d; }
+/* The open page sits 1px behind the book's own plane (translateZ(-1px)), so the wrapper took
+   every click and the contents links were dead. Clicks pass through the wrapper to the pages. */
+.book3d { pointer-events: none; }
+.book3d .b-page, .book3d .b-leaf, .book3d .b-spine { pointer-events: auto; }
 .b-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 .b-leaf > .b-page { left: 0; }
 .b-back { transform: rotateY(180deg); border-radius: 10px 0 0 10px; background: linear-gradient(270deg, #ddd3cc, #F6F0EA 7%); }
@@ -879,3 +883,33 @@ a.chip { text-decoration: none; }
   .cv-name { font-size: 48px; }
 }
 @media (prefers-reduced-motion: reduce) { .reader, .reader-nav, .spine { transition: none; } }
+
+/* ============ Title search (Resources, SEO Zombie) ============ */
+.mast-search { max-width: 640px; margin: 20px auto 0; }
+.search-field { flex-direction: row; align-items: center; gap: 0; position: relative; }
+.search-field .ico { position: absolute; left: 8px; top: 50%; transform: translateY(-50%); pointer-events: none; }
+.search-field input { flex: 1; min-width: 0; padding-left: 60px; border-radius: 999px; }
+.search-field input::-webkit-search-cancel-button { cursor: pointer; }
+.search-results { margin-top: 14px; text-align: left; }
+.search-count { font-size: 13px; font-weight: 600; color: var(--muted); margin: 0 0 6px 4px; }
+.search-results ul { list-style: none; margin: 0; padding: 0; max-height: min(60vh, 520px); overflow: auto; }
+.search-results li + li { border-top: 1px solid var(--line); }
+.search-results a { display: flex; flex-direction: column; gap: 6px; padding: 12px 6px; border-radius: 10px; transition: background .2s; }
+.search-results a:hover, .search-results a:focus-visible { background: rgba(255, 255, 255, .06); }
+.search-title { font-family: var(--serif); font-size: 21px; line-height: 1.2; }
+.search-results mark { background: none; color: var(--amber); }
+
+/* ============ Authors: everything they've written ============ */
+.author-index { padding: 26px 28px; }
+.author-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px 26px; align-items: start; }
+.ai-head { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.ai-head img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; flex: none; }
+.ai-head strong { display: block; font-size: 17px; }
+.ai-head .muted { display: block; font-size: 13px; }
+.ai-head:hover strong { color: var(--amber); }
+.author-col ul { list-style: none; margin: 0; padding: 0; }
+.author-col li + li { border-top: 1px solid var(--line); }
+.author-col li a { display: flex; flex-direction: column; gap: 4px; padding: 11px 0; }
+.ai-title { font-family: var(--serif); font-size: 18px; line-height: 1.2; transition: color .2s; }
+.author-col li a:hover .ai-title { color: var(--amber); }
+.author-col > p { margin-top: 12px; font-size: 14px; }

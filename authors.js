@@ -215,6 +215,17 @@
     render();
   });
 
+  // The author names in "Everything they've written" open the same book.
+  document.querySelectorAll("[data-open-book]").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      var spineLink = document.querySelector('[data-shelf] [data-book="' + a.getAttribute("data-open-book") + '"]');
+      if (!spineLink) return;
+      e.preventDefault();
+      spineLink.scrollIntoView({ block: "center", behavior: reduce ? "auto" : "smooth" });
+      setTimeout(function () { open(spineLink); }, reduce ? 0 : 450);
+    });
+  });
+
   // Deep link: /authors/#zahida-misher opens that book.
   var hashLink = location.hash && document.querySelector('[data-shelf] [data-book="' + location.hash.slice(1) + '"]');
   if (hashLink) {
