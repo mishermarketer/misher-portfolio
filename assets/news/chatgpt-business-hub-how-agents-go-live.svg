@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="400" fill="#E9DDE7"/>
+  <rect x="40" y="36" width="720" height="328" rx="22" fill="#1B181D"/>
+  <circle cx="74" cy="68" r="6" fill="#FF8552"/><circle cx="94" cy="68" r="6" fill="#D3AED3"/><circle cx="114" cy="68" r="6" fill="#F2C766"/>
+  <text x="72" y="112" fill="#F4EEF2" font-size="24" font-weight="700">How a Business Hub agent goes live now</text>
+  <text x="72" y="138" fill="#B8ADB6" font-size="14">From OpenAI&#x27;s updated setup guide</text>
+  <rect x="72" y="170" width="118" height="150" rx="14" fill="#252128"/>
+  <circle cx="96" cy="198" r="13" fill="#D3AED3"/><text x="96" y="203" fill="#2A0A1C" font-size="13" font-weight="700" text-anchor="middle">1</text>
+  <text x="86" y="238" fill="#F4EEF2" font-size="13" font-weight="700" text-anchor="start">Claim</text>
+  <text x="86" y="262" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">The owner or an</text><text x="86" y="278" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">authorized rep</text><text x="86" y="294" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">claims it</text>
+  <path d="M192 245l9 0m-4 -5l5 5l-5 5" stroke="#B8ADB6" stroke-width="2" fill="none"/>
+  <rect x="205" y="170" width="118" height="150" rx="14" fill="#252128"/>
+  <circle cx="229" cy="198" r="13" fill="#D3AED3"/><text x="229" y="203" fill="#2A0A1C" font-size="13" font-weight="700" text-anchor="middle">2</text>
+  <text x="219" y="238" fill="#F4EEF2" font-size="13" font-weight="700" text-anchor="start">Agent built</text>
+  <text x="219" y="262" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">From your site</text><text x="219" y="278" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">and any linked</text><text x="219" y="294" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">product feed</text>
+  <path d="M325 245l9 0m-4 -5l5 5l-5 5" stroke="#B8ADB6" stroke-width="2" fill="none"/>
+  <rect x="338" y="170" width="118" height="150" rx="14" fill="#252128"/>
+  <circle cx="362" cy="198" r="13" fill="#F2C766"/><text x="362" y="203" fill="#2A0A1C" font-size="13" font-weight="700" text-anchor="middle">3</text>
+  <text x="352" y="238" fill="#F4EEF2" font-size="13" font-weight="700" text-anchor="start">3-day wait</text>
+  <text x="352" y="262" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">Cancel launch or</text><text x="352" y="278" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">Publish now while</text><text x="352" y="294" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">it runs</text>
+  <path d="M458 245l9 0m-4 -5l5 5l-5 5" stroke="#B8ADB6" stroke-width="2" fill="none"/>
+  <rect x="471" y="170" width="118" height="150" rx="14" fill="#252128"/>
+  <circle cx="495" cy="198" r="13" fill="#FF8552"/><text x="495" y="203" fill="#2A0A1C" font-size="13" font-weight="700" text-anchor="middle">4</text>
+  <text x="485" y="238" fill="#F4EEF2" font-size="13" font-weight="700" text-anchor="start">Live in ChatGPT</text>
+  <text x="485" y="262" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">Customers can</text><text x="485" y="278" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">choose to chat</text><text x="485" y="294" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">with the agent</text>
+  <path d="M591 245l9 0m-4 -5l5 5l-5 5" stroke="#B8ADB6" stroke-width="2" fill="none"/>
+  <rect x="604" y="170" width="118" height="150" rx="14" fill="#252128"/>
+  <circle cx="628" cy="198" r="13" fill="#FF8552"/><text x="628" y="203" fill="#2A0A1C" font-size="13" font-weight="700" text-anchor="middle">5</text>
+  <text x="618" y="238" fill="#F4EEF2" font-size="13" font-weight="700" text-anchor="start">Verify identity</text>
+  <text x="618" y="262" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">Within 30 days,</text><text x="618" y="278" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">or new chats</text><text x="618" y="294" fill="#7E7480" font-size="12" font-weight="400" text-anchor="start">may pause</text>
+  <text x="72" y="348" fill="#7E7480" font-size="11" font-weight="400" text-anchor="start">Automatic publishing can be switched off during setup. Editing the agent’s instructions requires Persona verification first.</text>
+</svg>
