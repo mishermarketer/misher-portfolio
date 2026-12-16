@@ -13,15 +13,21 @@ It is safe to re-run. It:
   - writes sitemap.xml, robots.txt and vercel.json (301s from the old .html URLs)
 
 The live domain lives in SITE_URL below. When you get your own domain, change
-that one line (or run with SITE_URL=https://yourdomain.com) and re-run.
+that one line (or run with SITE_URL=https://yourdomain.com), add the old host to
+OLD_HOSTS, and re-run.
 """
+import datetime
 import json
 import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
-SITE_URL = os.environ.get("SITE_URL", "https://misher-portfolio.vercel.app").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://www.misherwebmaster.com").rstrip("/")
+# Hosts the site used to live on. Absolute links to them are rewritten to SITE_URL,
+# and vercel.json 301s any request that arrives on them to the same path on SITE_URL.
+OLD_HOSTS = ["misher-portfolio.vercel.app"]
 
 ROOT = Path(__file__).resolve().parent.parent
 CORE = {"work", "about", "contact", "resources", "authors"}
@@ -50,6 +56,22 @@ def url_for(name, html):
 
 def file_for(url):
     return ROOT / url.strip("/") / "index.html" if url != "/" else ROOT / "index.html"
+
+
+def lastmod(path):
+    """Date the page last changed: its last commit, or today if it has uncommitted edits."""
+    rel = path.relative_to(ROOT).as_posix()
+    try:
+        dirty = subprocess.run(["git", "status", "--porcelain", "--", rel], cwd=ROOT,
+                               capture_output=True, text=True).stdout.strip()
+        if not dirty:
+            out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", rel], cwd=ROOT,
+                                 capture_output=True, text=True).stdout.strip()
+            if out:
+                return out
+    except OSError:
+        pass
+    return datetime.date.today().isoformat()
 
 
 def all_pages():
@@ -94,11 +116,13 @@ def main():
         return "/" + v
 
     # 2. Rewrite links, canonical and nav on every page.
-    urls = []
+    pages = []
     for p in all_pages():
         url = "/" if p.parent == ROOT else "/" + p.parent.relative_to(ROOT).as_posix() + "/"
-        urls.append(url)
+        pages.append((url, p))
         s = p.read_text()
+        for host in OLD_HOSTS:
+            s = re.sub(r"https?://" + re.escape(host), SITE_URL, s)
         s = re.sub(r'\b(href|src)="([^"]+)"', lambda m: f'{m.group(1)}="{resolve(m.group(2), url)}"', s)
 
         def ld(m):
@@ -123,17 +147,23 @@ def main():
         p.write_text(s)
 
     # 3. sitemap.xml, robots.txt, vercel.json
-    urls.sort(key=lambda u: (u != "/", u.count("/"), u))
+    pages.sort(key=lambda up: (up[0] != "/", up[0].count("/"), up[0]))
+    urls = [u for u, _ in pages]
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{SITE_URL}{u}</loc></url>\n" for u in urls)
+        + "".join(f"  <url><loc>{SITE_URL}{u}</loc><lastmod>{lastmod(p)}</lastmod></url>\n"
+                  for u, p in pages)
         + "</urlset>\n")
     (ROOT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
     redirects = [{"source": f"/{old}.html", "destination": new, "permanent": True}
                  for old, new in sorted(old_to_new.items())]
     redirects += [{"source": old, "destination": new, "permanent": True} for old, new in MOVED.items()]
+    # Send every request on an old host to the same path on the real domain, first.
+    redirects = [{"source": "/:path*", "has": [{"type": "host", "value": host}],
+                  "destination": f"{SITE_URL}/:path*", "permanent": True}
+                 for host in OLD_HOSTS if host not in SITE_URL] + redirects
     (ROOT / "vercel.json").write_text(json.dumps(
         {"trailingSlash": True, "redirects": redirects}, indent=2) + "\n")
     print(f"{len(urls)} pages finalized for {SITE_URL}; sitemap.xml, robots.txt, vercel.json written")
