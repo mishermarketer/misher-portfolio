@@ -2,14 +2,14 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "misher-portfolio.vercel.app"
         }
       ],
-      "destination": "https://www.misherwebmaster.com/:path*",
+      "destination": "https://www.misherwebmaster.com/$1",
       "permanent": true
     },
     {
