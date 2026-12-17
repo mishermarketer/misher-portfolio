@@ -203,6 +203,11 @@
       "permanent": true
     },
     {
+      "source": "/seo-services.html",
+      "destination": "/seo-services/",
+      "permanent": true
+    },
+    {
       "source": "/seo-zombie.html",
       "destination": "/resources/seo-zombie/",
       "permanent": true
