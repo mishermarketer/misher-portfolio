@@ -787,11 +787,12 @@ a.chip { text-decoration: none; }
 .c-amber { background: linear-gradient(90deg, #ef7341, var(--amber) 30%, #ec7140); }
 .c-orchid { background: linear-gradient(90deg, #6f0b40, var(--orchid) 30%, #6c0a3e); color: var(--ink); }
 .c-dark { background: linear-gradient(90deg, #2a252c, #3a333c 30%, #29232b); color: var(--ink); }
+.c-rose { background: linear-gradient(90deg, #8f1c28, #b3293a 30%, #8c1b27); color: var(--ink); }
 .sp-band { width: 100%; height: 10px; margin-bottom: 18px; background: rgba(27, 24, 29, .85);
   box-shadow: 0 14px 0 -10px rgba(27, 24, 29, .5); }
-.c-orchid .sp-band, .c-dark .sp-band { background: var(--gold); }
+.c-orchid .sp-band, .c-dark .sp-band, .c-rose .sp-band { background: var(--gold); }
 .shelf .spine, .b-spine { color: #1B181D; }
-.shelf .c-orchid, .shelf .c-dark, .b-spine.c-orchid, .b-spine.c-dark { color: var(--ink); }
+.shelf .c-orchid, .shelf .c-dark, .shelf .c-rose, .b-spine.c-orchid, .b-spine.c-dark, .b-spine.c-rose { color: var(--ink); }
 .sp-text { writing-mode: vertical-rl; display: flex; gap: 4px; align-items: center; min-height: 0; overflow: hidden; }
 .sp-name { display: block; font-family: var(--serif); font-size: 28px; line-height: 1; white-space: nowrap; }
 .pub .sp-name { font-size: 22px; }
@@ -854,7 +855,7 @@ a.chip { text-decoration: none; }
 .b-leaf .b-front.b-page { border-radius: 0 10px 10px 0; background: linear-gradient(90deg, #ddd3cc, #F6F0EA 7%); }
 .b-cover .b-front { display: flex; flex-direction: column; justify-content: space-between; padding: 46px 40px; border-radius: 4px 12px 12px 4px;
   color: #1B181D; box-shadow: inset 14px 0 20px rgba(0, 0, 0, .18), 0 30px 60px rgba(0, 0, 0, .5); }
-.b-cover .b-front.c-orchid, .b-cover .b-front.c-dark { color: var(--ink); }
+.b-cover .b-front.c-orchid, .b-cover .b-front.c-dark, .b-cover .b-front.c-rose { color: var(--ink); }
 .cv-eyebrow { font: 700 12px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; opacity: .7; }
 .cv-name { font-family: var(--serif); font-size: 64px; line-height: .95; margin: 0; }
 .cv-imprint { display: flex; justify-content: space-between; font: 600 12px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; opacity: .7; }

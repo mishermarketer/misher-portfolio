@@ -896,6 +896,14 @@ AUTHORS = [
             "Coachella 2025. Half art, half engineering: build the setup, then perform it.",
      "knows": ["VFX", "Motion design", "Realtime visuals", "Projection mapping", "Generative pipelines"],
      "links": [("jazibali360.com", "https://jazibali360.com/")], "same_as": ["https://jazibali360.com/"]},
+    {"slug": "iqra-asghar", "name": "Iqra Asghar", "niche": "Tips, client work & news", "color": "rose",
+     "role": "Writer, Search Notes and SEO Zombie",
+     "bio": "Iqra Asghar writes the quick tips, the client and freelance work pieces, and SEO Zombie news "
+            "for Search Notes: short, practical reads on what to change this week, how SEO work runs with real "
+            "clients, and what the latest search news means for your site.",
+     "knows": ["SEO", "Freelance SEO", "Client work", "Search news"],
+     "links": [("LinkedIn", "https://www.linkedin.com/in/iqra-asghar-b85168180/")],
+     "same_as": ["https://www.linkedin.com/in/iqra-asghar-b85168180/"]},
 ]
 BOOK_ROWS = 6  # contents entries per page
 
@@ -943,12 +951,12 @@ def write_authors(P):
     <div class="shelf" data-shelf>
       <span class="bookend" aria-hidden="true"></span>
 """
-    heights = [404, 436, 416, 372]
+    heights = [404, 436, 416, 372, 420]
     for i, au in enumerate(AUTHORS):
         n = len(au["posts"])
         count = f"{n} {'story' if n == 1 else 'stories'}" if n else "Chapter one soon"
         html += (f'      <a class="spine c-{au["color"]}" href="#{au["slug"]}" data-book="{au["slug"]}" '
-                 f'style="--h: {heights[i % 4]}px" aria-label="Open {escape(au["name"])}’s book: {escape(au["niche"])}">\n'
+                 f'style="--h: {heights[i % len(heights)]}px" aria-label="Open {escape(au["name"])}’s book: {escape(au["niche"])}">\n'
                  f'        <span class="sp-band" aria-hidden="true"></span>\n'
                  f'        <span class="sp-text"><span class="sp-name">{escape(au["name"])}</span>'
                  f'<span class="sp-niche">{escape(au["niche"])}</span></span>\n'
