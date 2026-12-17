@@ -11,12 +11,15 @@ It is safe to re-run. It:
   - rewrites relative links and asset paths to root-relative ones
   - adds a self-referencing canonical tag and a plain HTML main nav to every page
   - writes sitemap.xml, robots.txt and vercel.json (301s from the old .html URLs)
+  - writes llms.txt: every sitemap page, grouped by section, with its title and
+    meta description (edit LLMS_INTRO below to change the summary at the top)
 
 The live domain lives in SITE_URL below. When you get your own domain, change
 that one line (or run with SITE_URL=https://yourdomain.com), add the old host to
 OLD_HOSTS, and re-run.
 """
 import datetime
+import html as html_lib
 import json
 import os
 import re
@@ -94,6 +97,67 @@ def all_pages():
     for p in sorted(ROOT.rglob("index.html")):
         if not SKIP_DIRS & set(p.relative_to(ROOT).parts):
             yield p
+
+
+# llms.txt (https://llmstxt.org): a markdown map of the site for AI assistants.
+LLMS_INTRO = """# Misher Webmaster
+
+> Misher Webmaster is the SEO and content strategy practice of Zahida Misher, based in Islamabad, Pakistan. It helps brands grow organic traffic in Google and get cited in AI search (ChatGPT, Gemini, Perplexity, Google AI Overviews and AI Mode). Services cover SEO audits, keyword research, content strategy, technical SEO, link building, digital PR, conversion rate optimization and generative engine optimization (AEO/GEO).
+
+The site has four parts: SEO services, case studies (Work), Search Notes (guides and tool comparisons) and SEO Zombie (news on algorithm updates, AI search and SEO tools, newest first below).
+"""
+# Fixed link text for hub pages, so their <title> (often a keyword title) isn't used.
+LLMS_NAMES = {"/": "Home", "/about/": "About", "/authors/": "Authors", "/contact/": "Contact",
+              "/work/": "Work: all case studies", "/resources/": "Search Notes: all guides",
+              "/seo-services/": "SEO services", NEWS_DIR: "SEO Zombie: all news"}
+# Search Notes posts whose slug matches this go under tool comparisons, not guides.
+LLMS_TOOL_POST = re.compile(r"ahrefs|semrush|moz|similarweb|-tools$")
+LLMS_SECTIONS = ["About", "SEO services", "Case studies", "Search Notes: guides",
+                 "Search Notes: tool comparisons", "SEO Zombie: news", "Optional"]
+
+
+def llms_section(url):
+    if "/page/" in url:
+        return "Optional"
+    if url.startswith("/seo-services/"):
+        return "SEO services"
+    if url.startswith("/work/"):
+        return "Case studies"
+    if url.startswith(NEWS_DIR):
+        return "SEO Zombie: news"
+    if url.startswith("/resources/"):
+        slug = url.strip("/").split("/")[-1]
+        return "Search Notes: tool comparisons" if LLMS_TOOL_POST.search(slug) else "Search Notes: guides"
+    return "About"
+
+
+def write_llms(pages):
+    groups = {name: [] for name in LLMS_SECTIONS}
+    for url, path in pages:
+        s = path.read_text()
+        t = re.search(r"<title>(.*?)</title>", s, re.S)
+        d = re.search(r'<meta name="description" content="([^"]*)"', s)
+        title = html_lib.unescape(t.group(1).strip()) if t else url
+        title = re.sub(r"\s+[|—–]\s+(Misher Webmaster|Zahida Misher|Case study|Research)$", "", title)
+        title = LLMS_NAMES.get(url, title).replace("[", "(").replace("]", ")")
+        desc = html_lib.unescape(d.group(1).strip()) if d else ""
+        pub = re.search(r'"datePublished": "([^"]+)"', s)
+        groups[llms_section(url)].append((url, title, desc, pub.group(1) if pub else ""))
+    out = [LLMS_INTRO]
+    for name, items in groups.items():
+        if not items:
+            continue
+        # Hub page first, then by URL (keeps service sub-pages under their category);
+        # news newest first.
+        items.sort(key=lambda i: i[0])
+        if name == "SEO Zombie: news":
+            items.sort(key=lambda i: i[3], reverse=True)
+        items.sort(key=lambda i: i[0] not in LLMS_NAMES)
+        out.append(f"## {name}\n")
+        out += [f"- [{title}]({SITE_URL}{url})" + (f": {desc}" if desc and name != "Optional" else "")
+                for url, title, desc, _ in items]
+        out.append("")
+    (ROOT / "llms.txt").write_text("\n".join(out))
 
 
 def main():
@@ -194,7 +258,8 @@ def main():
                  for host in OLD_HOSTS if host not in SITE_URL] + redirects
     (ROOT / "vercel.json").write_text(json.dumps(
         {"trailingSlash": True, "redirects": redirects}, indent=2) + "\n")
-    print(f"{len(urls)} pages finalized for {SITE_URL}; sitemap.xml, robots.txt, vercel.json written")
+    write_llms(pages)
+    print(f"{len(urls)} pages finalized for {SITE_URL}; sitemap.xml, robots.txt, vercel.json, llms.txt written")
 
 
 if __name__ == "__main__":

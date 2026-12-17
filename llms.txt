@@ -1,0 +1,97 @@
+# Misher Webmaster
+
+> Misher Webmaster is the SEO and content strategy practice of Zahida Misher, based in Islamabad, Pakistan. It helps brands grow organic traffic in Google and get cited in AI search (ChatGPT, Gemini, Perplexity, Google AI Overviews and AI Mode). Services cover SEO audits, keyword research, content strategy, technical SEO, link building, digital PR, conversion rate optimization and generative engine optimization (AEO/GEO).
+
+The site has four parts: SEO services, case studies (Work), Search Notes (guides and tool comparisons) and SEO Zombie (news on algorithm updates, AI search and SEO tools, newest first below).
+
+## About
+
+- [Home](https://www.misherwebmaster.com/): Zahida Misher is an SEO and content strategist who helps brands grow organic traffic in Google and AI search.
+- [About](https://www.misherwebmaster.com/about/): Misher Webmaster (Zahida Misher) is an SEO and content strategist who builds topical authority for brands in Google and AI search. Process, experience and tools.
+- [Authors](https://www.misherwebmaster.com/authors/): Meet the authors of Search Notes and SEO Zombie: SEO, content, growth, product engineering and creative technology. Pick a book off the shelf to read their bio and everything they’ve written.
+- [Contact](https://www.misherwebmaster.com/contact/): Get in touch with Zahida Misher about SEO audits, content strategy or an ongoing content program. Free 30-minute call, replies within one working day.
+
+## SEO services
+
+- [SEO services](https://www.misherwebmaster.com/seo-services/): SEO services in Pakistan from an Islamabad SEO consultant: audits, keyword research, content, link building, local SEO and AI search (AEO/GEO). Free 30-minute call.
+- [SEO Advisor for In-House Teams](https://www.misherwebmaster.com/seo-services/advisory/): An SEO advisor for teams that need senior judgement without a full-time hire: a fractional SEO lead, training and SOPs, and content QA before you publish.
+- [Fractional SEO: A Part-Time Head of SEO](https://www.misherwebmaster.com/seo-services/advisory/fractional-seo/): Fractional SEO: a part-time head of SEO on a monthly retainer who owns your roadmap, tickets and reporting. See the first 90 days and how it’s judged.
+- [Generative Engine Optimization Services](https://www.misherwebmaster.com/seo-services/aeo-geo/): Generative engine optimization services: get your brand named and cited in ChatGPT, Gemini, Perplexity and AI Overviews, tracked across real prompts.
+- [AI Visibility Audit: Who AI Names](https://www.misherwebmaster.com/seo-services/aeo-geo/ai-visibility-audit/): An AI visibility audit tests what ChatGPT, Gemini, Perplexity, Copilot and AI Mode say about your brand, who they cite instead, and what to fix.
+- [ChatGPT Visibility Tracking Service](https://www.misherwebmaster.com/seo-services/aeo-geo/prompt-citation-tracking/): ChatGPT visibility tracking done for you: a fixed prompt set, run repeatedly across AI engines, reported monthly with the fixes that follow.
+- [Link Building Services, White Hat](https://www.misherwebmaster.com/seo-services/backlinking/): Link building services with a written quality bar: manual outreach to real sites with real traffic. No PBNs, no bulk packages. Free 30-minute call.
+- [Google Penalty Recovery & Backlink Audit](https://www.misherwebmaster.com/seo-services/backlinking/backlink-audit/): Google penalty recovery that starts with a diagnosis: manual action, algorithmic drop or not links at all. Then audit, cleanup and reconsideration.
+- [Content Strategy Services & SEO Content](https://www.misherwebmaster.com/seo-services/content/): Content strategy services that plan, write, refresh and prune SEO content by the numbers, so every page you keep earns clicks, links or leads.
+- [Programmatic SEO Services, Built Safely](https://www.misherwebmaster.com/seo-services/content/programmatic-seo/): Programmatic SEO services: find a query pattern with real demand, build the dataset and template, and launch in gated batches Google will index.
+- [Conversion Rate Optimization Services](https://www.misherwebmaster.com/seo-services/conversion/): Conversion rate optimization services for search traffic: GA4 and Search Console set up properly, landing pages that convert, and reports you can trust.
+- [Digital PR Services That Earn Links](https://www.misherwebmaster.com/seo-services/digital-pr/): Digital PR services that turn your data and expertise into news coverage, authoritative links and brand mentions. Free 30-minute call.
+- [Technical SEO Consultant & Services](https://www.misherwebmaster.com/seo-services/search-visibility/): Technical SEO consultant for crawling, indexing, schema, local and international SEO. Find where Google drops your pages and fix it in priority order.
+- [SEO Strategy Consultant, Audit to Roadmap](https://www.misherwebmaster.com/seo-services/strategy-research/): SEO strategy consultant for audits, keyword research and topical maps, turned into a scored 3–6 month roadmap your team can ship. Free 30-minute call.
+- [SEO Audit Services, Ranked Fix List](https://www.misherwebmaster.com/seo-services/strategy-research/seo-audit/): SEO audit services with a fixed scope and price: crawl, indexing, rendering, content and links, ending in one ranked fix list your team can ship.
+
+## Case studies
+
+- [Work: all case studies](https://www.misherwebmaster.com/work/): SEO case studies by Zahida Misher: 270K to 1.55M monthly visits at ImagineArt, a manual action recovery, ~4× local traffic and programmatic SEO.
+- [Chatly: an SEO strategy for an AI chat app](https://www.misherwebmaster.com/work/chatly/): The SEO strategy I built for Chatly (chatlyai.app): a competitor-mapped site architecture, six page templates, 96 model cluster blogs and a KD-first keyword library.
+- [Downtown Dental Nashville: 4× organic traffic in six months](https://www.misherwebmaster.com/work/downtown-dental/): How topic clusters, schema and AI-search-ready content took a downtown Nashville dental practice from about 580 to 2,300+ organic visits a month, with 112 top-3 rankings and zero ad spend.
+- [ImagineArt Image Studio: programmatic SEO for 134 tool pages](https://www.misherwebmaster.com/work/imagineart-programmatic-seo/): How a template, a 30-rule writing checklist and a KD-first keyword plan put 31 of 134 ImagineArt Image Studio tool pages in Google’s top three.
+- [ImagineArt: recovering from a Google manual action](https://www.misherwebmaster.com/work/imagineart-recovery/): How I’m leading the content side of imagine.art’s recovery from a Google manual action for thin content and cloaking: page-by-page rewrites, a model-live check and a publishing pause.
+- [ImagineArt: 270K to 1.55M organic visits a month](https://www.misherwebmaster.com/work/imagineart/): How content systems, model pages and a weekly audit rhythm helped grow imagine.art from about 270K to 1.55M organic visits a month in a year, with 5.25M clicks from Google.
+- [22 SEO teardowns: how small sites win page one](https://www.misherwebmaster.com/work/seo-teardowns/): I analysed 220 page-one results across 11 industries and found 22 independent sites with DR 60 or lower that beat big brands. Here are the five patterns behind them.
+- [ViOS Coworking Athens: audit, roadmap and a 16-article content program](https://www.misherwebmaster.com/work/vios/): How an audit, a four-week roadmap and 16 articles across four pillars gave ViOS Coworking its best organic month of 2026, up 39% month on month.
+- [Selected writing: SEO content across AI, logistics, finance and more](https://www.misherwebmaster.com/work/writing/): Published articles by Zahida Misher for ImagineArt, Khaleej Times, GPX.co, Logistimatics, Habib University, Pocket Risk and Qordata.
+
+## Search Notes: guides
+
+- [Search Notes: all guides](https://www.misherwebmaster.com/resources/): Search Notes: guides, tool comparisons, notes and free templates on SEO and content strategy from Zahida Misher.
+- [17 blog post examples and what makes each one work](https://www.misherwebmaster.com/resources/blog-post-examples/): 17 blog post examples sorted by type, from how-to guides and data studies to essays and postmortems, with the one thing worth copying from each post.
+- [How to check internal links on any website (free)](https://www.misherwebmaster.com/resources/check-internal-links/): How to check internal links on one page or a whole site with free tools, which problems to look for first, and how to fix orphan pages and broken links.
+- [How to do a content audit: keep, refresh, merge or delete](https://www.misherwebmaster.com/resources/content-audit/): A step-by-step content audit that ends in one decision per URL: keep, refresh, merge or delete. Includes the decision rules and a spreadsheet template.
+- [Content strategy: a framework, worked example and template](https://www.misherwebmaster.com/resources/content-strategy/): A practical content strategy guide: six decisions that make the plan, a worked example from goal to calendar, and a fill-in template you can copy today.
+- [Google Search Console vs Google Analytics: what each shows](https://www.misherwebmaster.com/resources/google-search-console-vs-google-analytics/): Google Search Console vs Google Analytics: what each tool measures, why clicks never match sessions, and which one to open for each SEO question you have.
+- [How to become SEO specialist: a no-experience roadmap](https://www.misherwebmaster.com/resources/how-to-become-an-seo-specialist/): How to become SEO specialist material with no experience: the skills to learn, free courses, a portfolio site to practice on, and how to land the first job.
+- [How to build backlinks: 11 methods that still work](https://www.misherwebmaster.com/resources/how-to-build-backlinks/): How to build backlinks without buying them: 11 methods that still work, from reclaiming mentions to citable assets, plus what Google counts as link spam.
+- [How to do SEO yourself: a 90-day plan for beginners](https://www.misherwebmaster.com/resources/how-to-do-seo-yourself/): How to do SEO yourself without an agency: a 90-day plan covering Search Console, keywords, pages that rank, links and the numbers worth tracking.
+- [How to turn off AI Mode on Google (and what really works)](https://www.misherwebmaster.com/resources/how-to-turn-off-ai-mode/): How to turn off AI Mode on Google: there's no master switch, but these desktop, Chrome and mobile workarounds hide it. Steps checked December 2026.
+- [How to write a blog post that ranks: a 12-step process](https://www.misherwebmaster.com/resources/how-to-write-a-blog-post/): How to write a blog post that ranks: 12 steps from search intent and outline to draft, on-page SEO and updates, plus a free template you can copy.
+- [How to write a content brief writers actually follow](https://www.misherwebmaster.com/resources/how-to-write-a-content-brief/): How to write a content brief in 8 steps, with the fields to include, an annotated SEO example and the mistakes that make writers ignore the brief.
+- [What is influencer content strategy? A plain-English guide](https://www.misherwebmaster.com/resources/influencer-content-strategy/): What is influencer content strategy? How it differs from influencer marketing, what goes into one, the FTC disclosure rules, and a 6-step way to build one.
+- [Keyword research checklist: 15 steps to a keyword map](https://www.misherwebmaster.com/resources/keyword-research-checklist/): A 15-step keyword research checklist that takes you from a seed list to a finished keyword map, plus a free template with every column filled in.
+- [Local SEO for small business: the 20 things that matter](https://www.misherwebmaster.com/resources/local-seo-for-small-business/): Local SEO for small business, cut to the 20 tasks that move map rankings: Business Profile, reviews, local pages, citations and tracking. Plus what to skip.
+- [Content strategy SEO: plan content that ranks and converts](https://www.misherwebmaster.com/resources/seo-content-strategy/): A content strategy SEO plan in 7 steps: pick topics, score keywords, map clusters, brief, publish and refresh. Includes a free template and a scoring model.
+- [SEO for small business: a do-it-yourself guide](https://www.misherwebmaster.com/resources/seo-for-small-business/): SEO for small business without an agency budget: what to fix first, the free Google tools to use, and how to tell if it's working. A plain-English plan.
+- [SEO report template: free monthly sheet with examples](https://www.misherwebmaster.com/resources/seo-report-template/): A free SEO report template with every field filled in for an example month, where each number comes from in Search Console and GA4, and a sample summary.
+- [Technical SEO vs on page SEO: what each covers](https://www.misherwebmaster.com/resources/technical-seo-vs-on-page-seo/): Technical SEO vs on page SEO, explained in plain English: what each layer covers, which to fix first, and a starter checklist for both you can run today.
+- [What are backlinks in SEO? How they work and how to get them](https://www.misherwebmaster.com/resources/what-are-backlinks/): What are backlinks in SEO, why does Google still count them, and how do you earn good ones without risking a penalty? A plain-English guide with a checklist.
+- [What is a content calendar? How to build one you'll keep](https://www.misherwebmaster.com/resources/what-is-a-content-calendar/): What is a content calendar, what goes in it, and how do you build one that survives February? The fields, a starter table, setup steps and the common mistakes.
+- [What is a title tag? How to write one that gets clicks](https://www.misherwebmaster.com/resources/what-is-a-title-tag/): What is a title tag, where does it show up, and why does Google rewrite so many? A plain guide with formulas, a checklist and the fixes that matter.
+- [What is AI SEO? A plain guide to AI Overviews and LLMs](https://www.misherwebmaster.com/resources/what-is-ai-seo/): What is AI SEO, and does it need new tactics? How AI Overviews, AI Mode and ChatGPT pick sources, what Google says, and a short plan to get cited.
+- [What is an SEO report, and how do you read one?](https://www.misherwebmaster.com/resources/what-is-an-seo-report/): What is an SEO report? What each section shows, which numbers matter, and how to read one so you can tell real progress from a nice-looking chart.
+- [What does keyword difficulty mean? How KD is calculated](https://www.misherwebmaster.com/resources/what-is-keyword-difficulty/): What does keyword difficulty mean, how do Ahrefs and Semrush calculate it, and what score should a new site target? Ranges, a quick check and the limits of KD.
+
+## Search Notes: tool comparisons
+
+- [Ahrefs alternatives: 6 free and cheaper SEO tools (2026)](https://www.misherwebmaster.com/resources/ahrefs-alternatives/): Ahrefs alternatives compared on live December 2026 prices: Semrush, SE Ranking, Moz Pro, Mangools and free options, plus which one fits your budget.
+- [Ahrefs pricing explained: plans, credits and real cost](https://www.misherwebmaster.com/resources/ahrefs-pricing/): Ahrefs pricing as of December 2026: every plan, what each limit means, the extra user and add-on costs that raise the bill, and which plan fits a small team.
+- [Ahrefs review 2026: what it's worth paying for](https://www.misherwebmaster.com/resources/ahrefs-review/): An honest Ahrefs review: what each plan includes as of December 2026, where it's strongest, where it falls short, and which plan (if any) to buy.
+- [Semrush vs Ahrefs vs Moz: prices, limits and a clear pick](https://www.misherwebmaster.com/resources/ahrefs-vs-semrush-vs-moz/): Semrush vs Ahrefs vs Moz compared on December 2026 prices, users, tracked keywords and strengths, with a decision table that matches each tool to a team.
+- [Ahrefs vs Semrush: prices, limits and which to pick](https://www.misherwebmaster.com/resources/ahrefs-vs-semrush/): Ahrefs vs Semrush compared on December 2026 prices, plan limits, backlinks, keywords and AI search tracking, with a clear pick for each type of team.
+- [Content marketing tools and platforms worth paying for](https://www.misherwebmaster.com/resources/content-marketing-tools/): The content marketing tools worth paying for, by job: research, planning, writing, design, distribution and reporting, with 2026 prices and a lean stack.
+- [Best link building tools: 8 picks by job and budget](https://www.misherwebmaster.com/resources/link-building-tools/): The best link building tools sorted by job: finding links, finding contacts and running outreach. Prices as of December 2026, free options, and what to skip.
+- [Semrush vs Similarweb: traffic data compared](https://www.misherwebmaster.com/resources/semrush-vs-similarweb/): Semrush vs Similarweb: where each tool's traffic numbers come from, which one to trust for SEO or market research, and what each costs as of December 2026.
+
+## SEO Zombie: news
+
+- [SEO Zombie: all news](https://www.misherwebmaster.com/resources/seo-zombie/): SEO is dead, or so the headlines say. SEO Zombie tracks what really died, what is still walking and what works now: algorithm updates, AI search and tool news, with what to do next.
+- [Google January 2027 core update: freshness is the new focus](https://www.misherwebmaster.com/resources/seo-zombie/google-january-2027-core-update/): Google has preannounced a January 2027 core update that targets freshness and longer, complex questions, while December's update is still rolling out. What it said and what to do.
+- [Google's sign-in wall after result 30 breaks rank tracking](https://www.misherwebmaster.com/resources/seo-zombie/google-search-sign-in-wall/): Signed-out Google searches now hit a sign-in page after 30 results, so rank trackers can no longer see positions 31 to 100. What tool vendors found, and what to use instead.
+- [ChatGPT Business Hub now publishes business agents automatically](https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-business-hub-auto-publish/): OpenAI's updated guide says ChatGPT Business Hub agents can go live three days after they are ready, before identity checks finish. What changed and what to do.
+- [Google December 2026 core update: rolling out since December 2](https://www.misherwebmaster.com/resources/seo-zombie/google-december-2026-core-update/): Google's December 2026 core update began on December 2, but Google only said so on December 16. Dates, what it targets, the spam update inside it, and what to do now.
+- [SerpApi lawsuit: Google refiles, naming Getty Images and Musixmatch](https://www.misherwebmaster.com/resources/seo-zombie/google-serpapi-lawsuit/): Google has filed a third complaint against SerpApi after two dismissals, now naming Getty Images and Musixmatch. What the case says and why SEO tools are watching.
+
+## Optional
+
+- [Search Notes: page 2 of 5](https://www.misherwebmaster.com/resources/page/2/)
+- [Search Notes: page 3 of 5](https://www.misherwebmaster.com/resources/page/3/)
+- [Search Notes: page 4 of 5](https://www.misherwebmaster.com/resources/page/4/)
+- [Search Notes: page 5 of 5](https://www.misherwebmaster.com/resources/page/5/)
