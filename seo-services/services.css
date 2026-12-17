@@ -52,6 +52,9 @@ a.sv-proof:hover { background: var(--black-3); transform: translateY(-3px); colo
 .sv-sub h3 { font-family: var(--sans); font-size: 16px; font-weight: 700; margin: 0; }
 .sv-sub p { font-size: 15px; margin: 0; color: var(--muted); }
 .sv-sub .soon { margin-top: auto; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); opacity: .7; }
+a.sv-sub { color: var(--ink); text-decoration: none; transition: background .25s, transform .3s var(--spring); }
+a.sv-sub:hover, a.sv-sub:focus-visible { background: var(--black-3); transform: translateY(-3px); color: var(--ink); }
+.sv-sub .go { margin-top: auto; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--amber); }
 
 /* related categories */
 .sv-related { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
