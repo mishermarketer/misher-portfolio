@@ -913,3 +913,11 @@ a.chip { text-decoration: none; }
 .ai-title { font-family: var(--serif); font-size: 18px; line-height: 1.2; transition: color .2s; }
 .author-col li a:hover .ai-title { color: var(--amber); }
 .author-col > p { margin-top: 12px; font-size: 14px; }
+
+/* Seven nav items need a tighter pill on small phones (7 × 48px is wider than 360px) */
+@media (max-width: 420px) {
+  .nav { gap: 4px; padding: 5px; top: 12px; }
+  .nav a { width: 40px; height: 40px; }
+  .nav a svg { width: 22px; height: 22px; }
+  .nav a.nav-brand img { width: 26px; height: 26px; }
+}

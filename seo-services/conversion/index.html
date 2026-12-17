@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conversion Rate Optimization Services | Misher Webmaster</title>
+<meta name="description" content="Conversion rate optimization services for search traffic: GA4 and Search Console set up properly, landing pages that convert, and reports you can trust.">
+<!-- DRAFT: remove noindex and add the GTM tag before launch -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.misherwebmaster.com/seo-services/conversion/">
+<meta property="og:title" content="Conversion Rate Optimization Services | Misher Webmaster">
+<meta property="og:description" content="Conversion rate optimization services for search traffic: GA4 and Search Console set up properly, landing pages that convert, and reports you can trust.">
+<meta property="og:url" content="https://www.misherwebmaster.com/seo-services/conversion/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.misherwebmaster.com/assets/services/conversion.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/seo-services/services.css">
+<style>
+.cv-heroimg { height: auto; }
+/* ---- Conversion & measurement (cv-) ---- */
+.cv-sec h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.05; margin-bottom: 10px; }
+.cv-sec > p.lead { color: var(--muted); max-width: 720px; margin: 0 0 22px; }
+.cv-sec p { color: var(--muted); }
+.cv-sec p strong, .cv-sec li strong { color: var(--ink); }
+.cv-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; color: var(--amber-soft); }
+
+/* funnel */
+.cv-funnel { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cv-stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 18px; align-items: center; }
+.cv-bar { position: relative; margin: 0 auto; width: var(--w); min-height: 74px; border-radius: 14px; display: grid; place-items: center; text-align: center; padding: 10px 12px;
+  background: linear-gradient(90deg, rgba(255,133,82,.92), rgba(232,70,111,.9)); color: #2A0A1C; box-shadow: inset 0 1px 0 rgba(255,255,255,.5); }
+.cv-stage:nth-child(2) .cv-bar { background: linear-gradient(90deg, #F09060, #D8507A); }
+.cv-stage:nth-child(3) .cv-bar { background: linear-gradient(90deg, #DE7C78, #B8467E); color: #fff; }
+.cv-stage:nth-child(4) .cv-bar { background: linear-gradient(90deg, #C9709A, #94408A); color: #fff; }
+.cv-stage:nth-child(5) .cv-bar { background: linear-gradient(90deg, var(--gold), #E0A04A); color: #2A0A1C; }
+.cv-bar b { display: block; font-family: var(--serif); font-weight: 400; font-size: 24px; line-height: 1; }
+.cv-bar small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; opacity: .8; margin-top: 4px; }
+.cv-note { padding: 14px 16px; border-radius: 14px; background: var(--black-2); font-size: 14px; color: var(--muted); }
+.cv-note .cv-tool { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--lilac); margin-bottom: 4px; }
+.cv-note p { margin: 0; font-size: 14px; }
+.cv-gap { margin-top: 22px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.cv-gap div { padding: 18px; border-radius: 16px; background: var(--black-2); border-left: 3px solid var(--lilac); }
+.cv-gap h3 { font-family: var(--sans); font-size: 15px; font-weight: 700; margin: 0 0 6px; }
+.cv-gap p { font-size: 14px; margin: 0; }
+
+/* tracking fixes */
+.cv-fixes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.cv-fix { padding: 18px 18px 18px 58px; border-radius: 16px; background: var(--black-2); position: relative; }
+.cv-fix .ico { position: absolute; left: 14px; top: 16px; width: 32px; height: 32px; border-radius: 10px; }
+.cv-fix h3 { font-family: var(--sans); font-size: 15px; font-weight: 700; margin: 0 0 6px; }
+.cv-fix p { font-size: 14px; margin: 0; }
+
+/* example dashboard */
+.cv-dash { border-radius: 18px; background: var(--black-2); padding: 16px; border: 1px solid var(--line); }
+.cv-dash-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+.cv-dots { display: flex; gap: 6px; } .cv-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--black-3); }
+.cv-dots i:first-child { background: var(--amber); }
+.cv-tag { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #2A0A1C; background: var(--gold); padding: 4px 10px; border-radius: 999px; }
+.cv-dash-title { font-size: 13px; font-weight: 700; color: var(--ink); }
+.cv-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.cv-kpi { padding: 14px; border-radius: 12px; background: var(--black); position: relative; }
+.cv-kpi span { font-size: 12px; color: var(--muted); display: block; padding-right: 24px; }
+.cv-kpi b { white-space: nowrap; }
+.cv-kpi b { font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.1; color: var(--ink); }
+.cv-kpi em { font-style: normal; font-size: 12px; font-weight: 700; color: var(--amber-soft); margin-left: 6px; }
+.cv-kpi svg { display: block; width: 100%; height: 28px; margin-top: 6px; }
+.cv-dash .cv-num { position: absolute; display: grid; padding: 0; line-height: 1; top: 10px; right: 10px; width: 20px; height: 20px; border-radius: 50%; background: var(--lilac); color: #2A0A1C; font-size: 11px; font-weight: 800; display: grid; place-items: center; }
+.cv-row { display: grid; grid-template-columns: 1.3fr 1fr; gap: 10px; margin-top: 10px; }
+.cv-panel { padding: 14px; border-radius: 12px; background: var(--black); position: relative; min-width: 0; }
+.cv-panel h3 { font-family: var(--sans); font-size: 13px; font-weight: 700; margin: 0 0 10px; color: var(--ink); }
+.cv-bars { display: flex; align-items: flex-end; gap: 5px; height: 110px; }
+.cv-bars i { flex: 1; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, var(--lilac), rgba(211,174,211,.35)); height: var(--h); position: relative; }
+.cv-bars i::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: var(--k); border-radius: 4px 4px 0 0; background: var(--amber); }
+.cv-legend { display: flex; gap: 14px; font-size: 12px; color: var(--muted); margin-top: 8px; flex-wrap: wrap; }
+.cv-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.cv-split { height: 14px; border-radius: 999px; overflow: hidden; display: flex; margin: 6px 0 8px; }
+.cv-split i:first-child { background: var(--amber); width: 38%; } .cv-split i:last-child { background: var(--lilac); flex: 1; }
+.cv-mini { width: 100%; border-collapse: collapse; font-size: 13px; }
+.cv-mini th, .cv-mini td { text-align: left; padding: 7px 6px; border-top: 1px solid var(--line); color: var(--muted); vertical-align: top; }
+.cv-mini th { color: var(--ink); font-weight: 700; border-top: 0; font-size: 12px; }
+.cv-up { color: #9BE3B0; font-weight: 700; } .cv-down { color: #FF9C8A; font-weight: 700; }
+.cv-ship { list-style: none; margin: 0; padding: 0; font-size: 13px; color: var(--muted); display: grid; gap: 6px; }
+.cv-ship li::before { content: "▸ "; color: var(--amber); }
+.cv-keys { list-style: none; counter-reset: k; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 22px; }
+.cv-keys li { counter-increment: k; position: relative; padding-left: 32px; font-size: 14px; color: var(--muted); }
+.cv-keys li::before { content: counter(k); position: absolute; left: 0; top: 1px; width: 20px; height: 20px; border-radius: 50%; background: var(--lilac); color: #2A0A1C; font-size: 11px; font-weight: 800; display: grid; place-items: center; }
+
+/* landing page CRO */
+.cv-lp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.cv-lp div { padding: 18px; border-radius: 16px; background: var(--black-2); }
+.cv-lp .k { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--amber); display: block; margin-bottom: 6px; }
+.cv-lp h3 { font-family: var(--sans); font-size: 15px; font-weight: 700; margin: 0 0 6px; }
+.cv-lp p { font-size: 14px; margin: 0; }
+.cv-warn { margin-top: 14px; padding: 16px 18px; border-radius: 14px; border: 1px dashed rgba(242,199,102,.5); font-size: 14px; color: var(--muted); }
+.cv-warn strong { color: var(--gold); }
+
+/* testing maths */
+.cv-two { display: grid; grid-template-columns: 1.1fr .9fr; gap: 18px; align-items: start; }
+.cv-calc { padding: 20px; border-radius: 16px; background: var(--black-2); display: grid; gap: 12px; }
+.cv-calc label { font-size: 13px; color: var(--muted); gap: 6px; }
+.cv-calc input { padding: 10px 12px; font-size: 15px; background: var(--black); width: 100%; }
+.cv-calc .cv-out { padding: 14px; border-radius: 12px; background: var(--black); font-size: 14px; color: var(--muted); }
+.cv-calc .cv-out b { color: var(--amber); font-family: var(--serif); font-weight: 400; font-size: 26px; display: block; line-height: 1.1; }
+.cv-calc h3 { font-family: var(--sans); font-size: 15px; font-weight: 700; margin: 0; }
+.cv-calc small { font-size: 12px; color: var(--muted); }
+.cv-tablewrap { overflow-x: auto; margin-top: 18px; border-radius: 14px; }
+.cv-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 560px; }
+.cv-table th, .cv-table td { text-align: left; padding: 12px 14px; vertical-align: top; color: var(--muted); border-top: 1px solid var(--line); }
+.cv-table thead th { background: var(--black-2); color: var(--ink); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; border-top: 0; }
+.cv-table td:first-child { color: var(--ink); font-weight: 700; white-space: nowrap; }
+
+/* hypothesis template */
+.cv-hyp { padding: 24px; border-radius: 16px; background: var(--black-2); font-family: var(--serif); font-size: clamp(22px, 2.4vw, 30px); line-height: 1.5; color: var(--ink); }
+.cv-slot { display: inline; padding: 1px 8px; border-radius: 8px; background: rgba(255,133,82,.16); color: var(--amber-soft); font-style: italic; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.cv-slot sup { font-family: var(--sans); font-style: normal; font-size: 10px; font-weight: 800; color: var(--amber); margin-left: 3px; }
+.cv-ex { margin-top: 12px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.cv-ex div { padding: 16px 18px; border-radius: 14px; background: var(--black-2); font-size: 14px; color: var(--muted); }
+.cv-ex b { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--amber); margin-bottom: 4px; }
+
+@media (max-width: 980px) {
+  .cv-kpis { grid-template-columns: repeat(2, 1fr); }
+  .cv-row, .cv-two, .cv-lp, .cv-gap { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .cv-stage { grid-template-columns: 1fr; gap: 8px; }
+  .cv-bar { width: min(100%, calc(var(--w) + 20%)); min-height: 60px; }
+  .cv-fixes, .cv-keys, .cv-ex { grid-template-columns: 1fr; }
+  .cv-kpis { grid-template-columns: 1fr 1fr; }
+  .cv-kpi b { font-size: 22px; }
+  .cv-hyp { padding: 18px; }
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "@id": "https://www.misherwebmaster.com/seo-services/conversion/#service",
+   "name": "Conversion rate optimization services",
+   "serviceType": "Conversion rate optimisation and analytics",
+   "description": "Conversion rate optimization services for search traffic: GA4 and Search Console setup, landing page CRO and monthly SEO reporting dashboards that tie organic search to leads and revenue.",
+   "url": "https://www.misherwebmaster.com/seo-services/conversion/",
+   "image": "https://www.misherwebmaster.com/assets/services/conversion.jpg",
+   "provider": {
+    "@id": "https://www.misherwebmaster.com/about/#person"
+   },
+   "areaServed": "Worldwide",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Conversion rate optimization services",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Landing page CRO",
+       "description": "A query-led review of the pages that bring in your search traffic, then rewritten first screens, proof, forms and next steps, checked against SEO before anything ships."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "GA4 & Search Console setup",
+       "description": "Key events that fire once on real success, consent mode, unwanted referrals, 14-month retention, BigQuery exports and a linked Search Console, documented so your team can maintain it."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "SEO reporting dashboards",
+       "description": "A monthly view of non-brand clicks, organic key events, rate and revenue or pipeline, with year-on-year notes and the work done, built where your team already looks."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.misherwebmaster.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO services",
+     "item": "https://www.misherwebmaster.com/seo-services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Conversion & measurement",
+     "item": "https://www.misherwebmaster.com/seo-services/conversion/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What do conversion rate optimization services include?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They include fixing your tracking, finding where visitors drop out, and changing the pages so more of them act: a GA4 and Search Console audit, a query-led review of your top landing pages, written hypotheses, the page changes, and a monthly report on whether they worked."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much do CRO services cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The price depends on how many pages and conversion paths are involved, how broken the tracking is, and whether you need a one-off project or ongoing work. A tracking fix and landing page review is a fixed-price project; ongoing CRO and reporting is a monthly retainer. You get a quote after a free 30-minute call."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long until conversion rates improve?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tracking fixes take effect immediately, but you need a few full weeks of clean data before judging anything. Landing page changes usually need four to eight weeks of traffic to read reliably, longer for low-traffic pages or seasonal businesses."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a lot of traffic for CRO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You need a lot of traffic for A/B testing, but not for CRO. Low-traffic sites can still improve conversion through research, fixing obvious problems and measuring before and after. Formal A/B tests only make sense once a page produces enough conversions to reach a meaningful sample size."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why don't my GA4 and Search Console numbers match?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because they count different things. Search Console counts clicks on Google's side; GA4 counts sessions only when its tag runs and the visitor allows tracking. A steady gap is normal; a sudden change in the gap means something broke."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What access do you need to start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Access to GA4, Search Console and Google Tag Manager if you use it, plus someone who can publish page changes. For lead businesses, a view of qualified leads from HubSpot or your CRM. All accounts stay in your name."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body data-page="services">
+<nav class="nav" aria-label="Main" data-static><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services" aria-current="page"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+
+<main class="wrap wide">
+  <header class="card page-head sv-head reveal" data-no-tilt>
+    <div class="sv-hero">
+      <div>
+        <nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/seo-services/">SEO services</a><span aria-hidden="true">›</span><span aria-current="page">Conversion &amp; measurement</span></nav>
+        <p class="eyebrow">Conversion rate optimization services · GA4 · SEO reporting</p>
+        <h1>Count it right. <em>Then make it pay.</em></h1>
+        <p class="muted">Conversion rate optimization services for sites that already earn search traffic but can't say what it is worth. Tracking gets fixed first, so the numbers are real; then the pages people land on from Google get rebuilt to turn more of them into calls, WhatsApp messages, sign-ups and orders.</p>
+      </div>
+      <img class="cv-heroimg" src="/assets/services/conversion.jpg" alt="Glass funnel turning visitors into coins beside a rising chart, for conversion rate optimisation and measurement" width="896" height="1200">
+    </div>
+  </header>
+
+<section class="card cv-sec reveal" data-no-tilt>
+    <p class="eyebrow">The funnel</p>
+    <h2>Five numbers between a search and a sale</h2>
+    <p class="lead">Every search visit passes through five stages, each measured by a different tool with different rules. Most reporting mistakes come from mixing them up, such as calling the gap between a Search Console number and a GA4 number "lost traffic".</p>
+    <ol class="cv-funnel">
+      <li class="cv-stage"><div class="cv-bar" style="--w:100%"><div><b>Impressions</b><small>Seen in results</small></div></div>
+        <div class="cv-note"><span class="cv-tool">Search Console · Performance report</span><p>Counted when your URL appears on a results page someone loaded, even below the fold. A leak here is a ranking problem, not a conversion one.</p></div></li>
+      <li class="cv-stage"><div class="cv-bar" style="--w:84%"><div><b>Clicks</b><small>Chose you</small></div></div>
+        <div class="cv-note"><span class="cv-tool">Search Console · CTR by query</span><p>The forgotten first conversion: your title and snippet have to win the click. Low CTR at a good position usually means the snippet answers a different question.</p></div></li>
+      <li class="cv-stage"><div class="cv-bar" style="--w:66%"><div><b>Engaged sessions</b><small>Stayed</small></div></div>
+        <div class="cv-note"><span class="cv-tool">GA4 · Landing page report</span><p>GA4 counts a session as engaged if it lasts over 10 seconds, includes a key event, or has two or more page views. Low engagement on a busy page signals an intent mismatch.</p></div></li>
+      <li class="cv-stage"><div class="cv-bar" style="--w:46%"><div><b>Key events</b><small>Acted</small></div></div>
+        <div class="cv-note"><span class="cv-tool">GA4 · Key events (formerly conversions)</span><p>Form submits, <span class="cv-mono">tel:</span> and WhatsApp taps, sign-ups. Only events you mark as key events count, so a bad choice makes the whole funnel lie.</p></div></li>
+      <li class="cv-stage"><div class="cv-bar" style="--w:30%"><div><b>Revenue</b><small>Paid</small></div></div>
+        <div class="cv-note"><span class="cv-tool">GA4 e-commerce · HubSpot or your CRM</span><p>For shops, the <span class="cv-mono">purchase</span> event with value and transaction ID. For lead businesses, the CRM: a form fill isn't a customer until sales says so.</p></div></li>
+    </ol>
+    <div class="cv-gap">
+      <div><h3>Why Search Console clicks never match GA4 sessions</h3><p>Search Console counts the click on Google's side. GA4 counts the visit only if its tag fires and the visitor allows it, so consent refusals, ad blockers and quick exits all open a gap.</p></div>
+      <div><h3>Why "Organic Search" in GA4 is not just Google</h3><p>GA4's default channel group puts Bing, DuckDuckGo and other engines into Organic Search. Filter by session source to see Google alone.</p></div>
+      <div><h3>Why small numbers go missing</h3><p>Search Console hides rare, anonymised queries. GA4 applies data thresholds when Google signals is on and user counts are low; a device-based reporting identity usually removes them.</p></div>
+    </div>
+  </section>
+
+  <section class="card cv-sec reveal" data-no-tilt>
+    <p class="eyebrow">Measurement first</p>
+    <h2>GA4 and Search Console setup that holds up</h2>
+    <p class="lead">Conversion work on broken tracking is guesswork with extra steps. These faults turn up in GA4 properties again and again, and each one quietly distorts the rate you're trying to improve.</p>
+    <div class="cv-fixes">
+      <div class="cv-fix"><span class="ico sm" data-icon="target"></span><h3>Key events that fire on the wrong thing</h3><p>A "thank you" page view counted as a lead fires again on every reload. A form event fired on the click, before validation, counts failed submissions. Fire on confirmed success, once.</p></div>
+      <div class="cv-fix"><span class="ico sm" data-icon="link"></span><h3>Payment gateways stealing the sale</h3><p>When checkout hands off to a card or wallet gateway and returns, the sale gets credited to the gateway as a referral. Listing those domains as unwanted referrals keeps it with the search visit.</p></div>
+      <div class="cv-fix"><span class="ico sm" data-icon="contact"></span><h3>WhatsApp and phone taps treated as leads</h3><p>A tap on a <span class="cv-mono">wa.me</span> link is an intent, not a conversation. Track it, then reconcile it monthly against the chats your team actually received.</p></div>
+      <div class="cv-fix"><span class="ico sm" data-icon="clock"></span><h3>Two months of history, by default</h3><p>GA4's retention for explorations defaults to two months. Raise it to 14 months on day one and turn on the free BigQuery export, so year-on-year analysis stays possible.</p></div>
+      <div class="cv-fix"><span class="ico sm" data-icon="star"></span><h3>Consent mode set up halfway</h3><p>With visitors in the EEA or UK, Consent Mode v2 decides what GA4 may record. Advanced mode sends cookieless pings and GA4 can model the gaps, but only above Google's minimum traffic for modelling. Small sites should expect real gaps.</p></div>
+      <div class="cv-fix"><span class="ico sm" data-icon="search"></span><h3>Search Console stuck at 1,000 rows</h3><p>The interface shows 1,000 rows and 16 months. The bulk data export to BigQuery keeps every row and every day.</p></div>
+    </div>
+  </section>
+
+  <section class="card cv-sec reveal" data-no-tilt>
+    <p class="eyebrow">Reporting</p>
+    <h2>What a monthly SEO report should show</h2>
+    <p class="lead">A good report answers three questions in a minute: did search bring in more business, why, and what happens next. The numbers below are invented to show the structure.</p>
+    <div class="cv-dash" role="img" aria-label="Example layout of a monthly SEO dashboard with illustrative numbers: four headline tiles, a 12-month chart of organic clicks and key events, a brand versus non-brand split, a table of top moving pages, and a list of work shipped.">
+      <div class="cv-dash-top"><div class="cv-dots"><i></i><i></i><i></i></div><span class="cv-dash-title">Organic search · monthly review</span><span class="cv-tag">Example layout · illustrative data</span></div>
+      <div class="cv-kpis">
+        <div class="cv-kpi"><span class="cv-num">1</span><span>Non-brand clicks</span><b>18.4K</b><em>+12% YoY</em><svg viewBox="0 0 132 28" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,22 12,20 24,21 36,18 48,19 60,16 72,14 84,15 96,12 108,10 120,8 132,6" fill="none" stroke="#FF8552" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>
+        <div class="cv-kpi"><span class="cv-num">2</span><span>Organic key events</span><b>412</b><em>+9% YoY</em><svg viewBox="0 0 132 28" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,20 12,19 24,20 36,17 48,18 60,16 72,17 84,14 96,13 108,14 120,11 132,9" fill="none" stroke="#FF8552" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>
+        <div class="cv-kpi"><span class="cv-num">3</span><span>Key event rate</span><b>2.2%</b><em>−0.1 pt</em><svg viewBox="0 0 132 28" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,14 12,13 24,13 36,14 48,12 60,13 72,14 84,13 96,14 108,14 120,15 132,15" fill="none" stroke="#FF8552" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>
+        <div class="cv-kpi"><span class="cv-num">4</span><span>Pipeline from search</span><b>Rs 3.1M</b><em>CRM</em><svg viewBox="0 0 132 28" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,23 12,22 24,20 36,21 48,19 60,18 72,16 84,17 96,14 108,12 120,13 132,10" fill="none" stroke="#FF8552" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>
+      </div>
+      <div class="cv-row">
+        <div class="cv-panel"><span class="cv-num">5</span><h3>Clicks and key events, last 12 months</h3><div class="cv-bars"><i style="--h:48%;--k:10%"></i><i style="--h:52%;--k:11%"></i><i style="--h:50%;--k:11%"></i><i style="--h:57%;--k:13%"></i><i style="--h:61%;--k:14%"></i><i style="--h:58%;--k:13%"></i><i style="--h:64%;--k:15%"></i><i style="--h:70%;--k:17%"></i><i style="--h:68%;--k:16%"></i><i style="--h:75%;--k:19%"></i><i style="--h:82%;--k:21%"></i><i style="--h:88%;--k:24%"></i></div>
+          <div class="cv-legend"><span><i style="background:var(--lilac)"></i>Organic clicks</span><span><i style="background:var(--amber)"></i>Key events (scaled)</span><span>Annotations: core update · site redesign</span></div></div>
+        <div class="cv-panel"><span class="cv-num">6</span><h3>Brand vs non-brand clicks</h3><div class="cv-split"><i></i><i></i></div>
+          <div class="cv-legend"><span><i style="background:var(--amber)"></i>Brand 38%</span><span><i style="background:var(--lilac)"></i>Non-brand 62%</span></div>
+          <h3 style="margin-top:14px">Shipped this month</h3>
+          <ul class="cv-ship"><li>Rewrote 4 service-page intros</li><li>Fixed duplicate purchase event</li><li>Merged 3 overlapping guides</li></ul></div>
+      </div>
+      <div class="cv-panel" style="margin-top:10px"><span class="cv-num">7</span><h3>Top movers: pages, not keywords</h3>
+        <div class="cv-tablewrap" style="margin-top:0"><table class="cv-mini" style="min-width:480px"><thead><tr><th>Page</th><th>Clicks</th><th>Key events</th><th>Likely cause</th><th>Next step</th></tr></thead>
+        <tbody><tr><td>/pricing/</td><td class="cv-up">+31%</td><td class="cv-up">+18</td><td>New FAQ block won snippets</td><td>Repeat on /plans/</td></tr>
+        <tr><td>/guide/returns/</td><td class="cv-down">−22%</td><td>0</td><td>AI Overview now answers it</td><td>Add a calculator, retest CTR</td></tr></tbody></table></div></div>
+    </div>
+    <ol class="cv-keys">
+      <li><strong>Non-brand clicks</strong> isolate SEO's own work; brand searches mostly reflect ads, PR and word of mouth. A regex filter in Search Console splits them.</li>
+      <li><strong>Key events from organic</strong>, so you see what search produced, not the whole site.</li>
+      <li><strong>The rate, not just the count.</strong> Clicks up and rate down means the new traffic is the wrong traffic.</li>
+      <li><strong>Money, where it exists.</strong> Revenue from GA4, or qualified pipeline from HubSpot or your CRM.</li>
+      <li><strong>Year on year, with notes.</strong> Ramadan, Eid and big sale days move demand more than any SEO change, so month-on-month comparisons mislead.</li>
+            <li><strong>Pages with a cause and a next step,</strong> plus the work shipped. Positions without a decision are decoration.</li>
+    </ol>
+  </section>
+
+  <section class="card cv-sec reveal" data-no-tilt>
+    <p class="eyebrow">Landing pages</p>
+    <h2>Conversion rate optimization services, built around the query</h2>
+    <p class="lead">Someone arriving from a search has already told you what they want, in the query. Landing page CRO that ignores the query ends up testing button colours. These are the levers that matter on pages that get their traffic from search, in rough order of impact.</p>
+    <div class="cv-lp">
+      <div><span class="k">01 · Match</span><h3>Answer the query in the first screen</h3><p>Pull the page's top queries from Search Console. If people search "fees", "near me" or "same day", the first mobile screen should state the fee, the area and the timing.</p></div>
+      <div><span class="k">02 · Proof</span><h3>Put evidence where the doubt is</h3><p>Reviews next to the price, credentials next to the claim, delivery terms next to the cart button. A testimonials block at the bottom is seen by the fewest people.</p></div>
+      <div><span class="k">03 · Friction</span><h3>Count the fields, then cut them</h3><p>Every form field needs a named person who uses the answer, or it goes. For mobile-heavy audiences, a WhatsApp button often beats a seven-field form.</p></div>
+      <div><span class="k">04 · Path</span><h3>Give informational pages a next step</h3><p>A "how to" guide rarely converts on "buy now". A checklist, calculator or link to the matching service page gives it a realistic first step.</p></div>
+      <div><span class="k">05 · Speed</span><h3>Fix responsiveness on real phones</h3><p>Interaction to Next Paint replaced First Input Delay in Core Web Vitals in March 2024. A sluggish form on a mid-range Android phone costs leads; Search Console's Core Web Vitals report shows which page groups fail.</p></div>
+      <div><span class="k">06 · Keep</span><h3>Protect the content that ranks</h3><p>A redesign that cuts the text Google ranked the page for can win a test and lose the traffic. That's the case for SEO and CRO services under one roof: conversion optimization services run in isolation tend to strip copy for a cleaner look.</p></div>
+    </div>
+    <p class="cv-warn"><strong>Testing without hurting rankings.</strong> Google's website testing guidance: don't show Googlebot a different page from users, point variant URLs at the original with <span class="cv-mono">rel="canonical"</span>, use 302 not 301 redirects for split URL tests, and end the test once you have an answer. Client-side scripts that swap content after load also add layout shift.</p>
+  </section>
+
+  <section class="card cv-sec reveal" data-no-tilt>
+    <p class="eyebrow">The honest maths</p>
+    <h2>Why most small sites should not run A/B tests yet</h2>
+    <p class="lead">An A/B test needs enough conversions to tell a real difference from noise. How many depends on your baseline rate and the smallest lift you want to detect, the minimum detectable effect. For most small business pages, the answer is more traffic than they have.</p>
+    <div class="cv-two">
+      <div>
+        <p><strong>A worked example.</strong> Say your service page converts at 2% and you want to detect a 20% relative lift, from 2.0% to 2.4%. At the usual 95% significance and 80% power, that needs about 21,100 visitors per variant, so around 42,000 in total. If the page gets 3,000 visits a month, the test runs for over a year. Halve the lift you want to detect, to 10%, and the sample nearly quadruples.</p>
+        <p><strong>What goes wrong when people test anyway.</strong> A CRO consultant who sells a testing programme to a page with a few thousand visits a month is selling noise. Teams that test anyway stop the day it shows "significance", which inflates false positives, run it across a holiday week, or miss a sample ratio mismatch (an uneven split usually means the test is broken). The "winner" disappears once rolled out.</p>
+        <p><strong>What to do instead.</strong> Watch recordings and heatmaps in Microsoft Clarity, read your Search Console queries, and ask sales what customers ask on the phone. Fix the obvious problems and ship. Then compare before and after over matching full weeks, against pages you didn't touch, to separate your change from a seasonal or algorithm swing.</p>
+      </div>
+      <form class="cv-calc" data-calc aria-label="Sample size calculator" onsubmit="return false">
+        <h3>Sample size check</h3>
+        <label>Current conversion rate (%)<input type="number" name="p" value="2" min="0.1" max="50" step="0.1" inputmode="decimal"></label>
+        <label>Smallest relative lift worth detecting (%)<input type="number" name="m" value="20" min="1" max="200" step="1" inputmode="decimal"></label>
+        <label>Monthly visitors to this page<input type="number" name="v" value="3000" min="10" step="10" inputmode="numeric"></label>
+        <div class="cv-out" aria-live="polite"><b data-n>21,106 per variant</b><span data-t>About 42,212 visitors in total, or roughly 14.1 months of traffic.</span></div>
+        <small>Two-sided test, 95% significance, 80% power, 50/50 split. An estimate for planning, not a substitute for a proper test design.</small>
+      </form>
+    </div>
+    <div class="cv-tablewrap">
+      <table class="cv-table">
+        <thead><tr><th>Conversions a month on the page</th><th>What to do</th><th>How to judge it</th></tr></thead>
+        <tbody>
+          <tr><td>Under 100</td><td>No A/B tests. Research, fix and ship one change at a time.</td><td>Before and after over full weeks, against untouched pages.</td></tr>
+          <tr><td>100 to 1,000</td><td>Test only bold changes: the offer, the page structure, the form. Small tweaks will never reach significance.</td><td>Pre-set sample size, no peeking, full business cycles.</td></tr>
+          <tr><td>Over 1,000</td><td>Run a proper testing programme with a backlog scored by expected impact.</td><td>Standard A/B testing, plus checks for sample ratio mismatch.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card cv-sec reveal" data-no-tilt>
+    <p class="eyebrow">Before any change</p>
+    <h2>Write the hypothesis down first</h2>
+    <p class="lead">A change without a written hypothesis can't fail, which means it can't teach you anything either. Every proposed change, tested or not, goes through the same sentence.</p>
+    <p class="cv-hyp">Because we saw <span class="cv-slot">evidence<sup>X</sup></span>, we believe that changing <span class="cv-slot">this element<sup>Y</sup></span> for <span class="cv-slot">this audience<sup>Z</sup></span> will cause <span class="cv-slot">this outcome<sup>W</sup></span>, and we'll know because <span class="cv-slot">this metric moves<sup>M</sup></span>.</p>
+    <div class="cv-ex">
+      <div><b>For example · the evidence</b>Say you run a physiotherapy clinic in Lahore. Clarity shows most mobile visitors to the back pain page never reach the booking form, and "fees" and "near me" are among its top queries.</div>
+      <div><b>The hypothesis</b>Because of that, moving the fee range, the clinic's area and a WhatsApp booking button into the first mobile screen, for visitors arriving from organic search, should increase booking actions.</div>
+      <div><b>The measure</b>WhatsApp taps and form submits per 100 organic sessions on that page, over four full weeks, compared with the four weeks before and with two service pages left unchanged.</div>
+      <div><b>The decision rule, set in advance</b>Keep it if the rate rises and the control pages don't; roll it out if it holds a second month. If nothing moves, that goes in the log too.</div>
+    </div>
+  </section>
+
+  <section class="card sv-sec reveal" data-no-tilt>
+    <p class="eyebrow">What's included</p>
+    <h2>Conversion &amp; measurement: the services</h2>
+    <div class="sv-subs">
+      <div class="sv-sub"><h3>Landing page CRO</h3><p>A query-led review of the pages that bring in your search traffic, then rewritten first screens, proof, forms and next steps, checked against SEO before anything ships.</p><span class="soon">Page coming soon</span></div>
+      <div class="sv-sub"><h3>GA4 &amp; Search Console setup</h3><p>Key events that fire once on real success, consent mode, unwanted referrals, 14-month retention, BigQuery exports and a linked Search Console, documented so your team can maintain it.</p><span class="soon">Page coming soon</span></div>
+      <div class="sv-sub"><h3>SEO reporting dashboards</h3><p>A monthly view of non-brand clicks, organic key events, rate and revenue or pipeline, with year-on-year notes and the work done, built where your team already looks.</p><span class="soon">Page coming soon</span></div>
+    </div>
+  </section>
+
+  <section class="card sv-sec sv-faq reveal" data-no-tilt>
+    <p class="eyebrow">FAQs</p>
+    <h2>Conversion and measurement: common questions</h2>
+    <details>
+      <summary>What do conversion rate optimization services include?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>They include fixing your tracking, finding where visitors drop out, and changing the pages so more of them act: a GA4 and Search Console audit, a query-led review of your top landing pages, written hypotheses, the page changes, and a monthly report on whether they worked.</p>
+    </details>
+    <details>
+      <summary>How much do CRO services cost?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>The price depends on how many pages and conversion paths are involved, how broken the tracking is, and whether you need a one-off project or ongoing work. A tracking fix and landing page review is a fixed-price project; ongoing CRO and reporting is a monthly retainer. You get a quote after a free 30-minute call.</p>
+    </details>
+    <details>
+      <summary>How long until conversion rates improve?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Tracking fixes take effect immediately, but you need a few full weeks of clean data before judging anything. Landing page changes usually need four to eight weeks of traffic to read reliably, longer for low-traffic pages or seasonal businesses.</p>
+    </details>
+    <details>
+      <summary>Do I need a lot of traffic for CRO?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>You need a lot of traffic for A/B testing, but not for CRO. Low-traffic sites can still improve conversion through research, fixing obvious problems and measuring before and after. Formal A/B tests only make sense once a page produces enough conversions to reach a meaningful sample size.</p>
+    </details>
+    <details>
+      <summary>Why don't my GA4 and Search Console numbers match?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Because they count different things. Search Console counts clicks on Google's side; GA4 counts sessions only when its tag runs and the visitor allows tracking. A steady gap is normal; a sudden change in the gap means something broke.</p>
+    </details>
+    <details>
+      <summary>What access do you need to start?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Access to GA4, Search Console and Google Tag Manager if you use it, plus someone who can publish page changes. For lead businesses, a view of qualified leads from HubSpot or your CRM. All accounts stay in your name.</p>
+    </details>
+  </section>
+
+  <section class="card sv-sec reveal" data-no-tilt>
+    <p class="eyebrow">Keep exploring</p>
+    <h2>Related services and reading</h2>
+    <div class="sv-related">
+      <a href="/seo-services/content/"><img src="/assets/services/content.jpg" alt="" width="56" height="72" loading="lazy"><div><strong>Content</strong><span>Pages worth converting in the first place</span></div></a>
+      <a href="/seo-services/search-visibility/"><img src="/assets/services/search-visibility.jpg" alt="" width="56" height="72" loading="lazy"><div><strong>Search visibility</strong><span>Technical fixes behind the numbers</span></div></a>
+      <a href="/seo-services/strategy-research/"><img src="/assets/services/strategy-research.jpg" alt="" width="56" height="72" loading="lazy"><div><strong>Strategy &amp; research</strong><span>Know where the traffic should come from</span></div></a>
+    </div>
+    <ul class="sv-reads" style="margin-top:12px">
+      <li><a href="/resources/google-search-console-vs-google-analytics/"><span>Google Search Console vs Google Analytics</span><span aria-hidden="true">→</span></a></li>
+      <li><a href="/resources/seo-report-template/"><span>SEO report template: a free monthly sheet</span><span aria-hidden="true">→</span></a></li>
+      <li><a href="/resources/what-is-an-seo-report/"><span>What is an SEO report?</span><span aria-hidden="true">→</span></a></li>
+    </ul>
+  </section>
+
+  <section class="card sv-cta reveal" data-no-tilt>
+    <div>
+      <p class="eyebrow">Free 30-minute call</p>
+      <h2>Find out what your traffic is worth</h2>
+      <p>Send your site and what counts as a win for you. You'll get an honest read on whether tracking, pages or traffic is the real problem. Replies within one working day.</p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="/contact/"><span>Book a free call</span></a>
+      <a class="btn ghost" href="/seo-services/"><span>All SEO services</span></a>
+    </div>
+  </section>
+  <p class="footer">© <span data-year></span> Zahida Misher</p>
+</main>
+<script>
+(function () {
+  var f = document.querySelector("[data-calc]"); if (!f) return;
+  var n = f.querySelector("[data-n]"), t = f.querySelector("[data-t]");
+  function fmt(x) { return Math.round(x).toLocaleString("en-GB"); }
+  function run() {
+    var p = parseFloat(f.p.value) / 100, m = parseFloat(f.m.value) / 100, v = parseFloat(f.v.value);
+    if (!(p > 0 && p < 1 && m > 0 && v > 0)) { n.textContent = "Check the inputs"; t.textContent = ""; return; }
+    var p2 = p * (1 + m);
+    if (p2 >= 1) { n.textContent = "Lift too large"; t.textContent = "The target rate would pass 100%."; return; }
+    var z = 1.959964 + 0.841621;
+    var per = z * z * (p * (1 - p) + p2 * (1 - p2)) / Math.pow(p2 - p, 2);
+    var months = (per * 2) / v;
+    n.textContent = fmt(per) + " per variant";
+    t.textContent = "About " + fmt(per * 2) + " visitors in total, or roughly " + (months < 100 ? months.toFixed(1) : fmt(months)) + " months of traffic." + (months > 3 ? " Too long for a reliable test: research and ship instead." : "");
+  }
+  f.addEventListener("input", run); run();
+})();
+</script>
+<script src="/app.js?v=5"></script>
+</body>
+</html>

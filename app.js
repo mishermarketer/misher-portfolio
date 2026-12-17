@@ -32,6 +32,7 @@
     motion: '<circle cx="15" cy="12" r="7" fill="' + A + '"/><path d="M2 8h5M3 12h4M2 16h5" stroke="' + O + '" stroke-width="2.4" stroke-linecap="round"/>' + shine("M11.2 10a4.2 4.2 0 0 1 2.6-2.6"),
     brand: '<path d="M12 2l9 5v10l-9 5-9-5V7z" fill="' + O + '"/><circle cx="12" cy="12" r="4" fill="' + A + '"/>' + shine("M6 7.4l3.2-1.8"),
     search: '<circle cx="10.5" cy="10.5" r="7.5" fill="' + O + '"/><circle cx="10.5" cy="10.5" r="4" fill="' + A + '"/><path d="M16 16l5.5 5.5" stroke="' + O + '" stroke-width="3.2" stroke-linecap="round"/>' + shine("M6 8.6a4.8 4.8 0 0 1 2.6-2.6"),
+    services: '<circle cx="10.5" cy="10.5" r="7.5" fill="' + O + '"/><circle cx="10.5" cy="10.5" r="4" fill="' + A + '"/><path d="M16 16l5.5 5.5" stroke="' + O + '" stroke-width="3.2" stroke-linecap="round"/>' + shine("M6 8.6a4.8 4.8 0 0 1 2.6-2.6"),
     chart: '<rect x="2" y="13" width="5" height="9" rx="2" fill="' + O + '"/><rect x="9.5" y="8" width="5" height="14" rx="2" fill="' + O + '"/><rect x="17" y="3" width="5" height="19" rx="2" fill="' + A + '"/>' + shine("M18.4 5.4v3", 1.3),
     link: '<rect x="1.5" y="8" width="12" height="8" rx="4" fill="none" stroke="' + O + '" stroke-width="3"/><rect x="10.5" y="8" width="12" height="8" rx="4" fill="none" stroke="' + A + '" stroke-width="3"/>',
     doc: '<path d="M5 2h10l5 5v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="' + O + '"/><path d="M15 2v5h5z" fill="' + A + '"/><path d="M7 12h9M7 16h6" stroke="' + A + '" stroke-width="2.2" stroke-linecap="round"/>' + shine("M6 5h4"),
@@ -62,9 +63,10 @@
   /* ---------- Nav ---------- */
   var page = document.body.getAttribute("data-page");
   var NAV = [
-    ["home", "/", "Home", "Zahida Misher"],
+    ["home", "/", "Home"],
     ["work", "/work/", "Work"],
     ["about", "/about/", "About"],
+    ["services", "/seo-services/", "SEO services"],
     ["resources", "/resources/", "Resources"],
     ["contact", "/contact/", "Contact"]
   ];
