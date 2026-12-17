@@ -94,7 +94,7 @@
     },
     {
       "source": "/chatgpt-business-hub-auto-publish.html",
-      "destination": "/resources/chatgpt-business-hub-auto-publish/",
+      "destination": "/resources/seo-zombie/chatgpt-business-hub-auto-publish/",
       "permanent": true
     },
     {
@@ -124,12 +124,12 @@
     },
     {
       "source": "/google-december-2026-core-update.html",
-      "destination": "/resources/google-december-2026-core-update/",
+      "destination": "/resources/seo-zombie/google-december-2026-core-update/",
       "permanent": true
     },
     {
       "source": "/google-january-2027-core-update.html",
-      "destination": "/resources/google-january-2027-core-update/",
+      "destination": "/resources/seo-zombie/google-january-2027-core-update/",
       "permanent": true
     },
     {
@@ -139,12 +139,12 @@
     },
     {
       "source": "/google-search-sign-in-wall.html",
-      "destination": "/resources/google-search-sign-in-wall/",
+      "destination": "/resources/seo-zombie/google-search-sign-in-wall/",
       "permanent": true
     },
     {
       "source": "/google-serpapi-lawsuit.html",
-      "destination": "/resources/google-serpapi-lawsuit/",
+      "destination": "/resources/seo-zombie/google-serpapi-lawsuit/",
       "permanent": true
     },
     {
@@ -280,6 +280,31 @@
     {
       "source": "/resources/seo-is-dead/",
       "destination": "/resources/seo-zombie/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/chatgpt-business-hub-auto-publish/",
+      "destination": "/resources/seo-zombie/chatgpt-business-hub-auto-publish/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-december-2026-core-update/",
+      "destination": "/resources/seo-zombie/google-december-2026-core-update/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-january-2027-core-update/",
+      "destination": "/resources/seo-zombie/google-january-2027-core-update/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-search-sign-in-wall/",
+      "destination": "/resources/seo-zombie/google-search-sign-in-wall/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-serpapi-lawsuit/",
+      "destination": "/resources/seo-zombie/google-serpapi-lawsuit/",
       "permanent": true
     }
   ]

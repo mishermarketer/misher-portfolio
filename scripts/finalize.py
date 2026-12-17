@@ -37,6 +37,9 @@ NAV = [("home", "/", "Home"), ("work", "/work/", "Work"), ("about", "/about/", "
        ("services", "/seo-services/", "SEO services"), ("resources", "/resources/", "Resources"), ("contact", "/contact/", "Contact")]
 # Pages that were live at a folder URL and then moved: old path -> new path.
 MOVED = {"/resources/seo-is-dead/": "/resources/seo-zombie/"}
+# News posts (SEO Zombie) live under this folder; blog posts sit directly under /resources/.
+# News posts first published at /resources/<slug>/ get a 301 to their SEO Zombie URL.
+NEWS_DIR = "/resources/seo-zombie/"
 SKIP_DIRS = {"tools", "news-desk", "scripts", "assets", "node_modules", ".git", ".claude"}
 
 
@@ -49,6 +52,8 @@ def url_for(name, html):
     if name.startswith("case-"):
         slug = name[5:]
         return f"/work/{WORK_SLUGS.get(slug, slug)}/"
+    if 'data-page="post"' in html and '"@type": "NewsArticle"' in html:
+        return f"{NEWS_DIR}{name}/"
     if 'data-page="post"' in html or 'data-page="news"' in html:
         return f"/resources/{name}/"
     sys.exit(f"Don't know where {name}.html belongs: add a rule to url_for().")
@@ -104,6 +109,11 @@ def main():
         dest.write_text(html)
         p.unlink()
         old_to_new[p.stem] = url
+        # A news post built before news moved under SEO Zombie: drop its old folder.
+        stale = ROOT / "resources" / p.stem / "index.html"
+        if url.startswith(NEWS_DIR) and url != NEWS_DIR and stale != dest and stale.exists():
+            stale.unlink()
+            stale.parent.rmdir()
     # Pages moved in earlier runs: rebuild the map from the folders.
     for p in all_pages():
         url = "/" + p.parent.relative_to(ROOT).as_posix() + "/" if p.parent != ROOT else "/"
@@ -112,6 +122,9 @@ def main():
             old_to_new.setdefault(parts[0], url)
         elif len(parts) == 2 and parts[0] == "resources":
             old_to_new.setdefault(parts[1], url)
+        elif len(parts) == 3 and parts[:2] == ["resources", "seo-zombie"] and parts[2] != "page":
+            old_to_new.setdefault(parts[2], url)
+            MOVED.setdefault(f"/resources/{parts[2]}/", url)
         elif len(parts) == 2 and parts[0] == "work":
             back = {v: k for k, v in WORK_SLUGS.items()}
             old_to_new.setdefault("case-" + back.get(parts[1], parts[1]), url)

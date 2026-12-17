@@ -90,7 +90,9 @@ def category(fmt):
 
 def site_href(url, live):
     """Map the Markdown's site-relative links onto this site's flat pages."""
-    m = re.match(r"/resources/([a-z0-9-]+)", url)
+    m = re.match(r"/resources/(?:seo-zombie/)?([a-z0-9-]+)", url)
+    if m and m.group(1) == "seo-zombie":
+        return "seo-zombie.html"
     if m:
         return f"{m.group(1)}.html" if m.group(1) in live else None
     for prefix, page in (("/services", "contact.html"), ("/about", "about.html"),
@@ -136,6 +138,11 @@ def load(slug):
         post["date_label"] = day_label(post["published"])
         post["updated_label"] = day_label(post["modified"]) if post["modified"] != post["published"] else ""
     return post
+
+
+def post_url(p):
+    """Final URL of a post: news lives under SEO Zombie, blog posts under Resources."""
+    return f"/resources/seo-zombie/{p['slug']}/" if p["cat"] == "news" else f"/resources/{p['slug']}/"
 
 
 def day_label(iso):
@@ -368,7 +375,7 @@ def first_sentence(p):
 def search_box(posts):
     """A title search over every published post. The index rides along in the page as JSON;
     app.js filters it as the reader types (every word typed must appear in the title)."""
-    idx = [{"t": p["h1"], "u": f"/resources/{p['slug']}/", "c": CAT_LABEL[p["cat"]], "d": p["date_label"], "m": p["mins"]}
+    idx = [{"t": p["h1"], "u": post_url(p), "c": CAT_LABEL[p["cat"]], "d": p["date_label"], "m": p["mins"]}
            for p in reversed(list(posts))]
     data = json.dumps(idx, ensure_ascii=False).replace("</", "<\\/")
     return f"""    <div class="mast-search" data-search role="search">
