@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Link Building Services, White Hat | Misher Webmaster</title>
+<meta name="description" content="Link building services with a written quality bar: manual outreach to real sites with real traffic. No PBNs, no bulk packages. Free 30-minute call.">
+<!-- DRAFT: remove noindex and add the GTM tag before launch -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.misherwebmaster.com/seo-services/backlinking/">
+<meta property="og:title" content="Link Building Services, White Hat | Misher Webmaster">
+<meta property="og:description" content="Link building services with a written quality bar: manual outreach to real sites with real traffic. No PBNs, no bulk packages. Free 30-minute call.">
+<meta property="og:url" content="https://www.misherwebmaster.com/seo-services/backlinking/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.misherwebmaster.com/assets/services/backlinking.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/seo-services/services.css">
+<style>
+/* Backlinking: spec sheet / quality bar. All classes prefixed bl- */
+.bl-spec { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
+.bl-sheet { border-radius: 16px; background: var(--black-2); overflow: hidden; }
+.bl-sheet-head, .bl-row { display: grid; grid-template-columns: 28px minmax(0, 1.1fr) minmax(0, 1.6fr) 112px; gap: 14px; align-items: center; padding: 14px 18px; }
+.bl-sheet-head { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); }
+.bl-row { border-bottom: 1px solid var(--line); }
+.bl-row:last-child { border-bottom: 0; }
+.bl-row .n { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted); }
+.bl-row h3 { font-family: var(--sans); font-size: 15px; font-weight: 700; margin: 0; }
+.bl-row h3 .gate { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: var(--amber); color: #2A1420; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; vertical-align: 2px; }
+.bl-row p { font-size: 14px; margin: 0; }
+.bl-meter { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.bl-meter i { height: 8px; border-radius: 4px; background: rgba(255,255,255,.1); }
+.bl-meter i.on { background: var(--lilac); }
+.bl-row.gate .bl-meter i.on { background: var(--amber); }
+.bl-meter + small { display: block; margin-top: 6px; font-size: 11px; color: var(--muted); text-align: right; }
+.bl-verdict { position: sticky; top: 100px; display: flex; flex-direction: column; gap: 12px; }
+.bl-pass { padding: 22px; border-radius: 16px; background: linear-gradient(160deg, rgba(255,133,82,.18), rgba(211,174,211,.08)), var(--black-2); border: 1px solid rgba(255,133,82,.35); }
+.bl-pass b { display: block; font-family: var(--serif); font-weight: 400; font-size: 56px; line-height: 1; color: var(--amber); }
+.bl-pass p { font-size: 14px; margin: 8px 0 0; }
+.bl-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.bl-case { padding: 18px; border-radius: 16px; background: var(--black-2); }
+.bl-case h3 { font-family: var(--sans); font-size: 15px; font-weight: 700; margin: 0 0 6px; display: flex; justify-content: space-between; gap: 10px; }
+.bl-case h3 span { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
+.bl-case.fail h3 span { color: var(--lilac); }
+.bl-case.ok h3 span { color: var(--gold); }
+.bl-case p { font-size: 14px; margin: 0; }
+
+/* tabs */
+.bl-tablist { display: flex; flex-wrap: wrap; gap: 6px; padding: 6px; border-radius: 999px; background: var(--black-2); width: fit-content; max-width: 100%; margin-bottom: 18px; }
+.bl-tab { font: 700 14px/1 var(--sans); color: var(--muted); background: transparent; border: 0; border-radius: 999px; padding: 12px 18px; cursor: pointer; transition: background .25s, color .25s; }
+.bl-tab:hover { color: var(--ink); }
+.bl-tab[aria-selected="true"] { background: var(--ink); color: #2A1420; }
+.bl-panel { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.bl-panel[hidden] { display: none; }
+.bl-panel > div { padding: 20px; border-radius: 16px; background: var(--black-2); }
+.bl-panel h3 { font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); margin: 0 0 10px; }
+.bl-panel > div.red h3 { color: var(--lilac); }
+.bl-panel p { font-size: 15px; margin: 0 0 10px; }
+.bl-panel-title { grid-column: 1 / -1; padding: 0 !important; background: none !important; }
+.bl-panel-title h3 { font-family: var(--serif); font-size: 28px; letter-spacing: 0; text-transform: none; color: var(--ink); margin: 0; }
+
+/* metrics split */
+.bl-split { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.bl-split p { font-size: 15.5px; }
+.bl-anchor { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 8px; }
+.bl-anchor li { display: grid; grid-template-columns: 120px 1fr; gap: 12px; padding: 12px 14px; border-radius: 12px; background: var(--black-2); font-size: 14px; color: var(--muted); }
+.bl-anchor li b { color: var(--ink); font-size: 13px; }
+.bl-anchor code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--amber-soft); overflow-wrap: anywhere; }
+
+/* red flag panel */
+.bl-never { border: 1px solid rgba(211,174,211,.25); }
+.bl-flags { list-style: none; padding: 0; margin: 0 0 22px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.bl-flags li { position: relative; padding: 18px 18px 18px 52px; border-radius: 14px; background: var(--black-2); font-size: 14.5px; color: var(--muted); }
+.bl-flags li strong { display: block; color: var(--ink); font-size: 15px; margin-bottom: 4px; }
+.bl-flags li::before { content: "×"; position: absolute; left: 16px; top: 16px; width: 24px; height: 24px; border-radius: 50%; background: var(--lilac); color: #2A1420; font-weight: 800; font-size: 16px; line-height: 24px; text-align: center; }
+.bl-policy { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; padding: 22px; border-radius: 16px; background: var(--black-2); }
+.bl-policy h3 { font-size: 26px; margin-bottom: 10px; }
+.bl-policy code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--amber-soft); }
+
+/* cost + report */
+.bl-drivers { counter-reset: d; list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.bl-drivers li { counter-increment: d; display: grid; grid-template-columns: 34px 1fr; gap: 10px; font-size: 15px; color: var(--muted); }
+.bl-drivers li::before { content: counter(d, decimal-leading-zero); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--amber); padding-top: 3px; }
+.bl-drivers strong { color: var(--ink); }
+.bl-log { border-radius: 16px; background: var(--black-2); padding: 18px; }
+.bl-log p.cap { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+.bl-log dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0; font-size: 13.5px; }
+.bl-log dt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); }
+.bl-log dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; }
+.bl-log dd.g { color: var(--gold); }
+.bl-reads-h { font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 26px 0 10px; }
+
+@media (max-width: 980px) {
+  .bl-spec { grid-template-columns: 1fr; }
+  .bl-verdict { position: static; }
+  .bl-flags { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
+  .bl-sheet-head { display: none; }
+  .bl-row { grid-template-columns: 24px minmax(0, 1fr); gap: 6px 10px; }
+  .bl-row p, .bl-row .bl-m { grid-column: 2; }
+  .bl-meter + small { text-align: left; }
+  .bl-compare, .bl-split, .bl-policy, .bl-flags { grid-template-columns: 1fr; }
+  .bl-panel { grid-template-columns: 1fr; }
+  .bl-tablist { border-radius: 18px; width: 100%; }
+  .bl-tab { flex: 1 1 auto; padding: 11px 12px; font-size: 13px; }
+  .bl-anchor li { grid-template-columns: 1fr; gap: 4px; }
+  .bl-pass b { font-size: 44px; }
+}
+@media (prefers-reduced-motion: reduce) { .bl-tab { transition: none; } }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "@id": "https://www.misherwebmaster.com/seo-services/backlinking/#service",
+   "name": "Backlinking",
+   "serviceType": "Link building",
+   "description": "Manual, white hat link building: guest posting, niche edits, resource page and broken link building, scored against a written link quality bar, plus backlink audits and penalty recovery.",
+   "url": "https://www.misherwebmaster.com/seo-services/backlinking/",
+   "image": "https://www.misherwebmaster.com/assets/services/backlinking.jpg",
+   "provider": {
+    "@id": "https://www.misherwebmaster.com/about/#person"
+   },
+   "areaServed": "Worldwide",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Backlinking services",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Guest posting",
+       "description": "Articles written for publications your buyers read, pitched on angles that fill the editor's gaps, with one contextual link that supports a claim."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Niche edits",
+       "description": "Unpaid link additions to existing, ranking articles where your page improves what the author already wrote. Pitched sentence by sentence, never bought."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Resource page link building",
+       "description": "Getting a genuinely useful tool, template or explainer listed on maintained resource pages, library guides and association lists."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Broken link building",
+       "description": "Finding dead pages that still attract links in your niche, publishing a true replacement and telling linking sites their link is broken."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Backlink audit & penalty recovery",
+       "description": "A full review of your link profile against Google's spam policies, cleanup of what is hurting you, and the reconsideration request if there is a manual action."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.misherwebmaster.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO services",
+     "item": "https://www.misherwebmaster.com/seo-services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Backlinking",
+     "item": "https://www.misherwebmaster.com/seo-services/backlinking/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much does link building cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on how competitive your market is, whether you already have pages worth linking to, and how much content each placement needs. Backlink audits are fixed-price projects and ongoing link building is a monthly retainer, scoped after a free 30-minute call."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it safe to buy backlinks for SEO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, not if the link is meant to pass ranking credit. Google's spam policies class buying or selling such links as link spam. Paid placements are fine as advertising when the link carries rel=\"sponsored\" or rel=\"nofollow\", but then they do nothing for rankings."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many backlinks do I need to rank?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no fixed number. Compare the referring domains pointing at the pages in the top three for your target query with the ones pointing at yours. That gap, weighted by relevance rather than raw count, shows how much a page needs, and sometimes that the real problem is content, not links."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long do new backlinks take to affect rankings?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually weeks to a few months. Google has to recrawl the linking page before the link counts. Judge it over two to three months by comparing the target pages in Search Console with similar pages that got no new links."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do nofollow links help SEO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not much for rankings, though they are not worthless. Since 2019 Google has treated nofollow, sponsored and ugc as hints rather than strict rules, but assume they pass little ranking credit. A nofollow link from a well-read site can still send buyers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do you need from me to start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Access to Google Search Console so the Links report and target pages can be checked, a short list of the pages that matter most to revenue, and approval of pitch angles and anchors before outreach begins."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body data-page="services">
+<nav class="nav" aria-label="Main" data-static><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services" aria-current="page"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+
+<main class="wrap wide">
+  <header class="card page-head sv-head reveal" data-no-tilt>
+    <div class="sv-hero">
+      <div>
+        <nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/seo-services/">SEO services</a><span aria-hidden="true">›</span><span aria-current="page">Backlinking</span></nav>
+        <p class="eyebrow">Link building services · manual, white hat outreach</p>
+        <h1>Earn the link. <em>Skip the farm.</em></h1>
+        <p class="muted">Link building services for businesses with good pages stuck behind competitors that simply have more sites vouching for them. Every link is placed by hand and scored against a written quality bar before it counts. You get fewer links than a bulk package, and each one is worth keeping.</p>
+      </div>
+      <img src="/assets/services/backlinking.jpg" alt="Glass spheres linked by chains to one central amber sphere, representing earned backlinks" width="300" height="400">
+    </div>
+  </header>
+
+<section class="card sv-sec reveal" data-no-tilt id="quality-bar">
+    <p class="eyebrow">The spec sheet</p>
+    <h2>Link building services start with a quality bar</h2>
+    <p class="lead">Google still uses links to find pages and to judge which ones other sites vouch for. What changed is how well it ignores the rest: since its 2022 link spam update, Google says SpamBrain looks for sites buying links and sites selling them, and neutralises those links. A bad link is usually wasted money before it is a risk. So every prospect is scored on eight criteria before outreach starts.</p>
+    <div class="bl-spec">
+      <div class="bl-sheet" role="group" aria-label="Link quality scorecard">
+        <div class="bl-sheet-head" aria-hidden="true"><span>#</span><span>Criterion</span><span>What gets checked</span><span>Threshold</span></div>
+        <div class="bl-row gate"><span class="n">01</span><h3>Topical relevance<span class="gate">Gate</span></h3><p>The linking site and the specific page cover your subject. A reader of that page would plausibly want what you link to.</p><div class="bl-m"><div class="bl-meter" role="img" aria-label="Minimum score 2 of 3"><i class="on"></i><i class="on"></i><i></i></div><small>Min 2/3</small></div></div>
+        <div class="bl-row"><span class="n">02</span><h3>Real organic traffic</h3><p>The site earns search traffic and it is stable or growing. A sudden cliff in Ahrefs or Semrush usually means a core update or a spam hit.</p><div class="bl-m"><div class="bl-meter" role="img" aria-label="Minimum score 1 of 3"><i class="on"></i><i></i><i></i></div><small>Min 1/3</small></div></div>
+        <div class="bl-row gate"><span class="n">03</span><h3>Editorial placement<span class="gate">Gate</span></h3><p>In the body copy, next to the claim it supports, chosen by an editor. Not an author bio, footer, sidebar or a section labelled sponsored.</p><div class="bl-m"><div class="bl-meter" role="img" aria-label="Minimum score 2 of 3"><i class="on"></i><i class="on"></i><i></i></div><small>Min 2/3</small></div></div>
+        <div class="bl-row"><span class="n">04</span><h3>Outbound link profile</h3><p>Who else the site links to. Clusters of casino, loans, CBD or essay-writing links mean it sells to anyone.</p><div class="bl-m"><div class="bl-meter" role="img" aria-label="Minimum score 1 of 3"><i class="on"></i><i></i><i></i></div><small>Min 1/3</small></div></div>
+        <div class="bl-row"><span class="n">05</span><h3>Indexation</h3><p>The domain and the exact page are in Google, not noindexed, not blocked in robots.txt, and not canonicalised to another URL.</p><div class="bl-m"><div class="bl-meter" role="img" aria-label="Minimum score 1 of 3"><i class="on"></i><i></i><i></i></div><small>Min 1/3</small></div></div>
+        <div class="bl-row"><span class="n">06</span><h3>Anchor naturalness</h3><p>The anchor reads as part of the sentence: your brand, the page title or a descriptive phrase. Never a forced money keyword.</p><div class="bl-m"><div class="bl-meter" role="img" aria-label="Minimum score 1 of 3"><i class="on"></i><i></i><i></i></div><small>Min 1/3</small></div></div>
+        <div class="bl-row"><span class="n">07</span><h3>Honest attributes</h3><p>Editorial links stay followed. Anything paid, swapped or gifted carries rel="sponsored". Forum or comment links carry rel="ugc".</p><div class="bl-m"><div class="bl-meter" role="img" aria-label="Minimum score 1 of 3"><i class="on"></i><i></i><i></i></div><small>Min 1/3</small></div></div>
+        <div class="bl-row"><span class="n">08</span><h3>Audience fit</h3><p>The readers are in your market: a Pakistani audience for a local service, a UK audience if you sell into the UK. A link that can send buyers is a link worth having.</p><div class="bl-m"><div class="bl-meter" role="img" aria-label="Minimum score 1 of 3"><i class="on"></i><i></i><i></i></div><small>Min 1/3</small></div></div>
+      </div>
+      <aside class="bl-verdict" aria-label="Pass rule">
+        <div class="bl-pass">
+          <b>17 / 24</b>
+          <p><strong>The pass mark.</strong> Each criterion scores 0 to 3. A prospect needs 17 or more in total, at least 2 on both gates, and no zero anywhere. One zero means the link isn't worth chasing, however strong the rest looks.</p>
+        </div>
+        <div class="bl-case"><p>The gates exist because two failures can't be fixed later: an irrelevant site, and a link no editor chose.</p></div>
+      </aside>
+    </div>
+    <h3 class="bl-reads-h">Worked example: two prospects for the same page</h3>
+    <p>Say you sell payroll software to small businesses in Lahore and want links to your guide on salary income tax.</p>
+    <div class="bl-compare">
+      <div class="bl-case fail"><h3>General “business news” blog <span>9 / 24 · fail</span></h3><p>DR in the 70s, a public price list, dozens of outbound casino and crypto links per post, traffic down sharply since a core update. Relevance scores 1, so it fails a gate before the total matters.</p></div>
+      <div class="bl-case ok"><h3>HR and accounting trade blog <span>20 / 24 · pass</span></h3><p>DR in the 30s, steady traffic from Pakistani searchers, an editor who rewrites submissions, and a payroll compliance post your guide genuinely improves. This is the link that moves rankings.</p></div>
+    </div>
+  </section>
+
+  <section class="card sv-sec reveal" data-no-tilt id="tactics">
+    <p class="eyebrow">Manual link building</p>
+    <h2>Four tactics, and when each one earns its place</h2>
+    <p class="lead">A manual link building service is only as good as its judgement about which tactic fits which page.</p>
+    <div class="bl-tabs" data-bl-tabs>
+      <div class="bl-tablist" role="tablist" aria-label="Link building tactics">
+        <button class="bl-tab" type="button" role="tab" id="bl-tab-guest" aria-controls="bl-panel-guest" aria-selected="true" tabindex="0">Guest posting</button>
+        <button class="bl-tab" type="button" role="tab" id="bl-tab-edits" aria-controls="bl-panel-edits" aria-selected="false" tabindex="-1">Niche edits</button>
+        <button class="bl-tab" type="button" role="tab" id="bl-tab-resource" aria-controls="bl-panel-resource" aria-selected="false" tabindex="-1">Resource pages</button>
+        <button class="bl-tab" type="button" role="tab" id="bl-tab-broken" aria-controls="bl-panel-broken" aria-selected="false" tabindex="-1">Broken link building</button>
+      </div>
+      <div class="bl-panel" role="tabpanel" id="bl-panel-guest" aria-labelledby="bl-tab-guest" tabindex="0">
+        <div class="bl-panel-title"><h3>Guest posting</h3></div>
+        <div><h3>When to use it</h3><p>You have real expertise to share with an audience next to your buyers, or a new site needs its first relevant links from publications with a genuine editorial review.</p></div>
+        <div><h3>How it works</h3><p>Pitch two or three angles that fill gaps in <em>their</em> content, then write a piece the editor would publish without the link. One body link, supporting a specific claim, usually pointing to a guide or data page rather than a sales page.</p></div>
+        <div class="red"><h3>Red flags</h3><p>A “write for us” page with a price list. Every recent post carrying commercial outbound links. Google’s spam policies name large-scale guest posting campaigns with keyword-rich anchors as a link scheme, so volume is the warning sign.</p></div>
+      </div>
+      <div class="bl-panel" role="tabpanel" id="bl-panel-edits" aria-labelledby="bl-tab-edits" tabindex="0">
+        <div class="bl-panel-title"><h3>Niche edits</h3></div>
+        <div><h3>When to use it</h3><p>An article that already ranks mentions something your page explains better: an outdated figure you have updated, or a process you document step by step.</p></div>
+        <div><h3>How it works</h3><p>Find the pages with Ahrefs Content Explorer, then email the author with the exact sentence and why your resource helps their readers. If the site asks for money, it is an ad, and the link must carry rel="sponsored".</p></div>
+        <div class="red"><h3>Red flags</h3><p>Most “niche edits” sold as a product are paid insertions into old posts on sites that sell to everyone: textbook link spam. Tell: a years-old post that suddenly gains a dozen outbound links.</p></div>
+      </div>
+      <div class="bl-panel" role="tabpanel" id="bl-panel-resource" aria-labelledby="bl-tab-resource" tabindex="0">
+        <div class="bl-panel-title"><h3>Resource pages</h3></div>
+        <div><h3>When to use it</h3><p>You have a genuinely useful free resource, such as a calculator, template or plain-language explainer of a tax rule, and curated lists exist for it: library guides, association pages, “useful tools” pages.</p></div>
+        <div><h3>How it works</h3><p>Search with operators such as <code>intitle:resources</code> or <code>inurl:links</code> plus your topic. A list full of dead links has nobody maintaining it. Pitch one resource and say where it fits.</p></div>
+        <div class="red"><h3>Red flags</h3><p>Hundreds of links on one page. “Resource” pages that are really paid directories. Pages nobody has touched in years.</p></div>
+      </div>
+      <div class="bl-panel" role="tabpanel" id="bl-panel-broken" aria-labelledby="bl-tab-broken" tabindex="0">
+        <div class="bl-panel-title"><h3>Broken link building</h3></div>
+        <div><h3>When to use it</h3><p>Your niche has dead resources, such as retired tools or deleted studies, that many pages still link to.</p></div>
+        <div><h3>How it works</h3><p>Find 404 pages that still have referring domains (Ahrefs’ Best by links report filtered to 404). Check the Wayback Machine for what the page said, publish a true replacement, then tell linking sites their link is broken.</p></div>
+        <div class="red"><h3>Red flags</h3><p>A replacement that doesn’t match what the dead page covered. Hit rates are low by nature, so a provider claiming a high one is usually counting replies, not links.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card sv-sec reveal" data-no-tilt id="metrics">
+    <p class="eyebrow">Reading the numbers</p>
+    <h2>DA and DR are sorting tools, not a pass mark</h2>
+    <div class="bl-split">
+      <div>
+        <p>Domain Authority (Moz) and Domain Rating (Ahrefs) are third-party scores, each built from that company's own crawl. <strong>Google does not use either</strong>, and has said so repeatedly. They help sort a prospect list. They are a poor buying criterion because they are driven by link counts, which are easy to manufacture: a network of sites linking to each other can lift a rating while nobody reads them.</p>
+        <p>The sanity check is traffic against authority. A high rating with almost no organic traffic means links Google itself doesn't seem to trust.</p>
+        <p>The other number worth watching is your own anchor text. Since Penguin became part of Google's core algorithm in 2016, manipulative links are mostly devalued in real time rather than punished with a site-wide drop. Over-optimised anchors become a silent waste: you keep paying for links that stopped counting.</p>
+      </div>
+      <div>
+        <p><strong>What a natural anchor mix looks like</strong> for a page targeting “salary tax calculator”:</p>
+        <ul class="bl-anchor">
+          <li><b>Branded</b><code>according to PayrollCo</code></li>
+          <li><b>Descriptive</b><code>this guide to salary income tax slabs</code></li>
+          <li><b>Naked URL</b><code>payrollco.example/salary-tax</code></li>
+          <li><b>Generic</b><code>the full breakdown is here</code></li>
+          <li><b>Exact match</b><code>salary tax calculator</code></li>
+        </ul>
+        <p style="margin-top:14px">The decision rule: most of your anchors should be the first three types. Exact match happens naturally now and then. If you are the one choosing it on every placement, stop.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card sv-sec bl-never reveal" data-no-tilt id="never">
+    <p class="eyebrow">White hat link building</p>
+    <h2>What you will never get from this service</h2>
+    <p class="lead">These are still sold every day as SEO backlink services. Each one fails for a specific reason.</p>
+    <ul class="bl-flags">
+      <li><strong>Private blog networks</strong>Sites built only to link out, often on expired domains. Thin content and identical link patterns make them easy to spot.</li>
+      <li><strong>Link farms and swap rings</strong>Groups of sites linking to each other. Google's spam policies call out excessive link exchanges by name.</li>
+      <li><strong>Sitewide footer links</strong>One placement repeated on every page. It reads as paid because it usually is.</li>
+      <li><strong>Exact-match anchor bombing</strong>Dozens of links with the keyword you want to rank for as the anchor. Real editors almost never write anchors that way.</li>
+      <li><strong>“DA 50+ packages”</strong>A metric Google doesn't use, inflated by the very sites selling the package. You are buying a number, not a vote.</li>
+      <li><strong>Bulk profile, comment and Web 2.0 links</strong>Hundreds of links from forum profiles and free blogs. Most are ignored on arrival; the rest invite a manual action.</li>
+    </ul>
+    <div class="bl-policy">
+      <div>
+        <h3>About buying backlinks for SEO</h3>
+        <p>Google's spam policies treat buying or selling links that pass ranking credit as link spam. That covers money, goods, services or free products, including the “guest post fee” some sites charge. Paid placement is fine as advertising if the link carries <code>rel="sponsored"</code> (or <code>rel="nofollow"</code>). Then it passes no ranking credit, so judge it as traffic, not SEO.</p>
+      </div>
+      <div>
+        <h3>If old links are the problem</h3>
+        <p>Check Search Console's <strong>Manual actions</strong> report first. An “Unnatural links to your site” action needs a cleanup: removal requests, a disavow file for what can't be removed, and a reconsideration request that documents the work. Without one, Google says most sites never need the disavow tool, and disavowing good links by mistake does real harm.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card sv-sec reveal" data-no-tilt id="cost">
+    <p class="eyebrow">Cost and reporting</p>
+    <h2>How much link building costs, and what you see each month</h2>
+    <div class="bl-split">
+      <div>
+        <p>There is no honest per-link price, because per-link pricing rewards the cheapest link that technically counts. The cost of backlink building services comes from the work behind each placement. What drives it:</p>
+        <ol class="bl-drivers">
+          <li><span><strong>How competitive your market is.</strong> Compare your referring domains with the pages in the top three for your target queries. The gap sets the pace.</span></li>
+          <li><span><strong>Whether you have anything worth linking to.</strong> If every page is a sales page, the first spend is a guide, tool or data page. Outreach for a weak page burns prospects you can't pitch twice.</span></li>
+                    <li><span><strong>Content per placement.</strong> A guest article an editor accepts takes real writing time. A broken-link swap may take none.</span></li>
+          <li><span><strong>Your market's publication pool.</strong> Smaller niches and countries have fewer quality sites, so outreach has to go regional or international sooner.</span></li>
+        </ol>
+        <p style="margin-top:14px">Audits and cleanups are fixed-price projects; ongoing link building is a monthly retainer. To judge impact, target pages are compared in Search Console with similar pages that got no new links, which separates the effect of links from a core update or seasonality.</p>
+      </div>
+      <div>
+        <div class="bl-log" aria-label="Example row from a monthly link log">
+          <p class="cap">Example row from the monthly link log</p>
+          <dl>
+            <dt>linking_url</dt><dd>hrtrade.example/payroll-compliance-checklist</dd>
+            <dt>target_url</dt><dd>/guides/salary-income-tax/</dd>
+            <dt>anchor</dt><dd>guide to salary income tax slabs</dd>
+            <dt>rel</dt><dd class="g">none (editorial)</dd>
+            <dt>tactic</dt><dd>Niche edit, unpaid</dd>
+            <dt>score</dt><dd class="g">20 / 24</dd>
+            <dt>live_since</dt><dd>2026-11-04</dd>
+            <dt>indexed</dt><dd class="g">yes</dd>
+            <dt>recheck</dt><dd>monthly: still live, attribute unchanged</dd>
+          </dl>
+        </div>
+        <p style="margin-top:14px">Every link appears in a log like this, with the exact URL so you can check it yourself. Links are rechecked monthly, because removed links and quietly added <code>nofollow</code> attributes are common.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card sv-sec reveal" data-no-tilt>
+    <p class="eyebrow">What's included</p>
+    <h2>Backlink building services, one tactic at a time</h2>
+    <p class="lead">Each service runs against the same scorecard and the same monthly link log. Detailed pages for each are on the way.</p>
+    <div class="sv-subs">
+      <article class="sv-sub"><span class="ico sm" data-icon="note"></span><h3>Guest posting</h3><p>Articles written for publications your buyers read, pitched on angles that fill the editor&#x27;s gaps, with one contextual link that supports a claim.</p><span class="soon">Page coming soon</span></article>
+      <article class="sv-sub"><span class="ico sm" data-icon="link"></span><h3>Niche edits</h3><p>Unpaid link additions to existing, ranking articles where your page improves what the author already wrote. Pitched sentence by sentence, never bought.</p><span class="soon">Page coming soon</span></article>
+      <article class="sv-sub"><span class="ico sm" data-icon="doc"></span><h3>Resource page link building</h3><p>Getting a genuinely useful tool, template or explainer listed on maintained resource pages, library guides and association lists.</p><span class="soon">Page coming soon</span></article>
+      <article class="sv-sub"><span class="ico sm" data-icon="tool"></span><h3>Broken link building</h3><p>Finding dead pages that still attract links in your niche, publishing a true replacement and telling linking sites their link is broken.</p><span class="soon">Page coming soon</span></article>
+      <article class="sv-sub"><span class="ico sm" data-icon="search"></span><h3>Backlink audit &amp; penalty recovery</h3><p>A full review of your link profile against Google&#x27;s spam policies, cleanup of what is hurting you, and the reconsideration request if there is a manual action.</p><span class="soon">Page coming soon</span></article>
+    </div>
+  </section>
+
+  <section class="card sv-sec sv-faq reveal" data-no-tilt>
+    <p class="eyebrow">FAQs</p>
+    <h2>Link building: questions buyers ask</h2>
+    <details>
+      <summary>How much does link building cost?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>It depends on how competitive your market is, whether you already have pages worth linking to, and how much content each placement needs. Backlink audits are fixed-price projects and ongoing link building is a monthly retainer, scoped after a free 30-minute call.</p>
+    </details>
+    <details>
+      <summary>Is it safe to buy backlinks for SEO?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>No, not if the link is meant to pass ranking credit. Google&#x27;s spam policies class buying or selling such links as link spam. Paid placements are fine as advertising when the link carries rel=&quot;sponsored&quot; or rel=&quot;nofollow&quot;, but then they do nothing for rankings.</p>
+    </details>
+    <details>
+      <summary>How many backlinks do I need to rank?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>There is no fixed number. Compare the referring domains pointing at the pages in the top three for your target query with the ones pointing at yours. That gap, weighted by relevance rather than raw count, shows how much a page needs, and sometimes that the real problem is content, not links.</p>
+    </details>
+    <details>
+      <summary>How long do new backlinks take to affect rankings?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Usually weeks to a few months. Google has to recrawl the linking page before the link counts. Judge it over two to three months by comparing the target pages in Search Console with similar pages that got no new links.</p>
+    </details>
+    <details>
+      <summary>Do nofollow links help SEO?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Not much for rankings, though they are not worthless. Since 2019 Google has treated nofollow, sponsored and ugc as hints rather than strict rules, but assume they pass little ranking credit. A nofollow link from a well-read site can still send buyers.</p>
+    </details>
+    <details>
+      <summary>What do you need from me to start?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Access to Google Search Console so the Links report and target pages can be checked, a short list of the pages that matter most to revenue, and approval of pitch angles and anchors before outreach begins.</p>
+    </details>
+  </section>
+
+  <section class="card sv-sec reveal" data-no-tilt>
+    <p class="eyebrow">Keep exploring</p>
+    <h2>Links work best with these</h2>
+    <div class="sv-related">
+      <a href="/seo-services/digital-pr/"><img src="/assets/services/digital-pr.jpg" alt="" loading="lazy" width="56" height="72"><span><strong>Digital PR</strong><span>Coverage that earns its links</span></span></a>
+      <a href="/seo-services/content/"><img src="/assets/services/content.jpg" alt="" loading="lazy" width="56" height="72"><span><strong>Content</strong><span>Pages worth linking to</span></span></a>
+      <a href="/seo-services/strategy-research/"><img src="/assets/services/strategy-research.jpg" alt="" loading="lazy" width="56" height="72"><span><strong>Strategy &amp; research</strong><span>Know which pages need links</span></span></a>
+    </div>
+    <h3 class="bl-reads-h">Further reading</h3>
+    <ul class="sv-reads">
+      <li><a href="/resources/how-to-build-backlinks/"><span>How to build backlinks: 11 methods that still work</span><span aria-hidden="true">→</span></a></li>
+      <li><a href="/resources/what-are-backlinks/"><span>What are backlinks in SEO?</span><span aria-hidden="true">→</span></a></li>
+      <li><a href="/resources/link-building-tools/"><span>The best link building tools, by job</span><span aria-hidden="true">→</span></a></li>
+      <li><a href="/resources/ahrefs-vs-semrush/"><span>Ahrefs vs Semrush: which to pay for</span><span aria-hidden="true">→</span></a></li>
+    </ul>
+  </section>
+
+  <section class="card sv-cta reveal" data-no-tilt>
+    <div>
+      <p class="eyebrow">Free 30-minute call</p>
+      <h2>Find the links you're actually missing</h2>
+      <p>Share your site and the three competitors you keep losing to. You'll get a read on the link gap that matters, and an honest answer on whether links are even your bottleneck. Replies within one working day.</p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="/contact/"><span>Book a free call</span></a>
+      <a class="btn ghost" href="/seo-services/"><span>All SEO services</span></a>
+    </div>
+  </section>
+
+  <p class="footer">© <span data-year></span> Zahida Misher</p>
+</main>
+<script>(function () {
+  document.querySelectorAll("[data-bl-tabs]").forEach(function (root) {
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener("click", function () { select(tab, false); });
+      tab.addEventListener("keydown", function (e) {
+        var n = tabs.length, j = null;
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") j = (i + 1) % n;
+        else if (e.key === "ArrowLeft" || e.key === "ArrowUp") j = (i - 1 + n) % n;
+        else if (e.key === "Home") j = 0;
+        else if (e.key === "End") j = n - 1;
+        if (j !== null) { e.preventDefault(); select(tabs[j], true); }
+      });
+    });
+    select(tabs[0], false);
+  });
+})();</script>
+<script src="/app.js?v=5"></script>
+</body>
+</html>

@@ -336,7 +336,7 @@ def write_post(post, posts, live):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
 """)
@@ -542,7 +542,7 @@ def write_resources(P):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
 """
@@ -624,7 +624,7 @@ def write_archive_pages(items, first, base, folder, label, eyebrow, back_label, 
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
 """
@@ -829,7 +829,7 @@ def write_news(P):
   <p class="footer">© <span data-year></span> {NAME}</p>
 </main>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
 """
@@ -1032,7 +1032,7 @@ def write_authors(P):
   </div>
 </div>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 <script src="authors.js?v=3"></script>
 </body>
 </html>

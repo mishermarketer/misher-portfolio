@@ -34,7 +34,7 @@ CORE = {"work", "about", "contact", "resources", "authors"}
 # Case study file slug -> URL slug, where they differ.
 WORK_SLUGS = {"imagineart-programmatic": "imagineart-programmatic-seo"}
 NAV = [("home", "/", "Home"), ("work", "/work/", "Work"), ("about", "/about/", "About"),
-       ("resources", "/resources/", "Resources"), ("contact", "/contact/", "Contact")]
+       ("services", "/seo-services/", "SEO services"), ("resources", "/resources/", "Resources"), ("contact", "/contact/", "Contact")]
 # Pages that were live at a folder URL and then moved: old path -> new path.
 MOVED = {"/resources/seo-is-dead/": "/resources/seo-zombie/"}
 SKIP_DIRS = {"tools", "news-desk", "scripts", "assets", "node_modules", ".git", ".claude"}

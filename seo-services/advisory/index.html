@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO Advisor for In-House Teams | Misher Webmaster</title>
+<meta name="description" content="An SEO advisor for teams that need senior judgement without a full-time hire: a fractional SEO lead, training and SOPs, and content QA before you publish.">
+<!-- DRAFT: remove noindex and add the GTM tag before launch -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.misherwebmaster.com/seo-services/advisory/">
+<meta property="og:title" content="SEO Advisor for In-House Teams | Misher Webmaster">
+<meta property="og:description" content="An SEO advisor for teams that need senior judgement without a full-time hire: a fractional SEO lead, training and SOPs, and content QA before you publish.">
+<meta property="og:url" content="https://www.misherwebmaster.com/seo-services/advisory/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.misherwebmaster.com/assets/services/advisory.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/seo-services/services.css">
+<style>
+.ad-heroimg { height: auto; }
+/* ---- Advisory (ad-) ---- */
+.ad-sec h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.05; margin-bottom: 10px; }
+.ad-sec > p.lead { color: var(--muted); max-width: 720px; margin: 0 0 22px; }
+.ad-sec p { color: var(--muted); }
+.ad-sec strong { color: var(--ink); }
+
+/* engagement menu */
+.ad-menu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.ad-opt { border-radius: 18px; background: var(--black-2); padding: 22px; display: flex; flex-direction: column; gap: 14px; border-top: 4px solid var(--amber); }
+.ad-opt:nth-child(2) { border-top-color: var(--lilac); } .ad-opt:nth-child(3) { border-top-color: var(--gold); }
+.ad-opt .ad-no { font-family: var(--serif); font-style: italic; font-size: 44px; line-height: .8; color: var(--amber); }
+.ad-opt:nth-child(2) .ad-no { color: var(--lilac); } .ad-opt:nth-child(3) .ad-no { color: var(--gold); }
+.ad-opt h3 { font-size: 28px; }
+.ad-opt .ad-kind { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-top: -8px; }
+.ad-opt dl { margin: 0; display: grid; gap: 0; }
+.ad-opt dt { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); padding-top: 12px; border-top: 1px dotted rgba(255,255,255,.18); }
+.ad-opt dt:first-child { border-top: 0; padding-top: 0; }
+.ad-opt dd { margin: 4px 0 12px; font-size: 14px; color: var(--muted); }
+
+/* hire / train / advise matrix */
+.ad-matrix { display: grid; grid-template-columns: 34px 1fr 1fr; grid-template-rows: auto auto 30px; gap: 10px; }
+.ad-y { grid-row: 1 / 3; writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.ad-x { grid-column: 2 / 4; text-align: center; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); align-self: center; }
+.ad-q { padding: 20px; border-radius: 16px; background: var(--black-2); min-height: 170px; }
+.ad-q .ad-tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; background: rgba(255,255,255,.08); color: var(--muted); margin-bottom: 10px; }
+.ad-q h3 { font-family: var(--sans); font-size: 17px; font-weight: 700; margin: 0 0 6px; }
+.ad-q p { font-size: 14px; margin: 0; }
+.ad-q.hot { background: linear-gradient(160deg, rgba(255,133,82,.22), rgba(255,133,82,.05)), var(--black-2); }
+
+/* tempting vs senior call */
+.ad-calls { display: grid; gap: 8px; }
+.ad-call { display: grid; grid-template-columns: 180px 1fr 1.25fr; gap: 0; border-radius: 16px; overflow: hidden; background: var(--black-2); }
+.ad-call > div { padding: 16px 18px; font-size: 14px; color: var(--muted); }
+.ad-call .ad-topic { font-weight: 700; color: var(--ink); font-size: 15px; background: rgba(255,255,255,.03); }
+.ad-call .ad-bad { border-left: 1px solid var(--line); }
+.ad-call .ad-good { border-left: 1px solid var(--line); background: rgba(211,174,211,.06); }
+.ad-call b { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 4px; }
+.ad-bad b { color: #FF9C8A; } .ad-good b { color: var(--lilac); }
+
+/* month calendar */
+.ad-cal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.ad-week { border-radius: 16px; background: var(--black-2); padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+.ad-week header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 8px; margin-bottom: 2px; }
+.ad-week header b { font-family: var(--serif); font-weight: 400; font-size: 26px; color: var(--ink); }
+.ad-week header span { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); }
+.ad-day { display: grid; grid-template-columns: 38px 1fr; gap: 8px; font-size: 13px; color: var(--muted); align-items: start; }
+.ad-day i { font-style: normal; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #2A0A1C; background: var(--lilac); border-radius: 6px; text-align: center; padding: 2px 0; }
+.ad-always { grid-column: 1 / -1; border-radius: 16px; padding: 14px 18px; background: repeating-linear-gradient(135deg, rgba(242,199,102,.10) 0 10px, rgba(242,199,102,.04) 10px 20px); font-size: 14px; color: var(--muted); }
+.ad-always strong { color: var(--gold); }
+
+/* SOP document */
+.ad-doc { background: #F7F1F4; color: #2A1A24; border-radius: 6px 18px 18px 18px; padding: 30px 34px; box-shadow: 0 30px 60px -30px rgba(0,0,0,.8); position: relative; max-width: 900px; }
+.ad-doc::before { content: "Example excerpt"; position: absolute; top: -12px; left: 24px; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; background: var(--gold); color: #2A0A1C; padding: 4px 10px; border-radius: 999px; }
+.ad-doc h3 { font-size: 30px; color: #2A1A24; margin-bottom: 6px; }
+.ad-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #6B5562; padding-bottom: 14px; border-bottom: 2px solid #2A1A24; margin-bottom: 16px; }
+.ad-doc h4 { font-family: var(--sans); font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #860E4E; margin: 18px 0 8px; }
+.ad-doc ol { margin: 0; padding-left: 22px; display: grid; gap: 7px; }
+.ad-doc li { font-size: 14.5px; line-height: 1.55; color: #3A2A33; padding-left: 4px; }
+.ad-doc li code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: #EADDE4; padding: 1px 5px; border-radius: 4px; color: #2A1A24; }
+.ad-sev { display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 1px 7px; border-radius: 4px; margin-right: 6px; vertical-align: 1px; }
+.ad-sev.b { background: #860E4E; color: #fff; } .ad-sev.f { background: #FF8552; color: #2A0A1C; } .ad-sev.n { background: #D9CBD3; color: #2A1A24; }
+.ad-doc .ad-foot { margin-top: 18px; font-size: 13px; color: #6B5562; border-top: 1px dashed #C9B6C1; padding-top: 12px; }
+
+/* fit lists */
+.ad-fit { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.ad-fit > div { border-radius: 16px; background: var(--black-2); padding: 22px; }
+.ad-fit h3 { font-size: 26px; margin-bottom: 12px; }
+.ad-fit ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.ad-fit li { position: relative; padding-left: 30px; font-size: 14.5px; color: var(--muted); }
+.ad-fit li::before { position: absolute; left: 0; top: 1px; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 800; }
+.ad-yes li::before { content: "✓"; background: var(--amber); color: #2A0A1C; }
+.ad-no li::before { content: "✕"; background: rgba(255,255,255,.12); color: var(--ink); }
+.ad-proof { margin-top: 18px; padding: 16px 18px; border-radius: 14px; border-left: 3px solid var(--amber); background: rgba(255,133,82,.07); font-size: 14.5px; }
+
+@media (max-width: 980px) {
+  .ad-menu { grid-template-columns: 1fr; }
+  .ad-cal { grid-template-columns: repeat(2, 1fr); }
+  .ad-call { grid-template-columns: 1fr 1fr; }
+  .ad-call .ad-topic { grid-column: 1 / -1; }
+  .ad-call .ad-bad { border-left: 0; }
+}
+@media (max-width: 760px) {
+  .ad-matrix { grid-template-columns: 1fr; grid-template-rows: none; }
+  .ad-y, .ad-x { display: none; }
+  .ad-q { min-height: 0; }
+  .ad-call, .ad-cal, .ad-fit { grid-template-columns: 1fr; }
+  .ad-call .ad-good { border-left: 0; border-top: 1px solid var(--line); }
+  .ad-doc { padding: 26px 18px 20px; }
+  .ad-doc h3 { font-size: 24px; }
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "@id": "https://www.misherwebmaster.com/seo-services/advisory/#service",
+   "name": "SEO advisory services",
+   "serviceType": "SEO consulting and fractional SEO leadership",
+   "description": "An SEO advisor for in-house teams: a fractional SEO lead on retainer, SEO training and SOPs, and content QA before publishing.",
+   "url": "https://www.misherwebmaster.com/seo-services/advisory/",
+   "image": "https://www.misherwebmaster.com/assets/services/advisory.jpg",
+   "provider": {
+    "@id": "https://www.misherwebmaster.com/about/#person"
+   },
+   "areaServed": "Worldwide",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "SEO advisory services",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Fractional SEO lead",
+       "description": "A part-time head of SEO on monthly retainer: owns the roadmap, writes developer tickets, reviews content and agency work, and reports to leadership."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "SEO training & SOPs",
+       "description": "Workshops on your own site's data and written SOPs for briefing, pre-publish QA and content refreshes, followed by a calibration round on real drafts."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Content QA & editing",
+       "description": "Senior review of drafts before they go live: intent, structure, accuracy, first-hand evidence, internal links and indexing checks, with notes your writers can learn from."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.misherwebmaster.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO services",
+     "item": "https://www.misherwebmaster.com/seo-services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Advisory",
+     "item": "https://www.misherwebmaster.com/seo-services/advisory/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does an SEO advisor do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An SEO advisor sets direction and checks decisions, while your team or agency does most of the hands-on work. That means deciding what to work on first, reviewing plans, content and releases before they go live, catching risky moves such as badly planned migrations, and explaining the reasoning so your team learns."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between an SEO advisor and an SEO agency?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An agency mostly sells execution: content, links and technical work done by its team. An advisor sells judgement: what to do, in what order, and whether it was done well. Many companies use both, with the advisor checking the agency's plan and output."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is fractional SEO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fractional SEO means hiring a senior SEO lead for part of their time, on a monthly retainer, instead of a full-time head of SEO. It suits companies where search matters but the workload or budget doesn't yet justify a permanent senior hire, and it often bridges the gap until that hire is made."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much do SEO advisory services cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The cost depends on the model, how often you need input, the size of the site and whether a migration or other high-risk project is in play. Ongoing advisory and fractional work is a monthly retainer, and training and SOPs are a fixed-price project. You get a quote after a free 30-minute call."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you measure whether advisory is working?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each model has its own measure, agreed at the start. A fractional lead is judged on non-brand clicks, organic key events and how much of the roadmap shipped. A retainer is judged on mistakes caught and decisions made. Training is judged on how often new content passes QA the first time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you work with our existing agency and developers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, and that's a common setup. The advisor reviews the agency's plans and reports, writes or checks tickets for your developers, and keeps everyone working from one roadmap. Nobody's work gets thrown away without a reason."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body data-page="services">
+<nav class="nav" aria-label="Main" data-static><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services" aria-current="page"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+
+<main class="wrap wide">
+  <header class="card page-head sv-head reveal" data-no-tilt>
+    <div class="sv-hero">
+      <div>
+        <nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/seo-services/">SEO services</a><span aria-hidden="true">›</span><span aria-current="page">Advisory</span></nav>
+        <p class="eyebrow">SEO advisor · Fractional SEO lead · Training and QA</p>
+        <h1>Senior judgement. <em>On call.</em></h1>
+        <p class="muted">An SEO advisor for founders, marketing leads and in-house teams who can do the work but need someone senior to set direction, catch mistakes before they ship, and say no to the wrong projects. Sized to what your team can actually carry, with every decision explained so the know-how stays with you.</p>
+      </div>
+      <img class="ad-heroimg" src="/assets/services/advisory.jpg" alt="Amber chess king guiding glass chess pieces, for SEO advisory and fractional SEO leadership" width="896" height="1200">
+    </div>
+  </header>
+
+<section class="card ad-sec reveal" data-no-tilt>
+    <p class="eyebrow">Engagement models</p>
+    <h2>Three ways to work with an SEO advisor</h2>
+    <p class="lead">The right setup depends less on your budget than on who will do the work. Each model below states what a month contains, what you need in-house for it to work, and how to tell whether it's paying off.</p>
+    <div class="ad-menu">
+      <article class="ad-opt">
+        <span class="ad-no">i</span>
+        <h3>Fractional SEO lead</h3>
+        <span class="ad-kind">Monthly retainer · owns the roadmap</span>
+        <dl>
+          <dt>Who it's for</dt><dd>Companies where search is already a real channel but a full-time head of SEO isn't justified yet, or hasn't been found. Common after a traffic drop, a relaunch or a new market.</dd>
+          <dt>A month includes</dt><dd>The roadmap and its priorities, tickets written for your developers, briefs and drafts reviewed, agency or freelancer output checked, a monthly report and a short update for leadership.</dd>
+          <dt>You need in-house</dt><dd>At least one writer or marketer, a slice of developer time each sprint, and one person who can approve decisions.</dd>
+          <dt>Judged by</dt><dd>Non-brand clicks and organic key events against the roadmap's targets, and how much of the roadmap actually shipped.</dd>
+        </dl>
+      </article>
+      <article class="ad-opt">
+        <span class="ad-no">ii</span>
+        <h3>Advisory retainer</h3>
+        <span class="ad-kind">Monthly retainer · second opinion</span>
+        <dl>
+          <dt>Who it's for</dt><dd>Teams with someone doing SEO day to day, often mid-level, who needs a senior person to check their thinking before it becomes expensive.</dd>
+          <dt>A month includes</dt><dd>Scheduled review calls, async questions, and reviews of plans, migrations, agency proposals and anything about to go live.</dd>
+          <dt>You need in-house</dt><dd>The person doing the SEO work, and the authority to act on the advice.</dd>
+          <dt>Judged by</dt><dd>Mistakes caught before launch (kept in a log), decisions made faster, and the in-house person needing less help each quarter.</dd>
+        </dl>
+      </article>
+      <article class="ad-opt">
+        <span class="ad-no">iii</span>
+        <h3>Training and SOPs</h3>
+        <span class="ad-kind">Fixed-price project · builds the system</span>
+        <dl>
+          <dt>Who it's for</dt><dd>Content and marketing teams that publish often but inconsistently: every writer has their own idea of what "SEO-friendly" means.</dd>
+          <dt>A month includes</dt><dd>Workshops run on your own site's data, written SOPs for briefing, pre-publish QA and refreshes, templates in Notion or your docs, and a calibration round where real drafts are marked against the SOPs.</dd>
+          <dt>You need in-house</dt><dd>People who will attend, and a place the documents will live and be kept up to date.</dd>
+          <dt>Judged by</dt><dd>First-time QA pass rate on new content, and the same errors stopping showing up month after month.</dd>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <section class="card ad-sec reveal" data-no-tilt>
+    <p class="eyebrow">Hire, train or advise</p>
+    <h2>Do you need an advisor, a fractional lead or a hire?</h2>
+    <p class="lead">Two questions decide it: how much hands-on SEO work your site needs each week, and how much SEO judgement your team already has. Plot yourself on this grid before you talk to anyone, including me.</p>
+    <div class="ad-matrix">
+      <div class="ad-y">Senior SEO skill in-house →</div>
+      <div class="ad-q"><span class="ad-tag">Skilled · light workload</span><h3>Occasional second opinion</h3><p>You may not need ongoing help at all. Book advice for the risky moments: a migration, a new market, a sudden drop.</p></div>
+      <div class="ad-q"><span class="ad-tag">Skilled · heavy workload</span><h3>Hire full-time</h3><p>When SEO is a top channel with more than a full week of work every week, a permanent hire pays off. Use an advisor to write the role and assess the candidates.</p></div>
+      <div class="ad-q"><span class="ad-tag">Unskilled · light workload</span><h3>Advisory retainer or training</h3><p>A marketer or founder can run the basics with a clear plan, SOPs and someone to check their work every few weeks.</p></div>
+      <div class="ad-q hot"><span class="ad-tag">Unskilled · heavy workload</span><h3>Fractional SEO lead</h3><p>The riskiest corner, and the one fractional SEO is made for: real stakes, no senior owner. A fractional lead sets direction now and helps you hire later.</p></div>
+      <div class="ad-x">Hands-on SEO work each week →</div>
+    </div>
+  </section>
+
+  <section class="card ad-sec reveal" data-no-tilt>
+    <p class="eyebrow">What you're paying for</p>
+    <h2>SEO advisory services are mostly about decisions</h2>
+    <p class="lead">Execution can be taught or hired. What a senior SEO consultant adds is knowing which move looks sensible and turns out expensive. These five come up in almost every engagement.</p>
+    <div class="ad-calls">
+      <div class="ad-call"><div class="ad-topic">A redesign or migration</div><div class="ad-bad"><b>The tempting move</b>Launch the new site, submit a sitemap and hope rankings carry over.</div><div class="ad-good"><b>The senior call</b>Map every old URL to its closest new one with 301s, crawl staging with Screaming Frog before launch, diff the two crawls, check no staging <code>noindex</code> survived, then watch the Page indexing report daily for two weeks.</div></div>
+      <div class="ad-call"><div class="ad-topic">Content at scale with AI</div><div class="ad-bad"><b>The tempting move</b>Publish hundreds of AI-written pages for every keyword variation.</div><div class="ad-good"><b>The senior call</b>Google's scaled content abuse policy targets pages made mainly to rank, however they're produced. Scale only where each page carries something unique: data, tools, first-hand detail.</div></div>
+      <div class="ad-call"><div class="ad-topic">A partner wants to publish on your domain</div><div class="ad-bad"><b>The tempting move</b>Accept the sponsored coupon or review section; your domain will rank it.</div><div class="ad-good"><b>The senior call</b>That is what Google's site reputation abuse policy describes. Third-party content that trades on your ranking signals can be demoted or hit with a manual action.</div></div>
+      <div class="ad-call"><div class="ad-topic">Spammy links appear in Ahrefs</div><div class="ad-bad"><b>The tempting move</b>Disavow every low-DR domain that links to you.</div><div class="ad-good"><b>The senior call</b>Google says it ignores most spammy links. Keep the disavow file for links you or a past agency built or paid for, or for a manual action. Mass disavows can remove links that were helping.</div></div>
+      <div class="ad-call"><div class="ad-topic">Traffic drops 30% in a week</div><div class="ad-bad"><b>The tempting move</b>Rewrite the top pages straight away.</div><div class="ad-good"><b>The senior call</b>Rule things out in order: tracking change, Manual actions report, indexing, a confirmed Google update, seasonality, a lost SERP feature. Fix the cause you can prove, not the one that feels likely.</div></div>
+    </div>
+  </section>
+
+  <section class="card ad-sec reveal" data-no-tilt>
+    <p class="eyebrow">The rhythm</p>
+    <h2>A month with a fractional SEO lead</h2>
+    <p class="lead">A fractional lead works on a cadence your team can plan around, so SEO stops being the thing that gets looked at when traffic falls. Exact days move to fit your sprints; the order doesn't.</p>
+    <div class="ad-cal">
+      <div class="ad-week"><header><b>Week 1</b><span>Diagnose</span></header><div class="ad-day"><i>Mon</i><span>Pull Search Console, GA4 and rank data; flag anything that moved.</span></div><div class="ad-day"><i>Tue</i><span>Priority call: what changes on the roadmap, and why.</span></div><div class="ad-day"><i>Thu</i><span>Developer tickets written with acceptance criteria.</span></div></div>
+      <div class="ad-week"><header><b>Week 2</b><span>Build</span></header><div class="ad-day"><i>Mon</i><span>Briefs reviewed before writers start.</span></div><div class="ad-day"><i>Wed</i><span>Staging checked: crawl, templates, schema, redirects.</span></div><div class="ad-day"><i>Fri</i><span>First content QA round, notes in the doc.</span></div></div>
+      <div class="ad-week"><header><b>Week 3</b><span>Ship</span></header><div class="ad-day"><i>Tue</i><span>Releases checked live, key URLs inspected in Search Console.</span></div><div class="ad-day"><i>Wed</i><span>Internal links added from older pages to new ones.</span></div><div class="ad-day"><i>Thu</i><span>Office hours: the team brings questions and drafts.</span></div></div>
+      <div class="ad-week"><header><b>Week 4</b><span>Review</span></header><div class="ad-day"><i>Mon</i><span>Monthly report: what moved, what caused it.</span></div><div class="ad-day"><i>Wed</i><span>Retro: what shipped, what slipped, why.</span></div><div class="ad-day"><i>Fri</i><span>Next month's priorities and a one-page leadership update.</span></div></div>
+      <div class="ad-always"><strong>All month:</strong> a shared channel for questions, reviews of anything about to go live, and a check of Search Console messages and alerts, so a dropped page or a new manual action is caught in days, not at the next report.</div>
+    </div>
+  </section>
+
+  <section class="card ad-sec reveal" data-no-tilt>
+    <p class="eyebrow">Training and SOPs</p>
+    <h2>What a working SOP looks like</h2>
+    <p class="lead">Good SOPs are short, ordered and tell the reader what blocks publishing versus what is merely nice to have. Below is an excerpt from the kind of pre-publish QA checklist a content team receives, with severity on every line so nobody argues about whether a missing alt text should hold a launch.</p>
+    <div class="ad-doc">
+      <h3>Pre-publish SEO QA</h3>
+      <div class="ad-meta"><span>SOP-04</span><span>Applies to: every new or refreshed page</span><span>Owner: content lead</span><span>Time: 15 minutes</span></div>
+      <h4>1 · Intent</h4>
+      <ol>
+        <li><span class="ad-sev b">Blocker</span>Search the target query. If the top results are a different format (tool, list, video, product page), stop and flag it. No amount of polish fixes the wrong format.</li>
+        <li><span class="ad-sev b">Blocker</span>Check the query in Search Console. If another of our pages already gets impressions for it, refresh that page or merge into it instead of publishing a competitor to ourselves.</li>
+      </ol>
+      <h4>2 · On the page</h4>
+      <ol start="3">
+        <li><span class="ad-sev f">Fix</span>Title tag is unique, leads with the topic, and fits on mobile without being cut mid-phrase.</li>
+        <li><span class="ad-sev f">Fix</span>One H1. Headings describe what follows; a reader skimming only the H2s gets the answer.</li>
+        <li><span class="ad-sev f">Fix</span>The first two sentences answer the query directly. Context comes after the answer, not before.</li>
+        <li><span class="ad-sev n">Note</span>Images compressed (WebP or AVIF), with alt text that describes the image, not the keyword.</li>
+      </ol>
+      <h4>3 · Indexing</h4>
+      <ol start="7">
+        <li><span class="ad-sev b">Blocker</span>No <code>noindex</code>, canonical points to itself, URL slug is final. Changing a slug after launch means a redirect forever.</li>
+        <li><span class="ad-sev f">Fix</span>Structured data passes the Rich Results Test, and every marked-up fact is visible on the page.</li>
+      </ol>
+      <h4>4 · Trust and links</h4>
+      <ol start="9">
+        <li><span class="ad-sev b">Blocker</span>Every statistic has a source. Every AI-drafted passage has been rewritten by the named author and checked for facts.</li>
+        <li><span class="ad-sev f">Fix</span>At least one first-hand element: a screenshot, a test, a worked example, a quote from someone who does the work.</li>
+        <li><span class="ad-sev f">Fix</span>Linked from at least three related existing pages, with descriptive anchor text; links out to the next logical page.</li>
+      </ol>
+      <p class="ad-foot">After publishing: inspect the URL in Search Console and request indexing; check impressions after 14 days and record the result in the content log.</p>
+    </div>
+  </section>
+
+  <section class="card ad-sec reveal" data-no-tilt>
+    <p class="eyebrow">Straight answers</p>
+    <h2>When advisory works, and when it won't</h2>
+    <p class="lead">Advice only produces results when someone acts on it. This list saves both sides a sales call.</p>
+    <div class="ad-fit">
+      <div class="ad-yes"><h3>A good fit if…</h3><ul>
+        <li>You have people who can write, build or publish, and want them pointed at the right work.</li>
+        <li>A migration, redesign, new market or replatforming is coming and you want it checked before launch, not after.</li>
+        <li>Your agency's reports look busy, but leads from search aren't growing, and you want an independent view.</li>
+        <li>Leadership asks what SEO is doing for the business, and nobody can answer in numbers.</li>
+        <li>You want the reasoning behind every recommendation, so your team gets better at this.</li>
+      </ul></div>
+      <div class="ad-no"><h3>Not a fit if…</h3><ul>
+        <li>You need a lot of content written every month. That is a <a href="/seo-services/content/">content engagement</a>, not advisory.</li>
+        <li>Nobody in-house can implement changes, and there is no developer time to give.</li>
+        <li>You want guaranteed rankings or a fixed number of links a month.</li>
+        <li>You're looking for shortcuts that break Google's spam policies. They work until they don't.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section class="card sv-sec reveal" data-no-tilt>
+    <p class="eyebrow">What's included</p>
+    <h2>Advisory: the services</h2>
+    <div class="sv-subs">
+      <div class="sv-sub"><h3>Fractional SEO lead</h3><p>A part-time head of SEO on monthly retainer: owns the roadmap, writes developer tickets, reviews content and agency work, and reports to leadership.</p><span class="soon">Page coming soon</span></div>
+      <div class="sv-sub"><h3>SEO training &amp; SOPs</h3><p>Workshops on your own site's data and written SOPs for briefing, pre-publish QA and content refreshes, followed by a calibration round on real drafts.</p><span class="soon">Page coming soon</span></div>
+      <div class="sv-sub"><h3>Content QA &amp; editing</h3><p>Senior review of drafts before they go live: intent, structure, accuracy, first-hand evidence, internal links and indexing checks, with notes your writers can learn from.</p><span class="soon">Page coming soon</span></div>
+    </div>
+  </section>
+
+  <section class="card sv-sec sv-faq reveal" data-no-tilt>
+    <p class="eyebrow">FAQs</p>
+    <h2>SEO advisory: common questions</h2>
+    <details>
+      <summary>What does an SEO advisor do?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>An SEO advisor sets direction and checks decisions, while your team or agency does most of the hands-on work. That means deciding what to work on first, reviewing plans, content and releases before they go live, catching risky moves such as badly planned migrations, and explaining the reasoning so your team learns.</p>
+    </details>
+    <details>
+      <summary>What is the difference between an SEO advisor and an SEO agency?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>An agency mostly sells execution: content, links and technical work done by its team. An advisor sells judgement: what to do, in what order, and whether it was done well. Many companies use both, with the advisor checking the agency's plan and output.</p>
+    </details>
+    <details>
+      <summary>What is fractional SEO?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Fractional SEO means hiring a senior SEO lead for part of their time, on a monthly retainer, instead of a full-time head of SEO. It suits companies where search matters but the workload or budget doesn't yet justify a permanent senior hire, and it often bridges the gap until that hire is made.</p>
+    </details>
+    <details>
+      <summary>How much do SEO advisory services cost?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>The cost depends on the model, how often you need input, the size of the site and whether a migration or other high-risk project is in play. Ongoing advisory and fractional work is a monthly retainer, and training and SOPs are a fixed-price project. You get a quote after a free 30-minute call.</p>
+    </details>
+    <details>
+      <summary>How do you measure whether advisory is working?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Each model has its own measure, agreed at the start. A fractional lead is judged on non-brand clicks, organic key events and how much of the roadmap shipped. A retainer is judged on mistakes caught and decisions made. Training is judged on how often new content passes QA the first time.</p>
+    </details>
+    <details>
+      <summary>Can you work with our existing agency and developers?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Yes, and that's a common setup. The advisor reviews the agency's plans and reports, writes or checks tickets for your developers, and keeps everyone working from one roadmap. Nobody's work gets thrown away without a reason.</p>
+    </details>
+  </section>
+
+  <section class="card sv-sec reveal" data-no-tilt>
+    <p class="eyebrow">Keep exploring</p>
+    <h2>Related services and reading</h2>
+    <div class="sv-related">
+      <a href="/seo-services/strategy-research/"><img src="/assets/services/strategy-research.jpg" alt="" width="56" height="72" loading="lazy"><div><strong>Strategy &amp; research</strong><span>Start with a roadmap</span></div></a>
+      <a href="/seo-services/content/"><img src="/assets/services/content.jpg" alt="" width="56" height="72" loading="lazy"><div><strong>Content</strong><span>When you need content made</span></div></a>
+      <a href="/seo-services/conversion/"><img src="/assets/services/conversion.jpg" alt="" width="56" height="72" loading="lazy"><div><strong>Conversion &amp; measurement</strong><span>Turn search into leads</span></div></a>
+    </div>
+    <ul class="sv-reads" style="margin-top:12px">
+      <li><a href="/resources/how-to-write-a-content-brief/"><span>How to write a content brief</span><span aria-hidden="true">→</span></a></li>
+      <li><a href="/resources/content-audit/"><span>Content audit: keep, refresh, merge or delete</span><span aria-hidden="true">→</span></a></li>
+      <li><a href="/resources/how-to-do-seo-yourself/"><span>How to do SEO yourself: a 90-day plan</span><span aria-hidden="true">→</span></a></li>
+    </ul>
+  </section>
+
+  <section class="card sv-cta reveal" data-no-tilt>
+    <div>
+      <p class="eyebrow">Free 30-minute call</p>
+      <h2>Get a second pair of senior eyes</h2>
+      <p>Tell me what you're planning and who's doing the work. You'll get an honest view on which model fits, or whether you need one at all. Replies within one working day.</p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="/contact/"><span>Book a free call</span></a>
+      <a class="btn ghost" href="/seo-services/"><span>All SEO services</span></a>
+    </div>
+  </section>
+  <p class="footer">© <span data-year></span> Zahida Misher</p>
+</main>
+
+<script src="/app.js?v=5"></script>
+</body>
+</html>
