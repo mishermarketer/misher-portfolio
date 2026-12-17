@@ -128,8 +128,18 @@
       "permanent": true
     },
     {
+      "source": "/google-january-2027-core-update.html",
+      "destination": "/resources/google-january-2027-core-update/",
+      "permanent": true
+    },
+    {
       "source": "/google-search-console-vs-google-analytics.html",
       "destination": "/resources/google-search-console-vs-google-analytics/",
+      "permanent": true
+    },
+    {
+      "source": "/google-search-sign-in-wall.html",
+      "destination": "/resources/google-search-sign-in-wall/",
       "permanent": true
     },
     {
