@@ -28,6 +28,8 @@
     tool: '<path d="M4 20l1.2-5.2L15.5 4.5a2.8 2.8 0 0 1 4 4L9.2 18.8z" fill="' + O + '"/><path d="M4 20l1.2-5.2 4 4z" fill="' + A + '"/>' + shine("M14.6 7l1.8-1.8", 1.4),
     note: '<path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="' + A + '"/><circle cx="19" cy="5" r="2.6" fill="' + O + '"/>' + shine("M10.8 6.6l.6-2", 1.3),
     gift: '<rect x="3" y="10" width="18" height="11" rx="3" fill="' + O + '"/><rect x="2" y="6.5" width="20" height="5" rx="2.5" fill="' + A + '"/><rect x="10.5" y="6.5" width="3" height="14.5" fill="' + A + '"/>' + shine("M4.5 8.4h3", 1.4),
+    whatsapp: '<path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2z" fill="' + O + '"/><path d="M8.6 7.2c.3-.4.8-.4 1.1 0l1 1.7c.2.4.1.8-.2 1.1l-.6.5c.6 1.3 1.6 2.3 2.9 2.9l.5-.6c.3-.3.7-.4 1.1-.2l1.7 1c.4.3.4.8 0 1.1l-.8.8c-.6.6-1.5.7-2.3.4-2.6-1-4.6-3-5.6-5.6-.3-.8-.2-1.7.4-2.3z" fill="' + A + '"/>' + shine("M5.4 9.6a7 7 0 0 1 4-4.2"),
+    phone: '<rect x="5" y="1.5" width="14" height="21" rx="4.5" fill="' + O + '"/><rect x="7.5" y="4.5" width="9" height="12" rx="2" fill="' + A + '"/><circle cx="12" cy="19.4" r="1.3" fill="' + A + '"/>' + shine("M9 6.6h2.4", 1.3),
     clock: '<circle cx="12" cy="12" r="10" fill="' + O + '"/><path d="M12 6.5V12l3.5 2.5" fill="none" stroke="' + A + '" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>' + shine("M5.4 9.6a7 7 0 0 1 4-4.2"),
     motion: '<circle cx="15" cy="12" r="7" fill="' + A + '"/><path d="M2 8h5M3 12h4M2 16h5" stroke="' + O + '" stroke-width="2.4" stroke-linecap="round"/>' + shine("M11.2 10a4.2 4.2 0 0 1 2.6-2.6"),
     brand: '<path d="M12 2l9 5v10l-9 5-9-5V7z" fill="' + O + '"/><circle cx="12" cy="12" r="4" fill="' + A + '"/>' + shine("M6 7.4l3.2-1.8"),
