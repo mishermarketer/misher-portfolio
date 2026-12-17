@@ -13,7 +13,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Google&#x27;s sign-in wall after result 30 breaks rank tracking</title>
 <meta name="description" content="Signed-out Google searches now hit a sign-in page after 30 results, so rank trackers can no longer see positions 31 to 100. What tool vendors found, and what to use instead.">
-<link rel="canonical" href="https://www.misherwebmaster.com/resources/google-search-sign-in-wall/">
+<link rel="canonical" href="https://www.misherwebmaster.com/resources/seo-zombie/google-search-sign-in-wall/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -73,12 +73,12 @@
 <p>AccuRanker said Google began testing the restriction on August 4, 2026, citing Search Engine Land.</p>
 <h2 id="part-of-a-longer-squeeze-on-serp-data">Part of a longer squeeze on SERP data</h2>
 <p>This is the second major cut to signed-out access to deep results in just over a year. In September 2025, Google stopped supporting the <code>num=100</code> parameter, which let tools load 100 results in one request. Tools moved to requesting ten pages of ten results instead. Keyword.com says that signed out, it now "can't get past 3 pages."</p>
-<p>Google is also in court with SerpApi, a company that sells scraped Google results. <a href="/resources/google-serpapi-lawsuit/">Our report on Google's SerpApi lawsuit</a> covers that case. Google has not linked the sign-in page to it.</p>
+<p>Google is also in court with SerpApi, a company that sells scraped Google results. <a href="/resources/seo-zombie/google-serpapi-lawsuit/">Our report on Google's SerpApi lawsuit</a> covers that case. Google has not linked the sign-in page to it.</p>
 <h2 id="why-it-matters-for-seos">Why it matters for SEOs</h2>
 <p><em>Analysis</em></p>
 <p>Most practitioners will feel this in their reports first. Keywords ranking between 31 and 100 are often the "striking distance" terms teams pick for optimization. In several tools, those positions are now either frozen at their last known value or missing. A frozen number can look like stability when the page has in fact moved.</p>
 <p>It also changes share-of-voice and visibility metrics. Many are built on the top 100. If a tool now counts only the top 30, a site's visibility score can drop with no change in its actual rankings.</p>
-<p>The timing adds confusion. Google's <a href="/resources/google-december-2026-core-update/">December 2026 core update</a> has been rolling out since December 2. Movement in deeper positions after December 16 may be a tracking artifact rather than an algorithm effect.</p>
+<p>The timing adds confusion. Google's <a href="/resources/seo-zombie/google-december-2026-core-update/">December 2026 core update</a> has been rolling out since December 2. Movement in deeper positions after December 16 may be a tracking artifact rather than an algorithm effect.</p>
 <p>Search Console is not affected in the same way. Its Performance report is built from Google's own data on searches where a page appeared, not from signed-out scraping, so it still reports positions beyond 30 for queries where the site received impressions.</p>
 <p>The wider effect falls on data providers. If deep results require a signed-in session, the cost of collecting them rises, and tools may pass that on or drop depth altogether. That includes AI visibility tools that rely on the same Google data.</p>
 <h2 id="what-to-do-now">What to do now</h2>
@@ -131,10 +131,10 @@
   <section class="card recent reveal" data-no-tilt>
     <div class="recent-head"><h2>More from Search Notes</h2><a class="btn ghost" href="/resources/"><span data-icon="back"></span><span>All resources</span></a></div>
     <div class="recent-grid">
-      <a class="img-story top" href="/resources/google-serpapi-lawsuit/"><div class="thumb"><img class="art" src="/assets/covers/news-tools.jpg" alt=""></div><div class="meta"><span class="cat">News</span><span>6 min read</span></div><h3>Google refiles its SerpApi lawsuit, naming Getty Images and Musixmatch</h3></a>
-      <a class="img-story top" href="/resources/chatgpt-business-hub-auto-publish/"><div class="thumb"><img class="art" src="/assets/covers/news-ai.jpg" alt=""></div><div class="meta"><span class="cat">News</span><span>6 min read</span></div><h3>ChatGPT Business Hub now publishes business agents automatically</h3></a>
-      <a class="img-story top" href="/resources/google-december-2026-core-update/"><div class="thumb"><img class="art" src="/assets/covers/news-algorithm.jpg" alt=""></div><div class="meta"><span class="cat">News</span><span>6 min read</span></div><h3>Google&#x27;s December 2026 core update has been rolling out since December 2</h3></a>
-      <a class="img-story top" href="/resources/google-january-2027-core-update/"><div class="thumb"><img class="art" src="/assets/covers/news-algorithm.jpg" alt=""></div><div class="meta"><span class="cat">News</span><span>4 min read</span></div><h3>Google preannounces a January 2027 core update focused on freshness</h3></a>
+      <a class="img-story top" href="/resources/seo-zombie/google-serpapi-lawsuit/"><div class="thumb"><img class="art" src="/assets/covers/news-tools.jpg" alt=""></div><div class="meta"><span class="cat">News</span><span>6 min read</span></div><h3>Google refiles its SerpApi lawsuit, naming Getty Images and Musixmatch</h3></a>
+      <a class="img-story top" href="/resources/seo-zombie/chatgpt-business-hub-auto-publish/"><div class="thumb"><img class="art" src="/assets/covers/news-ai.jpg" alt=""></div><div class="meta"><span class="cat">News</span><span>6 min read</span></div><h3>ChatGPT Business Hub now publishes business agents automatically</h3></a>
+      <a class="img-story top" href="/resources/seo-zombie/google-december-2026-core-update/"><div class="thumb"><img class="art" src="/assets/covers/news-algorithm.jpg" alt=""></div><div class="meta"><span class="cat">News</span><span>6 min read</span></div><h3>Google&#x27;s December 2026 core update has been rolling out since December 2</h3></a>
+      <a class="img-story top" href="/resources/seo-zombie/google-january-2027-core-update/"><div class="thumb"><img class="art" src="/assets/covers/news-algorithm.jpg" alt=""></div><div class="meta"><span class="cat">News</span><span>4 min read</span></div><h3>Google preannounces a January 2027 core update focused on freshness</h3></a>
     </div>
   </section>
 
