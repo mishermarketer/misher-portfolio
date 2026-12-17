@@ -27,6 +27,11 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / "Documents/Dakyanusi/blogs/portfolio-seo"
 NAME = "Zahida Misher"
 PUBLISHED = ("2026-12-16", "16 Dec 2026")
+# Posts that went out after the first day carry their own publish date.
+PUBLISH_DATES = {
+    "local-seo-for-small-business": "2026-12-17", "semrush-vs-similarweb": "2026-12-17",
+    "check-internal-links": "2026-12-17",
+}
 
 # Published posts, in calendar order (the first 26 of the content plan).
 POSTS = [
@@ -42,6 +47,8 @@ POSTS = [
     "what-is-keyword-difficulty", "ahrefs-review",
     # 16 Dec 2026 batch (authors set in each brief).
     "blog-post-examples", "what-is-an-seo-report", "link-building-tools",
+    # 17 Dec 2026 batch.
+    "local-seo-for-small-business", "semrush-vs-similarweb", "check-internal-links",
     # SEO Zombie news, newest last.
     "google-serpapi-lawsuit", "chatgpt-business-hub-auto-publish", "google-december-2026-core-update",
 ]
@@ -115,6 +122,9 @@ def load(slug):
         "published": PUBLISHED[0], "modified": PUBLISHED[0], "date_label": PUBLISHED[1],
         "author": brief.get("author", "zahida-misher"),
     }
+    if slug in PUBLISH_DATES:
+        post.update(published=PUBLISH_DATES[slug], modified=PUBLISH_DATES[slug],
+                    date_label=day_label(PUBLISH_DATES[slug]))
     if cat == "news":
         # News posts carry their own dates and beat in the front matter. The
         # cover is shared by every post on the same beat (assets/covers/news-<beat>.jpg).

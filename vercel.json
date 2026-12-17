@@ -98,6 +98,11 @@
       "permanent": true
     },
     {
+      "source": "/check-internal-links.html",
+      "destination": "/resources/check-internal-links/",
+      "permanent": true
+    },
+    {
       "source": "/contact.html",
       "destination": "/contact/",
       "permanent": true
@@ -183,8 +188,18 @@
       "permanent": true
     },
     {
+      "source": "/local-seo-for-small-business.html",
+      "destination": "/resources/local-seo-for-small-business/",
+      "permanent": true
+    },
+    {
       "source": "/resources.html",
       "destination": "/resources/",
+      "permanent": true
+    },
+    {
+      "source": "/semrush-vs-similarweb.html",
+      "destination": "/resources/semrush-vs-similarweb/",
       "permanent": true
     },
     {

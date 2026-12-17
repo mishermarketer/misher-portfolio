@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W7FC65R2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google tag -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to check internal links on any website (free)</title>
+<meta name="description" content="How to check internal links on one page or a whole site with free tools, which problems to look for first, and how to fix orphan pages and broken links.">
+<link rel="canonical" href="https://www.misherwebmaster.com/resources/check-internal-links/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "How to check internal links on any website", "description": "How to check internal links on one page or a whole site with free tools, which problems to look for first, and how to fix orphan pages and broken links.", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "image": "https://www.misherwebmaster.com/assets/covers/check-internal-links.jpg", "author": {"@type": "Person", "name": "Nauman Chaudhry", "url": "https://www.misherwebmaster.com/authors/#nauman-chaudhry", "sameAs": ["https://www.naumanchaudhry.me/about"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.misherwebmaster.com/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.misherwebmaster.com/resources/"}, {"@type": "ListItem", "position": 3, "name": "How to check internal links on any website"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I find all the internal links on my website for free?", "acceptedAnswer": {"@type": "Answer", "text": "Open Google Search Console, go to Links, then Internal links, then Top linked pages. It lists your pages by internal link count, and clicking a URL shows which pages link to it. For broken links and redirects across the site, run a free crawl, such as the site audit in Ahrefs Webmaster Tools."}}, {"@type": "Question", "name": "How do I find orphan pages?", "acceptedAnswer": {"@type": "Answer", "text": "Compare two lists: every URL in your sitemap, and every URL that has at least one internal link pointing to it from a crawl or the Links report. Pages in the first list but not the second are orphans. Add a contextual link to each from a related page that already gets traffic."}}, {"@type": "Question", "name": "How often should I check internal links?", "acceptedAnswer": {"@type": "Answer", "text": "Review the links on each new post before publishing, review Search Console's internal links table monthly, and run a full site crawl every quarter. Run an extra crawl after any redesign, migration or URL change, because those are when broken and redirecting internal links usually appear in bulk."}}, {"@type": "Question", "name": "Does Google follow internal links in JavaScript?", "acceptedAnswer": {"@type": "Answer", "text": "Google reliably follows links that are an a element with an href attribute holding a real URL. Its documentation says links without an href, or with a javascript: call instead of a URL, can't be reliably extracted. If your menu or tabs use buttons with click handlers only, add proper links."}}, {"@type": "Question", "name": "How do I find internal links pointing to one specific page?", "acceptedAnswer": {"@type": "Answer", "text": "In Search Console, open Links, then Internal links, then Top linked pages, and click the page's URL. You'll see the pages that link to it. A crawler shows the same as an inlinks list, usually with anchor text, which is easier to review when you're planning where to add more links."}}]}]}</script>
+</head>
+<body data-page="post">
+<nav class="nav" aria-label="Main" data-static><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources" aria-current="page"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+<main class="wrap wide">
+
+  <header class="card post-hero reveal" data-no-tilt>
+    <div class="post-hero-text">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/resources/">Resources</a><span>›</span><span aria-current="page">How to check internal links on any website</span></nav>
+      <h1>How to check internal links on any website</h1>
+      <p class="dek">How to check internal links on one page or a whole site with free tools, which problems to look for first, and how to fix orphan pages and broken links.</p>
+      <div class="byline">
+        <img src="/assets/authors/nauman-chaudhry.jpg" alt="">
+        <span><strong><a href="/authors/#nauman-chaudhry">Nauman Chaudhry</a></strong></span>
+        <span class="dot">·</span><span><time datetime="2026-12-17">17 Dec 2026</time></span>
+        <span class="dot">·</span><span>7 min read</span>
+      </div>
+    </div>
+    <div class="post-hero-art thumb"><img class="art" src="/assets/covers/check-internal-links.jpg" alt=""></div>
+  </header>
+
+  <div class="post-layout">
+    <aside class="toc-wrap">
+      <nav class="card toc" aria-label="On this page" data-no-tilt data-toc>
+        <p class="eyebrow">On this page</p>
+        <ol>
+          <li><a href="#what-counts-as-an-internal-link">What counts as an internal link?</a></li>
+          <li><a href="#how-do-you-find-internal-links-on-one-page">How do you find internal links on one page?</a></li>
+          <li><a href="#how-do-you-audit-internal-links-across-a-whole-site">How do you audit internal links across a whole site?</a></li>
+          <li><a href="#what-should-you-look-for-in-the-results">What should you look for in the results?</a></li>
+          <li><a href="#what-id-do-next">What I'd do next</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ol>
+        <div class="toc-progress" aria-hidden="true"><span data-progress></span></div>
+      </nav>
+    </aside>
+
+    <article class="card article reveal" data-no-tilt>
+<p class="lede">Most of the tools that rank for this search check one page at a time. That's useful for a quick look, and useless for the question that actually matters: which pages on my site have no internal links pointing at them at all? You can't see a missing link by looking at a page.</p>
+<p>This guide shows how to check internal links three ways: on a single page in your browser, across your whole site in Google Search Console, and with a free crawler when you need the full picture. Then it covers what to look for and the order I'd fix things in.</p>
+<p>You won't need a paid tool for any of it. A small site can do the whole check in under an hour.</p>
+<p class="post-cta"><a class="btn" href="/contact/"><span>Get an internal link audit</span></a></p>
+<h2 id="what-counts-as-an-internal-link">What counts as an internal link?</h2>
+<p>An internal link is a link from one page on your domain to another page on the same domain. It's how readers move around your site and how search engines discover pages and work out which ones matter most.</p>
+<p>Links from other sites are backlinks, a different job covered in <a href="/resources/what-are-backlinks/">what backlinks are in SEO</a>. Internal links are the ones you fully control, which makes them the cheapest ranking lever you have.</p>
+<p>Two details trip people up:</p>
+<ul>
+<li><strong>Navigation counts.</strong> Menu, footer and sidebar links are internal links too. They tell search engines a page is important site-wide, but they don't say much about context. Links in the body copy do.</li>
+<li><strong>Not every link is crawlable.</strong> A link search engines can follow is an <code>&lt;a&gt;</code> element with an <code>href</code> that holds a real URL. Buttons that only run JavaScript may work for people and still be invisible to crawlers.</li>
+</ul>
+<h2 id="how-do-you-find-internal-links-on-one-page">How do you find internal links on one page?</h2>
+<p>Open the page, right-click and choose <strong>Inspect</strong>, or use a free single-page checker. Either way you get every link on the page with its anchor text, and you can see which ones point to your own domain.</p>
+<p>The fastest no-install method is the browser console. In Chrome:</p>
+<ol>
+<li>Open the page and press <strong>F12</strong> (or right-click &gt; <strong>Inspect</strong>).</li>
+<li>Click the <strong>Console</strong> tab.</li>
+<li>Paste this and press Enter:</li>
+</ol>
+<pre><code>[...document.querySelectorAll('a[href]')].filter(a =&gt; a.host === location.host).map(a =&gt; [a.textContent.trim(), a.href])
+</code></pre>
+<p>You'll get a list of every internal link on that page, with its anchor text. Expand it to read them, or right-click and copy the object.</p>
+<p>If you'd rather use an <strong>internal links checker</strong> with a form, single-page tools do the same job. The <a href="https://www.seoreviewtools.com/internal-link-analyzer/" target="_blank" rel="noopener">SEO Review Tools internal link analyzer</a> splits internal from external links and flags empty anchors and nofollowed links. The <a href="https://seomator.com/internal-link-checker" target="_blank" rel="noopener">SEOmator checker</a> lists each internal link's destination, anchor text and follow status. There's also an <a href="https://chromewebstore.google.com/detail/internal-link-checker/clnbfflialomannapgmmgoemgplonhik" target="_blank" rel="noopener">Internal Link Checker Chrome extension</a> that highlights body links on the page and skips header and footer links.</p>
+<p>Single-page checks are good for reviewing a post before you publish. They can't tell you what links <em>to</em> that page.</p>
+<h2 id="how-do-you-audit-internal-links-across-a-whole-site">How do you audit internal links across a whole site?</h2>
+<p>Use Google Search Console's Links report for a free site-wide count of internal links per page, then a crawler if you need the full map of which page links where. Those two answer <strong>how to find internal links in a website</strong> for most sites.</p>
+<p><strong>In Search Console:</strong></p>
+<ol>
+<li>Open your property and click <strong>Links</strong> in the left menu.</li>
+<li>Under <strong>Internal links</strong>, open <strong>Top linked pages</strong>.</li>
+<li>Sort by the link count. Pages at the bottom of the list get the fewest internal links.</li>
+<li>Click any URL to see which of your pages link to it.</li>
+</ol>
+<p>The <a href="https://support.google.com/webmasters/answer/9049606" target="_blank" rel="noopener">Links report help page</a> covers what each table shows. The limit: a page with zero internal links won't appear in the list at all, so you need to compare it against your sitemap or page list to spot what's missing.</p>
+<p><strong>With a crawler:</strong> a crawler follows every link from your homepage, like a search engine does, and records each page's links in and out. That's the only way to see broken internal links, redirecting links and click depth for every page at once. The free <a href="https://ahrefs.com/webmaster-tools" target="_blank" rel="noopener">Ahrefs Webmaster Tools</a> plan runs a site audit on sites you verify, with 5,000 crawl credits per project per month (as of December 2026). Desktop crawlers like Screaming Frog do the same from your own computer.</p>
+<p>Which <strong>internal links tool</strong> to use depends on size:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Site size</th>
+<th>Tool</th>
+<th>What it's good for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Any page, one at a time</td>
+<td>Browser console or a single-page checker</td>
+<td>Reviewing a post before or after publishing</td>
+</tr>
+<tr>
+<td>Small to mid site</td>
+<td>Google Search Console Links report</td>
+<td>Free count of internal links per page</td>
+</tr>
+<tr>
+<td>Any site you can verify</td>
+<td>Ahrefs Webmaster Tools site audit</td>
+<td>Broken links, redirects, orphans, site-wide</td>
+</tr>
+<tr>
+<td>Large or complex site</td>
+<td>A desktop crawler</td>
+<td>Full link map, custom exports</td>
+</tr>
+</tbody>
+</table></div>
+<p>If you need to compare the paid suites too, see my notes on <a href="/resources/link-building-tools/">link building tools</a>.</p>
+<p class="post-cta"><a class="btn" href="/contact/"><span>Book a site audit</span></a></p>
+<h2 id="what-should-you-look-for-in-the-results">What should you look for in the results?</h2>
+<p>Look for pages with no internal links in, links that break or redirect, and anchor text that tells nobody anything. Those three cause most internal linking problems on small sites.</p>
+<p>Here's the checklist I'd run, roughly in order of impact:</p>
+<ul class="checklist">
+<li><strong>Orphan pages:</strong> pages in your sitemap that no other page links to. Add at least one contextual link from a related page.</li>
+<li><strong>Important pages with few links in:</strong> your money pages and best guides should be near the top of Top linked pages, not the bottom.</li>
+<li><strong>Broken internal links:</strong> links to URLs that return 404. Update the link to the live URL.</li>
+<li><strong>Links to redirects:</strong> links that go through a 301 before reaching the page. Point them straight at the final URL.</li>
+<li><strong>Generic anchors:</strong> "click here", "read more". Google's <a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" target="_blank" rel="noopener">link guidance</a> asks for anchor text that is descriptive and relevant, and warns against generic phrases.</li>
+<li><strong>Uncrawlable links:</strong> links built without a real <code>href</code>, often in JavaScript menus or tabs.</li>
+<li><strong>Deep pages:</strong> pages that take many clicks from the homepage to reach. Link to them from hub pages or the nav.</li>
+<li><strong>Nofollow on internal links:</strong> usually a leftover from an old plugin. Internal links rarely need it.</li>
+</ul>
+<p>Fix orphans and broken links first. They're the cheapest wins and the easiest to verify: recrawl, and the count drops.</p>
+<h2 id="what-id-do-next">What I'd do next</h2>
+<p>Run a monthly check in Search Console, a full crawl each quarter, and a single-page check on every post before it goes live. That routine catches nearly every internal linking problem before it costs you rankings. If you want a second pair of eyes on the results, that's a standard part of a technical audit.</p>
+<p class="post-cta"><a class="btn" href="/contact/"><span>Ask about your internal links</span></a></p>
+<p>For where internal links sit alongside crawling, indexing and the rest, read <a href="/resources/technical-seo-vs-on-page-seo/">technical SEO vs on-page SEO</a>. To grow links from other sites, see <a href="/resources/how-to-build-backlinks/">how to build backlinks</a>.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq">
+<details><summary>How do I find all the internal links on my website for free?<span class="plus">+</span></summary><p>Open Google Search Console, go to Links, then Internal links, then Top linked pages. It lists your pages by internal link count, and clicking a URL shows which pages link to it. For broken links and redirects across the site, run a free crawl, such as the site audit in Ahrefs Webmaster Tools.</p></details>
+<details><summary>How do I find orphan pages?<span class="plus">+</span></summary><p>Compare two lists: every URL in your sitemap, and every URL that has at least one internal link pointing to it from a crawl or the Links report. Pages in the first list but not the second are orphans. Add a contextual link to each from a related page that already gets traffic.</p></details>
+<details><summary>How often should I check internal links?<span class="plus">+</span></summary><p>Review the links on each new post before publishing, review Search Console's internal links table monthly, and run a full site crawl every quarter. Run an extra crawl after any redesign, migration or URL change, because those are when broken and redirecting internal links usually appear in bulk.</p></details>
+<details><summary>Does Google follow internal links in JavaScript?<span class="plus">+</span></summary><p>Google reliably follows links that are an a element with an href attribute holding a real URL. Its documentation says links without an href, or with a javascript: call instead of a URL, can't be reliably extracted. If your menu or tabs use buttons with click handlers only, add proper links.</p></details>
+<details><summary>How do I find internal links pointing to one specific page?<span class="plus">+</span></summary><p>In Search Console, open Links, then Internal links, then Top linked pages, and click the page's URL. You'll see the pages that link to it. A crawler shows the same as an inlinks list, usually with anchor text, which is easier to review when you're planning where to add more links.</p></details>
+</div>
+
+      <div class="author-card">
+        <img src="/assets/authors/nauman-chaudhry.jpg" alt="">
+        <div>
+          <p class="eyebrow" style="margin-bottom: 6px">Written by</p>
+          <h3>Nauman Chaudhry</h3>
+          <p class="muted">Nauman Chaudhry is a product agnostic engineer:</p>
+          <a class="more" href="/authors/#nauman-chaudhry">More about Nauman →</a>
+        </div>
+      </div>
+    </article>
+
+    <aside class="side-wrap">
+      <div class="card side reveal" data-no-tilt>
+        <p class="eyebrow">Share</p>
+        <div class="share">
+          <a class="share-btn" href="#" data-share="x" aria-label="Share on X"><span data-icon="x"></span></a>
+          <a class="share-btn" href="#" data-share="linkedin" aria-label="Share on LinkedIn"><span data-icon="linkedin"></span></a>
+          <a class="share-btn" href="#" data-share="email" aria-label="Share by email"><span data-icon="contact"></span></a>
+          <button class="share-btn" type="button" data-share="copy" aria-label="Copy link"><span data-icon="link"></span></button>
+        </div>
+        <p class="form-note" data-share-note aria-live="polite"></p>
+      </div>
+      <div class="card side promo reveal" data-no-tilt>
+        <div class="promo-tiles"><span class="ico" data-icon="search"></span><span class="ico" data-icon="chart"></span><span class="ico" data-icon="doc"></span></div>
+        <h3>Want a hand with this?</h3>
+        <p class="muted">Tell me what you’re working on and I’ll reply with a short, prioritized plan.</p>
+        <a class="btn" href="/contact/"><span>Get in touch</span></a>
+      </div>
+    </aside>
+  </div>
+
+  <section class="card recent reveal" data-no-tilt>
+    <div class="recent-head"><h2>More from Search Notes</h2><a class="btn ghost" href="/resources/"><span data-icon="back"></span><span>All resources</span></a></div>
+    <div class="recent-grid">
+      <a class="img-story top" href="/resources/what-are-backlinks/"><div class="thumb"><img class="art" src="/assets/covers/what-are-backlinks.jpg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>11 min read</span></div><h3>What are backlinks in SEO, and how do you get them?</h3></a>
+      <a class="img-story top" href="/resources/how-to-build-backlinks/"><div class="thumb"><img class="art" src="/assets/covers/how-to-build-backlinks.jpg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>8 min read</span></div><h3>How to build backlinks: 11 methods that still work</h3></a>
+      <a class="img-story top" href="/resources/link-building-tools/"><div class="thumb"><img class="art" src="/assets/covers/link-building-tools.jpg" alt=""></div><div class="meta"><span class="cat">Tool</span><span>8 min read</span></div><h3>The best link building tools, sorted by the job they do</h3></a>
+      <a class="img-story top" href="/resources/content-strategy/"><div class="thumb"><img class="art" src="/assets/covers/content-strategy.jpg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>14 min read</span></div><h3>Content strategy: a framework, a worked example and a template</h3></a>
+    </div>
+  </section>
+
+  <p class="footer">© <span data-year></span> Zahida Misher</p>
+</main>
+
+<script src="/app.js?v=5"></script>
+</body>
+</html>
