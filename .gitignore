@@ -6,3 +6,6 @@ news-desk/
 
 # private outreach lists (contact data, never deploy)
 outreach/
+
+# Wikipedia article drafts (working notes, not site pages)
+wikipedia-draft/
