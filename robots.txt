@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.misherwebmaster.com/sitemap.xml
+Sitemap: https://www.misherwebmaster.com/news-sitemap.xml
