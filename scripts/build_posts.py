@@ -367,10 +367,17 @@ def write_post(post, posts, live):
     out.append(f"""    </div>
   </section>
 
-  <p class="footer">© <span data-year></span> {NAME}</p>
+  <footer class="footer">
+    <p>© <span data-year></span> {NAME}</p>
+    <nav class="socials" aria-label="Misher Webmaster on social media">
+      <a class="ico sm hover-self" href="https://www.linkedin.com/in/misher/" rel="me noopener" target="_blank" aria-label="LinkedIn" data-icon="linkedin"></a>
+      <a class="ico sm hover-self" href="https://x.com/ZahidaMisher" rel="me noopener" target="_blank" aria-label="X" data-icon="xlogo"></a>
+      <a class="ico sm hover-self" href="https://www.instagram.com/misherwebmaster/" rel="me noopener" target="_blank" aria-label="Instagram" data-icon="instagram"></a>
+    </nav>
+  </footer>
 </main>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>
 """)
@@ -573,10 +580,17 @@ def write_resources(P):
     </div>
   </section>
 
-  <p class="footer">© <span data-year></span> {NAME}</p>
+  <footer class="footer">
+    <p>© <span data-year></span> {NAME}</p>
+    <nav class="socials" aria-label="Misher Webmaster on social media">
+      <a class="ico sm hover-self" href="https://www.linkedin.com/in/misher/" rel="me noopener" target="_blank" aria-label="LinkedIn" data-icon="linkedin"></a>
+      <a class="ico sm hover-self" href="https://x.com/ZahidaMisher" rel="me noopener" target="_blank" aria-label="X" data-icon="xlogo"></a>
+      <a class="ico sm hover-self" href="https://www.instagram.com/misherwebmaster/" rel="me noopener" target="_blank" aria-label="Instagram" data-icon="instagram"></a>
+    </nav>
+  </footer>
 </main>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>
 """
@@ -655,10 +669,17 @@ def write_archive_pages(items, first, base, folder, label, eyebrow, back_label, 
   </header>
 
 {section}
-  <p class="footer">© <span data-year></span> {NAME}</p>
+  <footer class="footer">
+    <p>© <span data-year></span> {NAME}</p>
+    <nav class="socials" aria-label="Misher Webmaster on social media">
+      <a class="ico sm hover-self" href="https://www.linkedin.com/in/misher/" rel="me noopener" target="_blank" aria-label="LinkedIn" data-icon="linkedin"></a>
+      <a class="ico sm hover-self" href="https://x.com/ZahidaMisher" rel="me noopener" target="_blank" aria-label="X" data-icon="xlogo"></a>
+      <a class="ico sm hover-self" href="https://www.instagram.com/misherwebmaster/" rel="me noopener" target="_blank" aria-label="Instagram" data-icon="instagram"></a>
+    </nav>
+  </footer>
 </main>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>
 """
@@ -864,10 +885,17 @@ def write_news(P):
     </div>
   </section>
 
-  <p class="footer">© <span data-year></span> {NAME}</p>
+  <footer class="footer">
+    <p>© <span data-year></span> {NAME}</p>
+    <nav class="socials" aria-label="Misher Webmaster on social media">
+      <a class="ico sm hover-self" href="https://www.linkedin.com/in/misher/" rel="me noopener" target="_blank" aria-label="LinkedIn" data-icon="linkedin"></a>
+      <a class="ico sm hover-self" href="https://x.com/ZahidaMisher" rel="me noopener" target="_blank" aria-label="X" data-icon="xlogo"></a>
+      <a class="ico sm hover-self" href="https://www.instagram.com/misherwebmaster/" rel="me noopener" target="_blank" aria-label="Instagram" data-icon="instagram"></a>
+    </nav>
+  </footer>
 </main>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>
 """
@@ -1085,7 +1113,14 @@ def write_authors(P):
                  f'data-name="{escape(au["name"])}" data-niche="{escape(au["niche"])}">\n' + "".join(pages) + "    </article>\n")
     html += f"""  </div>
 
-  <p class="footer">© <span data-year></span> {NAME}</p>
+  <footer class="footer">
+    <p>© <span data-year></span> {NAME}</p>
+    <nav class="socials" aria-label="Misher Webmaster on social media">
+      <a class="ico sm hover-self" href="https://www.linkedin.com/in/misher/" rel="me noopener" target="_blank" aria-label="LinkedIn" data-icon="linkedin"></a>
+      <a class="ico sm hover-self" href="https://x.com/ZahidaMisher" rel="me noopener" target="_blank" aria-label="X" data-icon="xlogo"></a>
+      <a class="ico sm hover-self" href="https://www.instagram.com/misherwebmaster/" rel="me noopener" target="_blank" aria-label="Instagram" data-icon="instagram"></a>
+    </nav>
+  </footer>
 </main>
 
 <!-- The reading room: the opened book lives here -->
@@ -1104,7 +1139,7 @@ def write_authors(P):
   </div>
 </div>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=7"></script>
 <script src="authors.js?v=4"></script>
 </body>
 </html>
