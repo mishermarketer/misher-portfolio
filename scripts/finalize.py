@@ -143,6 +143,45 @@ def llms_section(url):
     return "About"
 
 
+# Google News sitemap: SEO Zombie posts first published in the last two days, as
+# Google asks. https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap
+# It is rebuilt on every run, so older posts drop out as the site is rebuilt.
+NEWS_PUBLICATION = "Misher Webmaster"
+
+
+def news_time(iso):
+    """datePublished as an aware datetime; a bare date counts as midnight UTC."""
+    t = datetime.datetime.fromisoformat(iso if "T" in iso else iso + "T00:00:00+00:00")
+    return t if t.tzinfo else t.replace(tzinfo=datetime.timezone.utc)
+
+
+def write_news_sitemap(pages):
+    cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=48)
+    entries = []
+    for url, path in pages:
+        if not url.startswith(NEWS_DIR) or url == NEWS_DIR or url.startswith(NEWS_DIR + "page/"):
+            continue
+        s = path.read_text()
+        pub = re.search(r'"datePublished": "([^"]+)"', s)
+        head = re.search(r'"headline": "((?:[^"\\]|\\.)*)"', s)
+        if not pub or not head or news_time(pub.group(1)) < cutoff:
+            continue
+        title = html_lib.escape(json.loads(f'"{head.group(1)}"'), quote=False)
+        entries.append((pub.group(1), url, title))
+    entries.sort(reverse=True)
+    (ROOT / "news-sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
+        '        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
+        + "".join(f"  <url>\n    <loc>{SITE_URL}{url}</loc>\n    <news:news>\n"
+                  f"      <news:publication><news:name>{NEWS_PUBLICATION}</news:name>"
+                  f"<news:language>en</news:language></news:publication>\n"
+                  f"      <news:publication_date>{pub}</news:publication_date>\n"
+                  f"      <news:title>{title}</news:title>\n    </news:news>\n  </url>\n"
+                  for pub, url, title in entries[:1000])
+        + "</urlset>\n")
+
+
 def write_llms(pages):
     groups = {name: [] for name in LLMS_SECTIONS}
     for url, path in pages:
@@ -259,8 +298,9 @@ def main():
         + "".join(f"  <url><loc>{SITE_URL}{u}</loc><lastmod>{lastmod(p)}</lastmod></url>\n"
                   for u, p in pages)
         + "</urlset>\n")
+    write_news_sitemap(pages)
     (ROOT / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
+        f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\nSitemap: {SITE_URL}/news-sitemap.xml\n")
     redirects = [{"source": f"/{old}.html", "destination": new, "permanent": True}
                  for old, new in sorted(old_to_new.items())]
     redirects += [{"source": old, "destination": new, "permanent": True} for old, new in MOVED.items()]

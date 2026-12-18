@@ -26,6 +26,7 @@ import markdown
 ROOT = Path(__file__).resolve().parent.parent
 SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / "Documents/Dakyanusi/blogs/portfolio-seo"
 NAME = "Zahida Misher"
+AI_PREVIEW = 8  # stories shown per author on /authors/ before "Show all"
 PUBLISHED = ("2026-12-16", "16 Dec 2026")
 # Posts that went out after the first day carry their own publish date.
 PUBLISH_DATES = {
@@ -52,6 +53,8 @@ POSTS = [
     # SEO Zombie news, newest last.
     "google-serpapi-lawsuit", "chatgpt-business-hub-auto-publish", "google-december-2026-core-update",
     "google-search-sign-in-wall", "google-january-2027-core-update",
+    # 18 Dec 2026 news.
+    "google-uk-cma-indexing-appeal", "google-algorithmic-deindexing", "newsweek-openai-lawsuit",
 ]
 
 CAT_LABEL = {"guide": "Guide", "tool": "Tool", "note": "Note", "freebie": "Freebie", "news": "News"}
@@ -228,8 +231,15 @@ def schema(post, faqs):
                "datePublished": post["published"], "dateModified": post["modified"], "image": f"assets/{post['art']}",
                "author": author_schema(post)}
     if news:
-        article["publisher"] = {"@type": "Person", "name": NAME, "url": "about.html"}
-        article["articleSection"] = "SEO Zombie"
+        # Google's Article structured data guidance for news: dates with a timezone,
+        # images in 16:9, 4:3 and 1:1, the publisher as an organization, and the page itself.
+        # https://developers.google.com/search/docs/appearance/structured-data/article
+        cover = post["art"][:-len(".jpg")]
+        article.update(
+            datePublished=post["published"] + NEWS_TIME, dateModified=post["modified"] + NEWS_TIME,
+            image=[{"@type": "ImageObject", "url": f"assets/{cover}{suffix}.jpg"} for suffix in ("", "-4x3", "-1x1")],
+            url=f"{post['slug']}.html", mainEntityOfPage={"@type": "WebPage", "@id": f"{post['slug']}.html"},
+            publisher=NEWS_PUBLISHER, articleSection="SEO Zombie", inLanguage="en", isAccessibleForFree=True)
     graph = [article, {"@type": "BreadcrumbList", "itemListElement": crumbs}]
     if faqs:
         graph.append({"@type": "FAQPage", "mainEntity": [
@@ -656,9 +666,13 @@ def write_archive_pages(items, first, base, folder, label, eyebrow, back_label, 
 # The News chip on Resources opens this page (/resources/seo-zombie/).
 # Primary keyword: "seo is dead".
 NEWS_SLUG = "seo-zombie"
+# Publish time for news dates in structured data (front matter carries only the day).
+NEWS_TIME = "T09:00:00+05:00"
+NEWS_PUBLISHER = {"@type": "Organization", "name": "Misher Webmaster", "url": "index.html",
+                  "logo": {"@type": "ImageObject", "url": "assets/logo-spider.svg"}}
 # Slugs of published news posts (from POSTS). The newest lead the page,
 # 8 to a page, newest first; older ones go to /resources/seo-zombie/page/<n>/.
-NEWS_POSTS = ["google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit"]
+NEWS_POSTS = ["newsweek-openai-lawsuit", "google-algorithmic-deindexing", "google-uk-cma-indexing-appeal", "google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit"]
 NEWS_BEATS = [("algorithm", "chart", "Algorithm weather",
                "Core and spam updates, ranking volatility and what Google actually confirmed."),
               ("ai", "search", "AI search",
@@ -976,25 +990,43 @@ def write_authors(P):
     <p class="shelf-hint muted">Click a book to open it</p>
   </section>
 
-  <!-- Every author's posts as plain links: readable without opening a book, and crawlable. -->
-  <section class="card author-index reveal" data-no-tilt aria-labelledby="by-author">
+  <!-- Every author's posts as plain links: readable without opening a book, and crawlable.
+       Without JS every panel shows; authors.js turns the row of people into tabs. -->
+  <section class="card author-index reveal" data-no-tilt aria-labelledby="by-author" data-author-index>
     <h2 class="col-head" id="by-author">Everything they’ve written</h2>
-    <div class="author-cols">
+    <div class="ai-tabs" role="tablist" aria-label="Pick an author" hidden>
+"""
+    for i, au in enumerate(AUTHORS):
+        n = len(au["posts"])
+        tabindex = "" if i == 0 else ' tabindex="-1"'
+        html += (f'      <button class="ai-tab" type="button" role="tab" id="ai-tab-{au["slug"]}" '
+                 f'aria-controls="ai-panel-{au["slug"]}" aria-selected="{"true" if i == 0 else "false"}"'
+                 f'{tabindex}>'
+                 f'<img src="assets/authors/{au["slug"]}.jpg" alt="" width="44" height="44" loading="lazy">'
+                 f'<span><strong>{escape(au["name"])}</strong>'
+                 f'<span class="ai-count">{n if n else "New"}{"" if not n else (" story" if n == 1 else " stories")}</span></span></button>\n')
+    html += """    </div>
 """
     for au in AUTHORS:
         n = len(au["posts"])
+        first = escape(au["name"].split()[0])
         rows = "".join(f'          <li><a href="{p["slug"]}.html"><span class="meta"><span class="cat">{CAT_LABEL[p["cat"]]}</span>'
                        f'<span>{p["date_label"]}</span></span><span class="ai-title">{escape(p["h1"])}</span></a></li>\n'
                        for p in au["posts"])
-        body = (f'        <ul>\n{rows}        </ul>\n' if n else
-                f'        <p class="muted">{escape(au["name"].split()[0])}’s first story is on the way.</p>\n')
-        html += (f'      <div class="author-col">\n'
-                 f'        <a class="ai-head" href="#{au["slug"]}" data-open-book="{au["slug"]}">'
-                 f'<img src="assets/authors/{au["slug"]}.jpg" alt="" width="48" height="48" loading="lazy">'
-                 f'<span><strong>{escape(au["name"])}</strong><span class="muted">{escape(au["niche"])} · '
-                 f'{n} {"story" if n == 1 else "stories"}</span></span></a>\n' + body + '      </div>\n')
-    html += """    </div>
-  </section>
+        more = (f'        <button class="ai-more" type="button" data-ai-more hidden>Show all {n} stories</button>\n'
+                if n > AI_PREVIEW else "")
+        body = (f'        <ul class="ai-list">\n{rows}        </ul>\n{more}' if n else
+                f'        <div class="ai-empty"><p class="ai-empty-title">Chapter one is being written</p>'
+                f'<p class="muted">{first}’s first pieces for Search Notes and SEO Zombie are on the way. '
+                f'Open the book to meet {first} in the meantime.</p></div>\n')
+        html += (f'      <div class="ai-panel" id="ai-panel-{au["slug"]}" role="tabpanel" aria-labelledby="ai-tab-{au["slug"]}">\n'
+                 f'        <div class="ai-head">'
+                 f'<img src="assets/authors/{au["slug"]}.jpg" alt="" width="64" height="64" loading="lazy">'
+                 f'<span class="ai-who"><strong>{escape(au["name"])}</strong><span class="muted">{escape(au["niche"])} · '
+                 f'{n} {"story" if n == 1 else "stories"}</span></span>'
+                 f'<a class="ai-book" href="#{au["slug"]}" data-open-book="{au["slug"]}">Open {first}’s book →</a></div>\n'
+                 + body + '      </div>\n')
+    html += """  </section>
 
   <!-- Book pages: read by authors.js, and the plain-HTML version of each book. -->
   <div class="book-src" hidden>
