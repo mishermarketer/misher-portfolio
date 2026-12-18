@@ -87,7 +87,11 @@ img { max-width: 100%; display: block; }
 /* ============ Layout ============ */
 .wrap { max-width: 720px; margin: 0 auto; padding: 112px 20px 80px; display: flex; flex-direction: column; gap: 16px; }
 .wrap.center { min-height: 100vh; justify-content: center; padding-top: 96px; }
-.footer { text-align: center; font-size: 13px; color: #F3DCEA; padding: 8px 0 0; }
+.footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 13px; color: #F3DCEA; padding: 8px 4px 0; }
+.footer p { margin: 0; }
+.socials { display: flex; gap: 10px; }
+.socials .ico { text-decoration: none; }
+.socials .ico:focus-visible { outline: 2px solid #FFD2BB; outline-offset: 3px; }
 
 /* ============ Flat black card (with hover tilt) ============ */
 .card {

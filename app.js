@@ -41,6 +41,8 @@
     target: '<circle cx="12" cy="12" r="10" fill="' + O + '"/><circle cx="12" cy="12" r="6" fill="#F4EEF2"/><circle cx="12" cy="12" r="3" fill="' + A + '"/>' + shine("M5.4 9.6a7 7 0 0 1 4-4.2"),
     x: '<circle cx="12" cy="12" r="10" fill="' + O + '"/><path d="M8 7.5l8 9M16 7.5l-8 9" stroke="' + A + '" stroke-width="2.6" stroke-linecap="round"/>' + shine("M5.4 9.6a7 7 0 0 1 4-4.2"),
     linkedin: '<rect x="2" y="2" width="20" height="20" rx="6" fill="' + O + '"/><circle cx="7.5" cy="7.6" r="1.8" fill="' + A + '"/><path d="M7.5 11v6M11.5 17v-6M11.5 13.6a2.8 2.8 0 0 1 5.5 0V17" fill="none" stroke="' + A + '" stroke-width="2.4" stroke-linecap="round"/>' + shine("M5 4.6h3"),
+    xlogo: '<rect x="2" y="2" width="20" height="20" rx="6" fill="' + O + '"/><path d="M6.6 6.5h3.3l7.5 11h-3.3z" fill="' + A + '"/><path d="M16.8 6.5 7.2 17.5" fill="none" stroke="#F3E7F1" stroke-width="1.8" stroke-linecap="round"/>' + shine("M5 4.6h3"),
+    instagram: '<rect x="2" y="2" width="20" height="20" rx="6" fill="' + O + '"/><rect x="6" y="6" width="12" height="12" rx="4" fill="none" stroke="' + A + '" stroke-width="2.2"/><circle cx="12" cy="12" r="2.7" fill="' + A + '"/><circle cx="16.3" cy="7.7" r="1.1" fill="' + A + '"/>' + shine("M5 4.6h3"),
     code: '<rect x="2" y="4" width="20" height="16" rx="5" fill="' + O + '"/><path d="M9 9l-3 3 3 3M15 9l3 3-3 3" fill="none" stroke="' + A + '" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>' + shine("M5 6.6h4")
   };
 
