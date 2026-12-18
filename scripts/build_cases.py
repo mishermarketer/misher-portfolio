@@ -636,7 +636,7 @@ srows = "\n".join(
     for cat, client, t, d, url in SAMPLES)
 page("case-writing", **nav("case-writing"),
      title="Selected writing: SEO content across AI, logistics, finance and more",
-     desc="Published articles by Zahida Misher for ImagineArt, Khaleej Times, GPX.co, Logistimatics, Habib University, Pocket Risk and Qordata.",
+     desc="Published articles by Misher Webmaster for ImagineArt, Khaleej Times, GPX.co, Logistimatics, Habib University, Pocket Risk and Qordata.",
      eyebrow="Writing samples · 2022 – 2026",
      h1="Selected writing",
      intro="Strategy is lovely, but at some point somebody has to write the thing. That’s been me, for AI startups, a UAE news site, GPS hardware brands, a university and a fintech. One week it’s satellite navigation, the next it’s modest fashion, then a head-to-head between two AI models. The audience changes every time. The job doesn’t: find out what the reader is really asking, answer it <em>fast</em>, and make them glad they clicked.",

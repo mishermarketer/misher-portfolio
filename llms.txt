@@ -6,10 +6,10 @@ The site has four parts: SEO services, case studies (Work), Search Notes (guides
 
 ## About
 
-- [Home](https://www.misherwebmaster.com/): Zahida Misher is an SEO and content strategist who helps brands grow organic traffic in Google and AI search.
+- [Home](https://www.misherwebmaster.com/): Misher Webmaster is an SEO and content strategist who helps brands grow organic traffic in Google and AI search.
 - [About](https://www.misherwebmaster.com/about/): Misher Webmaster (Zahida Misher) is an SEO and content strategist who builds topical authority for brands in Google and AI search. Process, experience and tools.
 - [Authors](https://www.misherwebmaster.com/authors/): Meet the authors of Search Notes and SEO Zombie: SEO, content, growth, product engineering and creative technology. Pick a book off the shelf to read their bio and everything they’ve written.
-- [Contact](https://www.misherwebmaster.com/contact/): Get in touch with Zahida Misher about SEO audits, content strategy or an ongoing content program. Free 30-minute call, replies within one working day.
+- [Contact](https://www.misherwebmaster.com/contact/): Get in touch with Misher Webmaster about SEO audits, content strategy or an ongoing content program. Free 30-minute call, replies within one working day.
 
 ## SEO services
 
@@ -31,7 +31,7 @@ The site has four parts: SEO services, case studies (Work), Search Notes (guides
 
 ## Case studies
 
-- [Work: all case studies](https://www.misherwebmaster.com/work/): SEO case studies by Zahida Misher: 270K to 1.55M monthly visits at ImagineArt, a manual action recovery, ~4× local traffic and programmatic SEO.
+- [Work: all case studies](https://www.misherwebmaster.com/work/): SEO case studies by Misher Webmaster: 270K to 1.55M monthly visits at ImagineArt, a manual action recovery, ~4× local traffic and programmatic SEO.
 - [Chatly: an SEO strategy for an AI chat app](https://www.misherwebmaster.com/work/chatly/): The SEO strategy I built for Chatly (chatlyai.app): a competitor-mapped site architecture, six page templates, 96 model cluster blogs and a KD-first keyword library.
 - [Downtown Dental Nashville: 4× organic traffic in six months](https://www.misherwebmaster.com/work/downtown-dental/): How topic clusters, schema and AI-search-ready content took a downtown Nashville dental practice from about 580 to 2,300+ organic visits a month, with 112 top-3 rankings and zero ad spend.
 - [ImagineArt Image Studio: programmatic SEO for 134 tool pages](https://www.misherwebmaster.com/work/imagineart-programmatic-seo/): How a template, a 30-rule writing checklist and a KD-first keyword plan put 31 of 134 ImagineArt Image Studio tool pages in Google’s top three.
@@ -39,11 +39,11 @@ The site has four parts: SEO services, case studies (Work), Search Notes (guides
 - [ImagineArt: 270K to 1.55M organic visits a month](https://www.misherwebmaster.com/work/imagineart/): How content systems, model pages and a weekly audit rhythm helped grow imagine.art from about 270K to 1.55M organic visits a month in a year, with 5.25M clicks from Google.
 - [22 SEO teardowns: how small sites win page one](https://www.misherwebmaster.com/work/seo-teardowns/): I analysed 220 page-one results across 11 industries and found 22 independent sites with DR 60 or lower that beat big brands. Here are the five patterns behind them.
 - [ViOS Coworking Athens: audit, roadmap and a 16-article content program](https://www.misherwebmaster.com/work/vios/): How an audit, a four-week roadmap and 16 articles across four pillars gave ViOS Coworking its best organic month of 2026, up 39% month on month.
-- [Selected writing: SEO content across AI, logistics, finance and more](https://www.misherwebmaster.com/work/writing/): Published articles by Zahida Misher for ImagineArt, Khaleej Times, GPX.co, Logistimatics, Habib University, Pocket Risk and Qordata.
+- [Selected writing: SEO content across AI, logistics, finance and more](https://www.misherwebmaster.com/work/writing/): Published articles by Misher Webmaster for ImagineArt, Khaleej Times, GPX.co, Logistimatics, Habib University, Pocket Risk and Qordata.
 
 ## Search Notes: guides
 
-- [Search Notes: all guides](https://www.misherwebmaster.com/resources/): Search Notes: guides, tool comparisons, notes and free templates on SEO and content strategy from Zahida Misher.
+- [Search Notes: all guides](https://www.misherwebmaster.com/resources/): Search Notes: guides, tool comparisons, notes and free templates on SEO and content strategy from Misher Webmaster.
 - [17 blog post examples and what makes each one work](https://www.misherwebmaster.com/resources/blog-post-examples/): 17 blog post examples sorted by type, from how-to guides and data studies to essays and postmortems, with the one thing worth copying from each post.
 - [How to check internal links on any website (free)](https://www.misherwebmaster.com/resources/check-internal-links/): How to check internal links on one page or a whole site with free tools, which problems to look for first, and how to fix orphan pages and broken links.
 - [How to do a content audit: keep, refresh, merge or delete](https://www.misherwebmaster.com/resources/content-audit/): A step-by-step content audit that ends in one decision per URL: keep, refresh, merge or delete. Includes the decision rules and a spreadsheet template.
