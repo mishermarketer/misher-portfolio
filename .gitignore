@@ -3,3 +3,6 @@ __pycache__/
 
 # Daily SEO/AEO/GEO news-desk shortlists (working notes, not site pages)
 news-desk/
+
+# private outreach lists (contact data, never deploy)
+outreach/
