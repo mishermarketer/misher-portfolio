@@ -226,6 +226,43 @@
     });
   });
 
+  // "Everything they've written": the row of people becomes tabs.
+  var idx = document.querySelector("[data-author-index]");
+  if (idx) {
+    var tabs = Array.prototype.slice.call(idx.querySelectorAll('[role="tab"]'));
+    var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute("aria-controls")); });
+    idx.classList.add("is-tabs");
+    idx.querySelector('[role="tablist"]').hidden = false;
+    panels.forEach(function (p) {
+      var more = p.querySelector("[data-ai-more]");
+      if (!more) return;
+      p.classList.add("is-collapsed");
+      more.hidden = false;
+      more.addEventListener("click", function () { p.classList.remove("is-collapsed"); more.hidden = true; });
+    });
+    var select = function (i, focus) {
+      tabs.forEach(function (t, j) {
+        var on = i === j;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+        panels[j].hidden = !on;
+        panels[j].classList.toggle("is-in", on && !reduce);
+      });
+      if (focus) tabs[i].focus();
+    };
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { select(i); });
+      t.addEventListener("keydown", function (e) {
+        var k = e.key, n = tabs.length;
+        if (k === "ArrowRight" || k === "ArrowDown") { e.preventDefault(); select((i + 1) % n, true); }
+        else if (k === "ArrowLeft" || k === "ArrowUp") { e.preventDefault(); select((i - 1 + n) % n, true); }
+        else if (k === "Home") { e.preventDefault(); select(0, true); }
+        else if (k === "End") { e.preventDefault(); select(n - 1, true); }
+      });
+    });
+    select(0);
+  }
+
   // Deep link: /authors/#zahida-misher opens that book.
   var hashLink = location.hash && document.querySelector('[data-shelf] [data-book="' + location.hash.slice(1) + '"]');
   if (hashLink) {

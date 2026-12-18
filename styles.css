@@ -907,19 +907,73 @@ a.chip { text-decoration: none; }
 .search-results mark { background: none; color: var(--amber); }
 
 /* ============ Authors: everything they've written ============ */
-.author-index { padding: 26px 28px; }
-.author-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px 26px; align-items: start; }
-.ai-head { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
-.ai-head img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; flex: none; }
-.ai-head strong { display: block; font-size: 17px; }
-.ai-head .muted { display: block; font-size: 13px; }
-.ai-head:hover strong { color: var(--amber); }
-.author-col ul { list-style: none; margin: 0; padding: 0; }
-.author-col li + li { border-top: 1px solid var(--line); }
-.author-col li a { display: flex; flex-direction: column; gap: 4px; padding: 11px 0; }
-.ai-title { font-family: var(--serif); font-size: 18px; line-height: 1.2; transition: color .2s; }
-.author-col li a:hover .ai-title { color: var(--amber); }
-.author-col > p { margin-top: 12px; font-size: 14px; }
+/* One row of people (tabs), one shared story list: every author gets the same
+   weight, however many stories they have. Without JS all panels stack. */
+.author-index { padding: 26px 28px 30px; }
+.ai-tabs { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 10px; margin-bottom: 22px; }
+.ai-tab {
+  display: flex; align-items: center; gap: 12px; padding: 10px 14px 10px 10px; text-align: left;
+  font: inherit; color: var(--ink); cursor: pointer;
+  background: rgba(255, 255, 255, .03); border: 1px solid var(--line); border-radius: 999px;
+  transition: background .2s, border-color .2s, transform .2s;
+}
+.ai-tab img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; filter: grayscale(.55); opacity: .8; transition: filter .2s, opacity .2s; }
+.ai-tab strong { display: block; font-size: 15px; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ai-tab > span { min-width: 0; }
+.ai-count { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); margin-top: 2px; }
+.ai-tab:hover { background: rgba(255, 255, 255, .06); transform: translateY(-1px); }
+.ai-tab:hover img { filter: none; opacity: 1; }
+.ai-tab[aria-selected="true"] { background: rgba(255, 133, 82, .1); border-color: rgba(255, 133, 82, .55); }
+.ai-tab[aria-selected="true"] img { filter: none; opacity: 1; box-shadow: 0 0 0 2px var(--amber); }
+.ai-tab[aria-selected="true"] .ai-count { color: var(--amber); }
+.ai-tab:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+
+.ai-panel + .ai-panel { margin-top: 34px; }
+.author-index.is-tabs .ai-panel + .ai-panel { margin-top: 0; }
+.author-index.is-tabs .ai-panel[hidden] { display: none; }
+.ai-panel.is-in { animation: ai-in .35s ease both; }
+@keyframes ai-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+.ai-head { display: flex; align-items: center; gap: 16px; padding: 4px 0 18px; border-bottom: 1px solid var(--line); }
+.ai-head img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; }
+.ai-who { flex: 1; min-width: 0; }
+.ai-who strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.05; }
+.ai-who .muted { display: block; font-size: 14px; margin-top: 4px; }
+.ai-book { flex: none; font-size: 14px; font-weight: 700; color: var(--amber); padding: 9px 16px; border: 1px solid rgba(255, 133, 82, .4); border-radius: 999px; transition: background .2s; }
+.ai-book:hover { background: rgba(255, 133, 82, .12); color: var(--amber); }
+
+.ai-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+.ai-list li { border-bottom: 1px solid var(--line); }
+.ai-list li a { display: flex; flex-direction: column; gap: 6px; padding: 16px 0; height: 100%; }
+.ai-title { font-family: var(--serif); font-size: 21px; line-height: 1.2; transition: color .2s; }
+.ai-list li a:hover .ai-title { color: var(--amber); }
+.ai-panel.is-collapsed .ai-list li:nth-child(n+9) { display: none; }
+.ai-more {
+  display: block; margin: 20px auto 0; padding: 10px 22px; cursor: pointer;
+  font: 700 14px var(--sans); color: var(--ink);
+  background: rgba(255, 255, 255, .05); border: 1px solid var(--line); border-radius: 999px; transition: background .2s;
+}
+.ai-more:hover { background: rgba(255, 255, 255, .1); }
+
+.ai-empty { padding: 34px 0 10px; max-width: 520px; }
+.ai-empty-title { font-family: var(--serif); font-size: 26px; margin: 0 0 8px; }
+.ai-empty .muted { margin: 0; font-size: 15px; }
+
+@media (max-width: 1120px) {
+  .ai-last { display: none; }
+}
+@media (max-width: 720px) {
+  .author-index { padding: 22px 18px 24px; }
+  .ai-tabs { grid-auto-columns: max-content; overflow-x: auto; scrollbar-width: none; margin: -3px -18px 15px; padding: 3px 18px; }
+  .ai-tabs::-webkit-scrollbar { display: none; }
+  .ai-list { grid-template-columns: 1fr; }
+  .ai-head { flex-wrap: wrap; }
+  .ai-head { gap: 14px; }
+  .ai-head img { width: 56px; height: 56px; }
+  .ai-who { flex: 1 1 calc(100% - 70px); }
+  .ai-book { margin-left: 70px; padding: 7px 14px; font-size: 13px; }
+  .ai-who strong { font-size: 26px; }
+}
 
 /* Seven nav items need a tighter pill on small phones (7 × 48px is wider than 360px) */
 @media (max-width: 420px) {
