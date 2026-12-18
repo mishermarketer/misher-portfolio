@@ -206,17 +206,54 @@ def news_article(s):
     return None
 
 
+FEED_SUMMARY_MIN, FEED_SUMMARY_MAX = 300, 700  # Flipboard asks for 300+ characters
+
+
+def feed_summary(s, fallback):
+    """Opening paragraphs of the article as plain text, cut at a sentence once it
+    passes FEED_SUMMARY_MIN characters; the meta description if there are none."""
+    body = re.search(r'<article\b[^>]*>(.*?)</article>', s, re.S)
+    text = ""
+    for para in re.findall(r'<p\b[^>]*>(.*?)</p>', body.group(1) if body else "", re.S):
+        if para.strip().startswith("<em>"):  # "This is a developing story" notes
+            continue
+        plain = html_lib.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", para))).strip()
+        if plain:
+            text = f"{text} {plain}".strip()
+        if len(text) >= FEED_SUMMARY_MIN:
+            break
+    if len(text) < len(fallback):
+        return fallback
+    if len(text) > FEED_SUMMARY_MAX:
+        cut = text.rfind(". ", FEED_SUMMARY_MIN, FEED_SUMMARY_MAX)
+        text = text[:cut + 1] if cut > 0 else text[:FEED_SUMMARY_MAX].rsplit(" ", 1)[0] + "…"
+    return text
+
+
+def image_enclosure(url):
+    """(url, bytes, MIME type) for a cover image this site serves, else None."""
+    if not url.startswith(SITE_URL + "/"):
+        return None
+    path = ROOT / url[len(SITE_URL) + 1:]
+    types = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
+    if not path.is_file() or path.suffix.lower() not in types:
+        return None
+    return url, path.stat().st_size, types[path.suffix.lower()]
+
+
 def write_rss_feed(pages):
     esc = lambda v: html_lib.escape(v, quote=True)
     items = []
     for url, path in pages:
         if not url.startswith(NEWS_DIR) or url == NEWS_DIR or url.startswith(NEWS_DIR + "page/"):
             continue
-        art = news_article(path.read_text())
+        page = path.read_text()
+        art = news_article(page)
         if not art or not art.get("datePublished") or not art.get("headline"):
             continue
         images = art.get("image") or []
         image = images[0].get("url") if images and isinstance(images[0], dict) else None
+        art["summary"] = feed_summary(page, art.get("description", ""))
         items.append((news_time(art["datePublished"]), url, art, image))
     items.sort(key=lambda i: i[0], reverse=True)
     items = items[:FEED_LIMIT]
@@ -242,9 +279,14 @@ def write_rss_feed(pages):
         author = (art.get("author") or {}).get("name") if isinstance(art.get("author"), dict) else None
         if author:
             out.append(f"      <dc:creator>{esc(author)}</dc:creator>")
-        if art.get("description"):
-            out.append(f"      <description>{esc(art['description'])}</description>")
+        if art.get("summary"):
+            out.append(f"      <description>{esc(art['summary'])}</description>")
+        if art.get("articleSection"):
+            out.append(f"      <category>{esc(art['articleSection'])}</category>")
         if image:
+            enc = image_enclosure(image)
+            if enc:
+                out.append(f'      <enclosure url="{esc(enc[0])}" length="{enc[1]}" type="{enc[2]}"/>')
             out.append(f'      <media:content url="{esc(image)}" medium="image"/>')
         out.append("    </item>")
     out += ["  </channel>", "</rss>", ""]

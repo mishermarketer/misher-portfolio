@@ -13,7 +13,9 @@
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-algorithmic-deindexing/</guid>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Zahida Misher</dc:creator>
-      <description>A legitimate parts retailer went from 352,000 indexed pages to one, with no manual action. Glenn Gabe&#x27;s case study, what was tried, and the warning signs to watch.</description>
+      <description>A parts retailer that has traded online for more than 20 years has watched Google remove its site from the index almost entirely this year, falling from 352,000 indexed pages to one. There was no manual action and no message from Google. The case, published by consultant Glenn Gabe, shows what algorithmic deindexing looks like from the inside.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" length="130570" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>
     </item>
     <item>
@@ -22,7 +24,9 @@
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-uk-cma-indexing-appeal/</guid>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Shayan Shahzad</dc:creator>
-      <description>UK-facing sites that Google has manually removed from its index can now file an appeal under the CMA&#x27;s fair ranking rules. Who qualifies, what it doesn&#x27;t cover, and what to do.</description>
+      <description>Websites serving UK users that Google has manually removed from its search index now have a new way to challenge the decision. The appeal, which Google&#x27;s documentation says opened on December 17, exists because the UK&#x27;s competition regulator required it. Google added the option to its Search Central page on feedback and dispute resolution. Under a heading for the &quot;UK CMA indexing appeal&quot;, the page says: &quot;If your site provides web content, goods, or services to users in the United Kingdom and your site as a whole has been manually excluded from Google&#x27;s search index, you will be able to submit an appeal using this link starting on December 17, 2026.&quot;</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" length="110480" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>
     </item>
     <item>
@@ -31,7 +35,9 @@
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/newsweek-openai-lawsuit/</guid>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Iqra Asghar</dc:creator>
-      <description>Newsweek&#x27;s proposed class action asks a court to stop ChatGPT retrieving unlicensed news, not just to stop training on it. What it claims and why it matters for AI search.</description>
+      <description>Newsweek has filed a proposed class action against OpenAI on behalf of newspaper and magazine publishers that have not signed a licensing deal with the company. Beyond damages, it asks a federal court to stop ChatGPT from retrieving and displaying their articles, which would reach the search features that cite news sites.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
     </item>
     <item>
@@ -40,7 +46,9 @@
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-january-2027-core-update/</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Shayan Shahzad</dc:creator>
-      <description>Google has preannounced a January 2027 core update that targets freshness and longer, complex questions, while December&#x27;s update is still rolling out. What it said and what to do.</description>
+      <description>Google says its next core update will arrive in January 2027 and will focus on how its systems judge content, &quot;including freshness.&quot; It announced the update on Wednesday, while its December core update is still rolling out, leaving sites little time between the two. Google posted the preannouncement on its Search Status Dashboard at 2:51 p.m. Pacific time on December 16. The entry says the January 2027 core update &quot;focuses on improving how our systems evaluate content, including freshness, especially when people ask longer, more complex questions.&quot; It says the update &quot;is scheduled to be released in January 2027&quot; and gives no date.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" length="130570" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>
     </item>
     <item>
@@ -49,7 +57,9 @@
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-search-sign-in-wall/</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Nauman Chaudhry</dc:creator>
-      <description>Signed-out Google searches now hit a sign-in page after 30 results, so rank trackers can no longer see positions 31 to 100. What tool vendors found, and what to use instead.</description>
+      <description>Google has started showing a sign-in page to signed-out users who try to see search results beyond the first 30, according to several rank-tracking companies. Tools that check positions 31 to 100 are now showing old data or none. Google has not commented. The change appeared at about 00:25 UTC on December 16, according to Keyword.com and AccuRanker, which both track rankings by running Google searches without signing in. Signed-out requests for page 4 of the results, and beyond, now return a &quot;Sign in to continue&quot; page instead of results.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" length="110480" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>
     </item>
     <item>
@@ -58,7 +68,9 @@
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-business-hub-auto-publish/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Zahida Misher</dc:creator>
-      <description>OpenAI&#x27;s updated guide says ChatGPT Business Hub agents can go live three days after they are ready, before identity checks finish. What changed and what to do.</description>
+      <description>OpenAI has quietly changed how business agents go live in ChatGPT. Under its updated setup guide, an eligible agent is published three days after it is ready unless the owner stops it, and it can launch before identity verification is complete. OpenAI&#x27;s help article on setting up a business in ChatGPT now says: &quot;If Publish automatically is on, an eligible agent is scheduled to go live three days after it&#x27;s ready.&quot; The guide was edited on December 15, according to Search Engine Journal, which first reported the change. OpenAI has not announced it, and the change is not in ChatGPT&#x27;s release notes.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
     </item>
     <item>
@@ -67,7 +79,9 @@
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-december-2026-core-update/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Zahida Misher</dc:creator>
-      <description>Google&#x27;s December 2026 core update began on December 2, but Google only said so on December 16. Dates, what it targets, the spam update inside it, and what to do now.</description>
+      <description>Google&#x27;s December 2026 core update started on December 2, Google confirmed on Wednesday, two weeks after the rollout began. The late notice means the ranking swings many sites have seen this month, including through Google&#x27;s December spam update, came during a core update. At 8:35 a.m. Pacific time on December 16, Google added a line to its Search Status Dashboard: &quot;Released the December 2026 core update on December 2, 2026.&quot; The entry says the rollout &quot;may take up to 3 weeks to complete&quot; and that the update applies to all locations and languages where Google Search is available.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" length="130570" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>
     </item>
     <item>
@@ -76,7 +90,9 @@
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-serpapi-lawsuit/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Zahida Misher</dc:creator>
-      <description>Google has filed a third complaint against SerpApi after two dismissals, now naming Getty Images and Musixmatch. What the case says and why SEO tools are watching.</description>
+      <description>Google has taken a third run at SerpApi, the company whose scraped search results power many SEO rank trackers and, reportedly, AI chatbots. Its new complaint, filed after a judge dismissed the previous two, names the licensing partners whose content Google says was taken. Google filed a second amended complaint against SerpApi on December 10 in the US District Court for the Northern District of California, court records show. The case (No. 4:25-cv-10826), before Chief Judge Yvonne Gonzalez Rogers, accuses SerpApi of breaking the Digital Millennium Copyright Act by getting around SearchGuard, the system Google uses to block automated queries.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" length="110480" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>
     </item>
   </channel>
