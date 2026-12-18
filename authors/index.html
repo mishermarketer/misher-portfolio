@@ -94,13 +94,20 @@
     <p class="shelf-hint muted">Click a book to open it</p>
   </section>
 
-  <!-- Every author's posts as plain links: readable without opening a book, and crawlable. -->
-  <section class="card author-index reveal" data-no-tilt aria-labelledby="by-author">
+  <!-- Every author's posts as plain links: readable without opening a book, and crawlable.
+       Without JS every panel shows; authors.js turns the row of people into tabs. -->
+  <section class="card author-index reveal" data-no-tilt aria-labelledby="by-author" data-author-index>
     <h2 class="col-head" id="by-author">Everything they’ve written</h2>
-    <div class="author-cols">
-      <div class="author-col">
-        <a class="ai-head" href="#zahida-misher" data-open-book="zahida-misher"><img src="/assets/authors/zahida-misher.jpg" alt="" width="48" height="48" loading="lazy"><span><strong>Zahida Misher</strong><span class="muted">SEO, content &amp; growth · 33 stories</span></span></a>
-        <ul>
+    <div class="ai-tabs" role="tablist" aria-label="Pick an author" hidden>
+      <button class="ai-tab" type="button" role="tab" id="ai-tab-zahida-misher" aria-controls="ai-panel-zahida-misher" aria-selected="true"><img src="/assets/authors/zahida-misher.jpg" alt="" width="44" height="44" loading="lazy"><span><strong>Zahida<span class="ai-last"> Misher</span></strong><span class="ai-count">33 stories</span></span></button>
+      <button class="ai-tab" type="button" role="tab" id="ai-tab-nauman-chaudhry" aria-controls="ai-panel-nauman-chaudhry" aria-selected="false" tabindex="-1"><img src="/assets/authors/nauman-chaudhry.jpg" alt="" width="44" height="44" loading="lazy"><span><strong>Nauman<span class="ai-last"> Chaudhry</span></strong><span class="ai-count">2 stories</span></span></button>
+      <button class="ai-tab" type="button" role="tab" id="ai-tab-shayan-shahzad" aria-controls="ai-panel-shayan-shahzad" aria-selected="false" tabindex="-1"><img src="/assets/authors/shayan-shahzad.jpg" alt="" width="44" height="44" loading="lazy"><span><strong>Shayan<span class="ai-last"> Shahzad</span></strong><span class="ai-count">4 stories</span></span></button>
+      <button class="ai-tab" type="button" role="tab" id="ai-tab-jazib-ali" aria-controls="ai-panel-jazib-ali" aria-selected="false" tabindex="-1"><img src="/assets/authors/jazib-ali.jpg" alt="" width="44" height="44" loading="lazy"><span><strong>Jazib<span class="ai-last"> Ali</span></strong><span class="ai-count">New</span></span></button>
+      <button class="ai-tab" type="button" role="tab" id="ai-tab-iqra-asghar" aria-controls="ai-panel-iqra-asghar" aria-selected="false" tabindex="-1"><img src="/assets/authors/iqra-asghar.jpg" alt="" width="44" height="44" loading="lazy"><span><strong>Iqra<span class="ai-last"> Asghar</span></strong><span class="ai-count">1 story</span></span></button>
+    </div>
+      <div class="ai-panel" id="ai-panel-zahida-misher" role="tabpanel" aria-labelledby="ai-tab-zahida-misher">
+        <div class="ai-head"><img src="/assets/authors/zahida-misher.jpg" alt="" width="64" height="64" loading="lazy"><span class="ai-who"><strong>Zahida Misher</strong><span class="muted">SEO, content &amp; growth · 33 stories</span></span><a class="ai-book" href="#zahida-misher" data-open-book="zahida-misher">Open Zahida’s book →</a></div>
+        <ul class="ai-list">
           <li><a href="/resources/seo-zombie/google-algorithmic-deindexing/"><span class="meta"><span class="cat">News</span><span>18 Dec 2026</span></span><span class="ai-title">Google deindexed a 20-year-old retailer down to one page, with no manual action</span></a></li>
           <li><a href="/resources/seo-zombie/google-december-2026-core-update/"><span class="meta"><span class="cat">News</span><span>16 Dec 2026</span></span><span class="ai-title">Google&#x27;s December 2026 core update has been rolling out since December 2</span></a></li>
           <li><a href="/resources/seo-zombie/chatgpt-business-hub-auto-publish/"><span class="meta"><span class="cat">News</span><span>16 Dec 2026</span></span><span class="ai-title">ChatGPT Business Hub now publishes business agents automatically</span></a></li>
@@ -135,34 +142,34 @@
           <li><a href="/resources/how-to-do-seo-yourself/"><span class="meta"><span class="cat">Guide</span><span>16 Dec 2026</span></span><span class="ai-title">How to do SEO yourself: a step-by-step 90-day plan</span></a></li>
           <li><a href="/resources/content-strategy/"><span class="meta"><span class="cat">Guide</span><span>16 Dec 2026</span></span><span class="ai-title">Content strategy: a framework, a worked example and a template</span></a></li>
         </ul>
+        <button class="ai-more" type="button" data-ai-more hidden>Show all 33 stories</button>
       </div>
-      <div class="author-col">
-        <a class="ai-head" href="#nauman-chaudhry" data-open-book="nauman-chaudhry"><img src="/assets/authors/nauman-chaudhry.jpg" alt="" width="48" height="48" loading="lazy"><span><strong>Nauman Chaudhry</strong><span class="muted">Product engineering · 2 stories</span></span></a>
-        <ul>
+      <div class="ai-panel" id="ai-panel-nauman-chaudhry" role="tabpanel" aria-labelledby="ai-tab-nauman-chaudhry">
+        <div class="ai-head"><img src="/assets/authors/nauman-chaudhry.jpg" alt="" width="64" height="64" loading="lazy"><span class="ai-who"><strong>Nauman Chaudhry</strong><span class="muted">Product engineering · 2 stories</span></span><a class="ai-book" href="#nauman-chaudhry" data-open-book="nauman-chaudhry">Open Nauman’s book →</a></div>
+        <ul class="ai-list">
           <li><a href="/resources/seo-zombie/google-search-sign-in-wall/"><span class="meta"><span class="cat">News</span><span>17 Dec 2026</span></span><span class="ai-title">Google now asks signed-out searchers to sign in after result 30, cutting rank trackers off</span></a></li>
           <li><a href="/resources/check-internal-links/"><span class="meta"><span class="cat">Guide</span><span>17 Dec 2026</span></span><span class="ai-title">How to check internal links on any website</span></a></li>
         </ul>
       </div>
-      <div class="author-col">
-        <a class="ai-head" href="#shayan-shahzad" data-open-book="shayan-shahzad"><img src="/assets/authors/shayan-shahzad.jpg" alt="" width="48" height="48" loading="lazy"><span><strong>Shayan Shahzad</strong><span class="muted">Organic growth &amp; SEO · 4 stories</span></span></a>
-        <ul>
+      <div class="ai-panel" id="ai-panel-shayan-shahzad" role="tabpanel" aria-labelledby="ai-tab-shayan-shahzad">
+        <div class="ai-head"><img src="/assets/authors/shayan-shahzad.jpg" alt="" width="64" height="64" loading="lazy"><span class="ai-who"><strong>Shayan Shahzad</strong><span class="muted">Organic growth &amp; SEO · 4 stories</span></span><a class="ai-book" href="#shayan-shahzad" data-open-book="shayan-shahzad">Open Shayan’s book →</a></div>
+        <ul class="ai-list">
           <li><a href="/resources/seo-zombie/google-uk-cma-indexing-appeal/"><span class="meta"><span class="cat">News</span><span>18 Dec 2026</span></span><span class="ai-title">UK sites removed from Google&#x27;s index can now file a new appeal under competition rules</span></a></li>
           <li><a href="/resources/seo-zombie/google-january-2027-core-update/"><span class="meta"><span class="cat">News</span><span>17 Dec 2026</span></span><span class="ai-title">Google preannounces a January 2027 core update focused on freshness</span></a></li>
           <li><a href="/resources/local-seo-for-small-business/"><span class="meta"><span class="cat">Guide</span><span>17 Dec 2026</span></span><span class="ai-title">Local SEO for small business: the 20 things that matter</span></a></li>
           <li><a href="/resources/what-is-an-seo-report/"><span class="meta"><span class="cat">Note</span><span>16 Dec 2026</span></span><span class="ai-title">What is an SEO report? And how to read one</span></a></li>
         </ul>
       </div>
-      <div class="author-col">
-        <a class="ai-head" href="#jazib-ali" data-open-book="jazib-ali"><img src="/assets/authors/jazib-ali.jpg" alt="" width="48" height="48" loading="lazy"><span><strong>Jazib Ali</strong><span class="muted">Creative tech &amp; VFX · 0 stories</span></span></a>
-        <p class="muted">Jazib’s first story is on the way.</p>
+      <div class="ai-panel" id="ai-panel-jazib-ali" role="tabpanel" aria-labelledby="ai-tab-jazib-ali">
+        <div class="ai-head"><img src="/assets/authors/jazib-ali.jpg" alt="" width="64" height="64" loading="lazy"><span class="ai-who"><strong>Jazib Ali</strong><span class="muted">Creative tech &amp; VFX · 0 stories</span></span><a class="ai-book" href="#jazib-ali" data-open-book="jazib-ali">Open Jazib’s book →</a></div>
+        <div class="ai-empty"><p class="ai-empty-title">Chapter one is being written</p><p class="muted">Jazib’s first pieces for Search Notes and SEO Zombie are on the way. Open the book to meet Jazib in the meantime.</p></div>
       </div>
-      <div class="author-col">
-        <a class="ai-head" href="#iqra-asghar" data-open-book="iqra-asghar"><img src="/assets/authors/iqra-asghar.jpg" alt="" width="48" height="48" loading="lazy"><span><strong>Iqra Asghar</strong><span class="muted">Tips, client work &amp; news · 1 story</span></span></a>
-        <ul>
+      <div class="ai-panel" id="ai-panel-iqra-asghar" role="tabpanel" aria-labelledby="ai-tab-iqra-asghar">
+        <div class="ai-head"><img src="/assets/authors/iqra-asghar.jpg" alt="" width="64" height="64" loading="lazy"><span class="ai-who"><strong>Iqra Asghar</strong><span class="muted">Tips, client work &amp; news · 1 story</span></span><a class="ai-book" href="#iqra-asghar" data-open-book="iqra-asghar">Open Iqra’s book →</a></div>
+        <ul class="ai-list">
           <li><a href="/resources/seo-zombie/newsweek-openai-lawsuit/"><span class="meta"><span class="cat">News</span><span>18 Dec 2026</span></span><span class="ai-title">Newsweek sues OpenAI on behalf of every publisher without a licensing deal</span></a></li>
         </ul>
       </div>
-    </div>
   </section>
 
   <!-- Book pages: read by authors.js, and the plain-HTML version of each book. -->
@@ -254,6 +261,6 @@
 </div>
 
 <script src="/app.js?v=5"></script>
-<script src="/authors.js?v=3"></script>
+<script src="/authors.js?v=4"></script>
 </body>
 </html>

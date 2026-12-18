@@ -1003,7 +1003,7 @@ def write_authors(P):
                  f'aria-controls="ai-panel-{au["slug"]}" aria-selected="{"true" if i == 0 else "false"}"'
                  f'{tabindex}>'
                  f'<img src="assets/authors/{au["slug"]}.jpg" alt="" width="44" height="44" loading="lazy">'
-                 f'<span><strong>{escape(au["name"])}</strong>'
+                 f'<span><strong>{escape(au["name"].split()[0])}<span class="ai-last"> {escape(" ".join(au["name"].split()[1:]))}</span></strong>'
                  f'<span class="ai-count">{n if n else "New"}{"" if not n else (" story" if n == 1 else " stories")}</span></span></button>\n')
     html += """    </div>
 """
@@ -1091,7 +1091,7 @@ def write_authors(P):
 </div>
 
 <script src="app.js?v=5"></script>
-<script src="authors.js?v=3"></script>
+<script src="authors.js?v=4"></script>
 </body>
 </html>
 """
