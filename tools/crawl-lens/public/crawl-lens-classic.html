@@ -44,10 +44,10 @@
 <section class="lab" id="lab" hidden>
   <div class="stage-col">
     <div class="stage-bar">
-      <div class="target"><span class="chip" id="statusChip">…</span><span id="targetUrl" class="mono"></span></div>
+      <div class="target"><span class="pill" id="statusChip">…</span><span id="targetUrl" class="mono"></span></div>
       <div class="stage-tools">
-        <button type="button" class="tool" id="darkBtn" aria-pressed="true">Dark lens</button>
-        <button type="button" class="tool" id="skipBtn">Skip animation</button>
+        <button type="button" class="mini" id="darkBtn" aria-pressed="true">Dark lens</button>
+        <button type="button" class="mini" id="skipBtn">Skip animation</button>
       </div>
     </div>
     <div class="stage" id="stage">
@@ -58,7 +58,7 @@
             <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <g id="gLines"></g><g id="gBoxes"></g><g id="gLabels"></g>
-          <g id="spider" class="spider"><circle r="16" class="sp-ring"/><circle r="6" class="sp-core" filter="url(#glow)"/></g>
+          <g id="spider" class="spider idle"></g>
         </svg>
       </div>
       <div class="stage-wait" id="stageWait"><div class="pulse"></div><p id="waitMsg">Waking the spider…</p></div>
@@ -99,9 +99,9 @@
 </section>
 
 <footer class="foot">
-  <p>Prototype. It renders pages in headless Chrome on this machine, uses Google’s PageSpeed Insights for the official scores, and sends nothing anywhere else.</p>
+  <p><a href="/crawl-lens.html">Portfolio-branded version</a> · Prototype. It renders pages in headless Chrome on this machine, uses Google’s PageSpeed Insights for the official scores, and sends nothing anywhere else.</p>
 </footer>
 
-<script src="app.js"></script>
+<script src="crawl-lens.js"></script>
 </body>
 </html>

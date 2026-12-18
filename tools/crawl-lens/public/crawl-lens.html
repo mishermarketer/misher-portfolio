@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crawl Lens — watch a spider read your page · Zahida Misher</title>
+<meta name="description" content="A free SEO crawler by Misher Webmaster. Enter a URL or paste HTML, watch a spider crawl it, then get speed, crawlability and cloaking reports with fixes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/brand.css">
+</head>
+<body data-page="crawl">
+
+<main class="cl-wrap">
+
+  <!-- Hero + scan form -->
+  <section class="card hero-card cl-hero reveal" data-no-tilt>
+    <p class="status"><span class="dot" aria-hidden="true"></span>Prototype · a free crawler by Misher Webmaster</p>
+    <h1 class="hero-line cl-title">
+      Watch a <span class="c1">spider</span><span class="ico sm"><img src="/assets/logo-spider.svg" alt="" width="22" height="22"></span>
+      read your <span class="c2">page</span>, then fix what it <span class="c3">trips over</span>
+    </h1>
+    <p class="muted cl-lede">Enter a URL or paste HTML. You get three reports: speed, crawlability and cloaking. Every issue is pinned to its spot on the page and comes with a fix.</p>
+
+    <form id="scan" class="cl-form" autocomplete="off">
+      <div class="chips" role="tablist" aria-label="Input type">
+        <button type="button" role="tab" class="chip mode on" data-mode="url" aria-selected="true" aria-pressed="true">URL</button>
+        <button type="button" role="tab" class="chip mode" data-mode="html" aria-selected="false" aria-pressed="false">Paste HTML</button>
+      </div>
+      <div class="field" data-for="url">
+        <input id="url" name="url" type="text" inputmode="url" placeholder="https://yoursite.com/page" aria-label="Page URL" required>
+      </div>
+      <div class="field" data-for="html" hidden>
+        <textarea id="html" name="html" rows="7" placeholder="<!doctype html>&#10;<html>…paste the page source here…</html>" aria-label="Page HTML"></textarea>
+      </div>
+      <div class="cl-row">
+        <label class="check"><input type="checkbox" id="follow" checked> Check up to 25 internal links</label>
+        <button class="btn" type="submit" id="go"><span>Release the spider</span><span data-icon="open"></span></button>
+      </div>
+    </form>
+    <p class="err" id="err" role="alert" hidden></p>
+  </section>
+
+  <!-- Live crawl -->
+  <section class="cl-lab" id="lab" hidden>
+    <div class="card cl-stage-card" data-no-tilt>
+      <div class="stage-bar">
+        <div class="target"><span class="pill" id="statusChip">…</span><span id="targetUrl" class="mono"></span></div>
+        <div class="stage-tools">
+          <button type="button" class="mini" id="darkBtn" aria-pressed="true">Dark lens</button>
+          <button type="button" class="mini" id="skipBtn">Skip animation</button>
+        </div>
+      </div>
+      <div class="stage" id="stage">
+        <div class="canvas" id="canvas">
+          <img id="shot" alt="Screenshot of the scanned page">
+          <svg id="ov" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <defs>
+              <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+              <radialGradient id="spAb" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#FFD2BB"/><stop offset=".5" stop-color="#FF8552"/><stop offset="1" stop-color="#D9482F"/></radialGradient>
+              <linearGradient id="spTh" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#D45C9E"/><stop offset=".55" stop-color="#860E4E"/><stop offset="1" stop-color="#4E052D"/></linearGradient>
+            </defs>
+            <g id="gLines"></g><g id="gBoxes"></g><g id="gLabels"></g>
+            <g id="spider" class="spider idle"></g>
+          </svg>
+        </div>
+        <div class="stage-wait" id="stageWait"><img class="wait-spider" src="/assets/logo-spider.svg" alt=""><p id="waitMsg">Waking the spider…</p></div>
+      </div>
+      <ul class="legend" aria-label="Legend">
+        <li><i class="k-link"></i>Internal link</li><li><i class="k-ext"></i>External link</li><li><i class="k-heading"></i>Heading</li>
+        <li><i class="k-image"></i>Image</li><li><i class="k-jslink"></i>Fake link (no href)</li><li><i class="k-bad"></i>Broken / blocked</li>
+      </ul>
+    </div>
+
+    <aside class="card feed" data-no-tilt>
+      <div class="counts">
+        <div><b id="cLinks">0</b><span>links</span></div>
+        <div><b id="cHead">0</b><span>headings</span></div>
+        <div><b id="cImg">0</b><span>images</span></div>
+        <div><b id="cPages">0</b><span>pages</span></div>
+      </div>
+      <p class="eyebrow">Spider log</p>
+      <ol class="log mono" id="log"></ol>
+      <p class="eyebrow">Internal pages <span id="pagesNote"></span></p>
+      <ul class="pages" id="pages"><li class="muted">Nothing fetched yet</li></ul>
+    </aside>
+  </section>
+
+  <!-- Reports -->
+  <section class="cl-reports" id="reports" hidden>
+    <article class="card report" id="rPerf" data-no-tilt>
+      <header><span class="ico" data-icon="clock"></span><div><p class="eyebrow">A · Speed</p><h2>Page performance</h2></div></header>
+      <div class="body"><p class="muted loading">Measuring…</p></div>
+    </article>
+    <article class="card report" id="rCrawl" data-no-tilt>
+      <header><span class="ico" data-icon="search"></span><div><p class="eyebrow">B · Access</p><h2>Crawlability</h2></div></header>
+      <div class="body"><p class="muted loading">Checking…</p></div>
+    </article>
+    <article class="card report" id="rCloak" data-no-tilt>
+      <header><span class="ico" data-icon="target"></span><div><p class="eyebrow">C · Honesty</p><h2>Cloaking check</h2></div></header>
+      <div class="body"><p class="muted loading">Comparing versions…</p></div>
+    </article>
+  </section>
+
+  <p class="footer">Prototype by Zahida Misher. Pages are rendered in headless Chrome; official scores come from Google PageSpeed Insights. <a href="/crawl-lens-classic.html">Classic dark version</a></p>
+</main>
+
+<script src="/app.js"></script>
+<script src="/crawl-lens.js"></script>
+</body>
+</html>

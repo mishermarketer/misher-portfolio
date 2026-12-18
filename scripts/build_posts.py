@@ -25,7 +25,7 @@ import markdown
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / "Documents/Dakyanusi/blogs/portfolio-seo"
-NAME = "Zahida Misher"
+NAME = "Misher Webmaster"
 AI_PREVIEW = 8  # stories shown per author on /authors/ before "Show all"
 PUBLISHED = ("2026-12-16", "16 Dec 2026")
 # Posts that went out after the first day carry their own publish date.
@@ -255,6 +255,10 @@ def author_of(post):
 
 def author_schema(post):
     au = author_of(post)
+    if au["slug"] == "zahida-misher":
+        # The site owner: point at the one Person entity defined on /about/.
+        return {"@type": "Person", "@id": "https://www.misherwebmaster.com/about/#person",
+                "name": au["name"], "url": "https://www.misherwebmaster.com/about/"}
     person = {"@type": "Person", "name": au["name"], "url": f"authors.html#{au['slug']}"}
     if au["same_as"]:
         person["sameAs"] = au["same_as"]
@@ -872,15 +876,15 @@ def write_news(P):
 # bio on the first page, their posts as a table of contents after it.
 # A post's author comes from "author" in its brief (default: zahida-misher).
 AUTHORS = [
-    {"slug": "zahida-misher", "name": "Zahida Misher", "niche": "SEO, content & growth", "color": "lilac",
+    {"slug": "zahida-misher", "name": "Misher Webmaster", "niche": "SEO, content & growth", "color": "lilac",
      "role": "SEO, content and growth marketer",
-     "bio": "Zahida Misher is an SEO, content and growth marketer. She builds content systems that rank, "
+     "bio": "Misher Webmaster is an SEO, content and growth marketer. She builds content systems that rank, "
             "writes copy that sounds human, and gets oddly excited about a clean keyword cluster. When she’s "
             "not optimizing pages, she’s bringing marketers and founders together for small community events "
             "and hanging out with her cats.",
      "knows": ["SEO", "Content strategy", "Growth marketing", "Keyword research"],
      "card": "SEO Content Manager at ImagineArt. I build topical authority and the content systems that keep it growing.",
-     "links": [("More about Zahida", "about.html"), ("LinkedIn", "https://www.linkedin.com/in/misher/")],
+     "links": [("More about Misher", "about.html"), ("LinkedIn", "https://www.linkedin.com/in/misher/")],
      "same_as": ["https://www.linkedin.com/in/misher/"]},
     {"slug": "nauman-chaudhry", "name": "Nauman Chaudhry", "niche": "Product engineering", "color": "ink",
      "role": "Product agnostic engineer",
