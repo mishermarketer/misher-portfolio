@@ -917,7 +917,7 @@ AUTHORS = [
      "links": [("More about Misher", "about.html"), ("LinkedIn", "https://www.linkedin.com/in/misher/"),
                ("X", "https://x.com/ZahidaMisher"), ("Instagram", "https://www.instagram.com/misherwebmaster/")],
      "same_as": ["https://www.linkedin.com/in/misher/", "https://x.com/ZahidaMisher",
-                 "https://www.instagram.com/misherwebmaster/", "https://www.loop11.com/author/zahida-misher/"]},
+                 "https://www.instagram.com/misherwebmaster/", "https://www.loop11.com/author/zahida-misher/", "https://www.imagine.art/authors/zahida-misher"]},
     {"slug": "nauman-chaudhry", "name": "Nauman Chaudhry", "niche": "Product engineering", "color": "ink",
      "role": "Product agnostic engineer",
      "bio": "Nauman Chaudhry is a product agnostic engineer: give Nauman any product, in any field, and it gets "
