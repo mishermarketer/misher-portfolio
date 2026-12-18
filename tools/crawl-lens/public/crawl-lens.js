@@ -15,7 +15,7 @@
   /* ---------- input mode tabs ---------- */
   document.querySelectorAll('.mode').forEach(b => b.addEventListener('click', () => {
     mode = b.dataset.mode;
-    document.querySelectorAll('.mode').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b); });
+    document.querySelectorAll('.mode').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b); x.setAttribute('aria-pressed', x === b); });
     document.querySelectorAll('.field').forEach(f => { f.hidden = f.dataset.for !== mode; });
     $('#url').required = mode === 'url';
     $('#follow').closest('.check').style.visibility = mode === 'url' ? '' : 'hidden';
@@ -53,17 +53,17 @@
   function showErr(m) { const el = $('#err'); el.textContent = m; el.hidden = false; }
 
   function reset() {
-    if (S?.timer) clearTimeout(S.timer);
-    S = { queue: [], drawn: new Map(), byHref: new Map(), all: new Map(), prev: null, recent: [], lines: [], n: 0, counts: { links: 0, head: 0, img: 0, pages: 0 }, userScrollAt: 0, lastScroll: 0, pageEls: [], nodes: [] };
+    if (S) S.walking = false;
+    S = { queue: [], drawn: new Map(), byHref: new Map(), all: new Map(), prev: null, recent: [], lines: [], sp: null, hop: null, doneAt: 0, n: 0, counts: { links: 0, head: 0, img: 0, pages: 0 }, userScrollAt: 0, lastScroll: 0, pageEls: [], nodes: [] };
     $('#err').hidden = true;
     $('#lab').hidden = false; $('#reports').hidden = false;
     $('#stageWait').hidden = false; $('#waitMsg').textContent = 'Waking the spider…';
     $('#shot').removeAttribute('src');
     ['#gLines', '#gBoxes', '#gLabels'].forEach(g => { $(g).innerHTML = ''; });
-    $('#spider').classList.add('idle');
+    $('#spider').innerHTML = ''; $('#spider').classList.add('idle');
     $('#log').innerHTML = ''; $('#pages').innerHTML = '<li class="muted">Nothing fetched yet</li>'; $('#pagesNote').textContent = '';
     ['cLinks', 'cHead', 'cImg', 'cPages'].forEach(id => { $('#' + id).textContent = '0'; });
-    $('#statusChip').textContent = '…'; $('#statusChip').className = 'chip'; $('#targetUrl').textContent = mode === 'url' ? $('#url').value : 'Pasted HTML';
+    $('#statusChip').textContent = '…'; $('#statusChip').className = 'pill'; $('#targetUrl').textContent = mode === 'url' ? $('#url').value : 'Pasted HTML';
     $('#rPerf .body').innerHTML = '<p class="muted loading">Measuring…</p>';
     $('#rCrawl .body').innerHTML = '<p class="muted loading">Checking…</p>';
     $('#rCloak .body').innerHTML = '<p class="muted loading">Comparing versions…</p>';
@@ -82,7 +82,7 @@
     switch (ev.type) {
       case 'log': log('› ' + esc(ev.msg), true); $('#waitMsg').textContent = ev.msg + '…'; break;
       case 'fetch': {
-        const c = $('#statusChip'); c.textContent = ev.status; c.className = 'chip ' + (ev.status === 200 ? 'ok' : 'bad');
+        const c = $('#statusChip'); c.textContent = ev.status; c.className = 'pill ' + (ev.status === 200 ? 'ok' : 'bad');
         $('#targetUrl').textContent = ev.finalUrl;
         log(`<b style="color:var(--good)">${ev.status}</b> ${esc(shortUrl(ev.finalUrl))} · ${ev.ttfb} ms · ${Math.round(ev.bytes / 1000)} KB HTML`);
         if (ev.botStatus !== ev.status) log(`<b style="color:var(--poor)">Googlebot got ${ev.botStatus}</b>`, true);
@@ -114,53 +114,179 @@
     for (const e of draw) if (e.href) { if (!S.byHref.has(e.href)) S.byHref.set(e.href, []); S.byHref.get(e.href).push(e.id); }
   }
 
-  function startCrawl() {
-    $('#spider').classList.remove('idle');
-    const total = S.queue.length || 1;
-    S.delay = Math.max(14, Math.min(90, 22000 / total));
-    tick();
+  /* ---------- the spider ----------
+     A procedural spider walks the page in reading order. Each stop it grabs a batch of elements,
+     shooting silk to each one. Its eight legs step in alternating groups and the feet cling to nearby
+     text and links. Everything is in page pixels, inside the overlay SVG. */
+  const SIZE = 1.5; // spider scale in page pixels
+  const LEGS = [10, 6, 2, -2].flatMap((hx, i) => [-1, 1].map(side => ({
+    hx: hx * SIZE, side, a: [36, 80, 112, 148][i] * Math.PI / 180, reach: [74, 62, 60, 72][i] * SIZE,
+    group: (i % 2) ^ (side > 0 ? 1 : 0),
+  })));
+  const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function makeSpider(x, y) {
+    const g = $('#spider'); g.innerHTML = ''; g.classList.remove('idle');
+    const sp = { x, y, ang: Math.PI / 2, legs: [] };
+    for (const L of LEGS) sp.legs.push({ ...L, foot: null, from: null, to: null, t: 1,
+      path: svgEl('polyline', { class: 'leg' }, g), knee: svgEl('circle', { r: 2.8, class: 'joint' }, g), toe: svgEl('circle', { r: 3.4, class: 'toe' }, g) });
+    sp.body = svgEl('g', { class: 'sp-body' }, g);
+    svgEl('ellipse', { cx: -14, cy: 0, rx: 15, ry: 10, class: 'abdomen' }, sp.body);
+    svgEl('path', { d: 'M-24 0h16M-20 -5l8 5-8 5', class: 'marking' }, sp.body);
+    svgEl('ellipse', { cx: 5, cy: 0, rx: 9, ry: 7.5, class: 'thorax' }, sp.body);
+    svgEl('path', { d: 'M13 -3 l7 -4 M13 3 l7 4', class: 'palp' }, sp.body);
+    svgEl('circle', { cx: 12, cy: -2.4, r: 1.8, class: 'eye' }, sp.body);
+    svgEl('circle', { cx: 12, cy: 2.4, r: 1.8, class: 'eye' }, sp.body);
+    for (const l of sp.legs) { const r = restPoint(sp, l); l.foot = snap(r[0], r[1]); }
+    return sp;
   }
-  function tick() {
-    if (!S.queue.length) { finishCrawl(); return; }
-    const per = S.delay < 20 ? 2 : 1;
-    for (let i = 0; i < per && S.queue.length; i++) drawEl(S.queue.shift(), true);
-    S.timer = setTimeout(tick, S.delay);
+  const rot = (sp, bx, by) => [sp.x + bx * Math.cos(sp.ang) - by * Math.sin(sp.ang), sp.y + bx * Math.sin(sp.ang) + by * Math.cos(sp.ang)];
+  const hip = (sp, l) => rot(sp, l.hx, l.side * 5 * SIZE);
+  function restPoint(sp, l, lead = [0, 0]) {
+    const [bx, by] = [l.hx + Math.cos(l.a) * l.reach, l.side * (5 * SIZE + Math.sin(l.a) * l.reach)];
+    const p = rot(sp, bx, by);
+    return [p[0] + lead[0], p[1] + lead[1]];
+  }
+  // feet grab the nearest element edge within reach, so the spider looks like it walks on the text
+  function snap(x, y) {
+    let best = null, bd = (30 * SIZE) ** 2;
+    const b = Math.floor(y / 200);
+    for (let k = b - 1; k <= b + 1; k++) for (const e of S.buckets.get(k) || []) {
+      const px = clamp(x, e.x, e.x + e.w), py = clamp(y, e.y, e.y + e.h);
+      const d = (px - x) ** 2 + (py - y) ** 2;
+      if (d < bd) { bd = d; best = [px, py]; }
+    }
+    return best || [x, y];
+  }
+  function kneeOf(h, f, L, c) {
+    const dx = f[0] - h[0], dy = f[1] - h[1], d = Math.hypot(dx, dy) || 1;
+    const half = Math.min(d, 2 * L * .999) / 2, up = Math.sqrt(Math.max(0, L * L - half * half));
+    const mx = h[0] + dx / 2, my = h[1] + dy / 2, px = -dy / d, py = dx / d;
+    const k1 = [mx + px * up, my + py * up], k2 = [mx - px * up, my - py * up];
+    return (k1[0] - c[0]) ** 2 + (k1[1] - c[1]) ** 2 > (k2[0] - c[0]) ** 2 + (k2[1] - c[1]) ** 2 ? k1 : k2;
+  }
+  function stepLegs(sp, dt, vel) {
+    const lead = [vel[0] * 140, vel[1] * 140];
+    const busy = [0, 0], needs = [0, 0];
+    for (const l of sp.legs) {
+      if (l.t < 1) { busy[l.group]++; continue; }
+      const r = restPoint(sp, l);
+      l.off = Math.hypot(l.foot[0] - r[0], l.foot[1] - r[1]);
+      if (l.off > l.reach * .45) needs[l.group]++;
+    }
+    // tetrapod gait: the two groups of four take turns, so neither group can starve the other
+    const mayStep = g => !busy[1 - g] && !(sp.lastGroup === g && needs[1 - g] && !busy[g]);
+    for (const l of sp.legs) {
+      if (l.t < 1) {
+        l.t = Math.min(1, l.t + dt / l.dur);
+        const e = ease(l.t);
+        l.foot = [l.from[0] + (l.to[0] - l.from[0]) * e, l.from[1] + (l.to[1] - l.from[1]) * e];
+        continue;
+      }
+      const off = l.off;
+      if (off > l.reach * .45 && (mayStep(l.group) || off > l.reach * 1.3)) {
+        const tgt = restPoint(sp, l, lead);
+        l.from = l.foot; l.to = snap(tgt[0], tgt[1]); l.t = 0; l.dur = off > l.reach * 2 ? 70 : 120;
+        busy[l.group]++; sp.lastGroup = l.group;
+      }
+    }
+  }
+  function drawSpider(sp) {
+    for (const l of sp.legs) {
+      const h = hip(sp, l), k = kneeOf(h, l.foot, l.reach * .62, [sp.x, sp.y]);
+      l.path.setAttribute('points', `${h[0]},${h[1]} ${k[0]},${k[1]} ${l.foot[0]},${l.foot[1]}`);
+      l.knee.setAttribute('cx', k[0]); l.knee.setAttribute('cy', k[1]);
+      l.toe.setAttribute('cx', l.foot[0]); l.toe.setAttribute('cy', l.foot[1]);
+      l.toe.setAttribute('r', l.t < 1 ? 4.6 : 3.4);
+    }
+    sp.body.setAttribute('transform', `translate(${sp.x} ${sp.y}) rotate(${sp.ang * 180 / Math.PI}) scale(${SIZE})`);
+  }
+
+  const centre = e => [e.x + Math.min(e.w, 400) / 2, e.y + e.h / 2];
+  function startCrawl() {
+    S.buckets = new Map();
+    for (const e of S.all.values()) { const k = Math.floor((e.y + e.h / 2) / 200); if (!S.buckets.has(k)) S.buckets.set(k, []); S.buckets.get(k).push(e); }
+    if (!S.queue.length || reduceMotion) { flushQueue(); return; }
+    const hops = Math.min(S.queue.length, 60);
+    S.batch = Math.ceil(S.queue.length / hops);
+    const [x, y] = centre(S.queue[0]);
+    S.sp = makeSpider(x, Math.max(40, y - 80));
+    S.walking = true; S.last = performance.now();
+    nextHop();
+    requestAnimationFrame(frame);
+  }
+  function nextHop() {
+    if (!S.queue.length) { S.hop = null; finishCrawl(); return; }
+    const batch = S.queue.splice(0, S.batch);
+    const pts = batch.map(centre);
+    const tx = clamp(pts.reduce((a, p) => a + p[0], 0) / pts.length, 30, S.page.width - 30);
+    const ty = clamp(pts.reduce((a, p) => a + p[1], 0) / pts.length, 30, S.H - 30);
+    const d = Math.hypot(tx - S.sp.x, ty - S.sp.y);
+    S.hop = { batch, sx: S.sp.x, sy: S.sp.y, tx, ty, t: 0, dur: clamp(d / 1.1, 180, 560), dwell: 110, arrived: false };
+  }
+  function frame(now) {
+    if (!S || !S.walking || !S.sp) return;
+    const dt = Math.min(50, now - S.last); S.last = now;
+    const sp = S.sp, h = S.hop;
+    const px = sp.x, py = sp.y;
+    if (h) {
+      h.t += dt;
+      const p = ease(Math.min(1, h.t / h.dur));
+      sp.x = h.sx + (h.tx - h.sx) * p; sp.y = h.sy + (h.ty - h.sy) * p;
+      if (Math.hypot(h.tx - h.sx, h.ty - h.sy) > 6) {
+        const want = Math.atan2(h.ty - h.sy, h.tx - h.sx);
+        let da = want - sp.ang; da = Math.atan2(Math.sin(da), Math.cos(da));
+        sp.ang += da * (1 - Math.exp(-dt / 90));
+      }
+      if (h.t >= h.dur && !h.arrived) { h.arrived = true; arrive(h.batch); }
+      if (h.arrived && h.t >= h.dur + h.dwell) nextHop();
+    }
+    stepLegs(sp, dt, [(sp.x - px) / (dt || 16), (sp.y - py) / (dt || 16)]);
+    drawSpider(sp);
+    follow(sp.y);
+    if (!h && now - S.doneAt > 700) { S.walking = false; return; }
+    requestAnimationFrame(frame);
+  }
+  function arrive(batch) {
+    const sp = S.sp, head = rot(sp, 20 * SIZE, 0);
+    if (S.prev) {
+      line(S.prev[0], S.prev[1], sp.x, sp.y, 'ln');
+      if (S.recent.length > 4 && S.n % 2 === 0) {
+        const o = S.recent[Math.floor(Math.random() * (S.recent.length - 2))];
+        if (Math.abs(o[1] - sp.y) < 600) line(o[0], o[1], sp.x, sp.y, 'ln web');
+      }
+    }
+    svgEl('circle', { cx: sp.x, cy: sp.y, class: 'dot', fill: css('--k-link') }, $('#gLines'));
+    S.prev = [sp.x, sp.y]; S.recent.push(S.prev); if (S.recent.length > 12) S.recent.shift();
+    batch.forEach((e, i) => {
+      drawEl(e, true, i < 3);
+      const [cx, cy] = centre(e);
+      const keep = (S.n + i) % 4 === 0;
+      const s = svgEl('line', { x1: head[0], y1: head[1], x2: cx, y2: cy, class: 'silk' + (keep ? ' keep' : ''), pathLength: 1, 'stroke-dasharray': 1 }, $('#gLines'));
+      if (!keep) setTimeout(() => s.remove(), 1500);
+    });
   }
   function flushQueue() {
     if (!S) return;
-    clearTimeout(S.timer);
-    while (S.queue.length) drawEl(S.queue.shift(), false);
+    S.hop = null;
+    while (S.queue.length) drawEl(S.queue.shift(), false, false);
     finishCrawl();
   }
-  function finishCrawl() { $('#spider').classList.add('idle'); applyNodeStates(); }
+  function finishCrawl() { S.doneAt = performance.now(); if (!S.sp) $('#spider').classList.add('idle'); applyNodeStates(); }
 
-  function drawEl(e, animate) {
+  function drawEl(e, animate, logIt) {
     if (S.drawn.has(e.id)) return S.drawn.get(e.id);
     S.n++;
     const swipe = e.kind === 'link' && S.n % 13 === 0 && e.w < 500;
     const rect = svgEl('rect', { x: e.x - 2, y: e.y - 2, width: e.w + 4, height: e.h + 4, class: `box k-${e.kind}${swipe ? ' swipe' : ''}` }, $('#gBoxes'));
     if (!animate) rect.style.animation = 'none';
     S.drawn.set(e.id, rect);
-
     if (e.kind !== 'block') {
-      const cx = e.x + Math.min(e.w, 400) / 2, cy = e.y + e.h / 2;
-      if (S.prev && animate) {
-        line(S.prev.cx, S.prev.cy, cx, cy, 'ln');
-        // the "web": occasionally tie back to a recent neighbour
-        if (S.n % 3 === 0 && S.recent.length > 4) {
-          const o = S.recent[Math.floor(Math.random() * (S.recent.length - 2))];
-          if (Math.abs(o.cy - cy) < 500) line(o.cx, o.cy, cx, cy, 'ln web');
-        }
-        svgEl('circle', { cx, cy, class: 'dot', fill: css(KIND_COLOR[e.kind]) }, $('#gLines'));
-      }
-      S.prev = { cx, cy }; S.recent.push(S.prev); if (S.recent.length > 14) S.recent.shift();
-      if (animate) {
-        $('#spider').style.transform = `translate(${cx}px, ${cy}px)`;
-        follow(cy);
-        if (e.kind === 'heading' || (e.text && S.n % 9 === 0)) label(e);
-      }
+      if (animate && (e.kind === 'heading' || (e.text && S.n % 9 === 0))) label(e);
       count(e);
-      if (animate && (e.kind !== 'link' || S.n % 2 === 0)) {
+      if (logIt) {
         const what = e.kind === 'heading' ? `H${e.level}` : e.kind === 'image' ? 'IMG' : e.kind === 'jslink' ? 'FAKE' : e.kind === 'ext' ? 'EXT' : 'GET';
         log(`<b style="color:var(${KIND_COLOR[e.kind]})">${what}</b> ${esc(e.href ? shortUrl(e.href) : e.text || '')}`);
       }
@@ -170,7 +296,7 @@
   function line(x1, y1, x2, y2, cls) {
     const l = svgEl('line', { x1, y1, x2, y2, class: cls, pathLength: 1, 'stroke-dasharray': 1 }, $('#gLines'));
     S.lines.push(l);
-    if (S.lines.length > 50) S.lines[S.lines.length - 51].classList.add('old');
+    if (S.lines.length > 40) S.lines[S.lines.length - 41].classList.add('old');
   }
   function label(e) {
     const txt = (e.kind === 'heading' ? e.text : (e.text || shortUrl(e.href))).slice(0, 34);
@@ -187,6 +313,7 @@
   const stage = $('#stage');
   ['wheel', 'touchmove', 'keydown'].forEach(t => stage.addEventListener(t, () => { if (S) S.userScrollAt = Date.now(); }, { passive: true }));
   function follow(cy) {
+    if (!S.page) return;
     const now = Date.now();
     if (now - S.userScrollAt < 2500 || now - S.lastScroll < 250) return;
     const scale = stage.clientWidth / S.page.width;
@@ -223,7 +350,7 @@
     let first = null;
     for (const id of ids) {
       const e = S.all.get(id); if (!e) continue;
-      const r = drawEl(e, false); r.classList.add('focus');
+      const r = drawEl(e, false, false); r.classList.add('focus');
       if (!first || e.y < first.y) first = e;
     }
     if (!first) return;

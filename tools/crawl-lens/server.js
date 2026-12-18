@@ -2,7 +2,7 @@
 // Serves the page in ./public and one streaming endpoint, POST /api/scan, which sends
 // newline-delimited JSON events while it fetches, renders and checks a page.
 //
-//   npm install && npm start           -> http://localhost:4174
+//   npm install && npm start           -> http://localhost:4180/crawl-lens.html
 //   PSI_API_KEY=...  npm start         -> use your own PageSpeed Insights quota
 //   ALLOW_PRIVATE=1  npm start         -> also scan localhost / private-network URLs
 
@@ -16,7 +16,7 @@ import { randomUUID } from 'node:crypto';
 import { chromium } from 'playwright-core';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const PORT = Number(process.env.PORT || 4174);
+const PORT = Number(process.env.PORT || 4180);
 const ALLOW_PRIVATE = process.env.ALLOW_PRIVATE === '1';
 const PSI_KEY = process.env.PSI_API_KEY || '';
 const VIEW_W = 1280, VIEW_H = 800, MAX_SHOT_H = 7000, MAX_FOLLOW = 25;
@@ -178,7 +178,7 @@ function extractPage({ base, withRects }) {
       if (own.length < 40) continue;
       const cs = getComputedStyle(e); const r = e.getBoundingClientRect();
       let why = null;
-      if (!e.getClientRects().length) why = 'display:none on it or a parent';
+      if (!e.getClientRects().length) { if (own.length >= 120) why = 'display:none on it or a parent'; } // short hidden bits are usually menus and tooltips
       else if (cs.visibility === 'hidden') why = 'visibility:hidden';
       else if (+cs.opacity === 0) why = 'opacity:0';
       else if (parseFloat(cs.fontSize) < 3) why = 'font-size under 3px';
@@ -681,7 +681,7 @@ async function scanUrl(input, follow, emit) {
 }
 
 async function scanHtml(html, emit) {
-  emit({ type: 'log', msg: `Rendering ${Math.round(html.length / 1000)} KB of pasted HTML (scripts off)` });
+  emit({ type: 'log', msg: `Rendering ${Math.max(1, Math.round(html.length / 1000))} KB of pasted HTML (scripts off)` });
   const r = await renderPasted(html);
   const shotId = storeShot(r.shotBuf);
   emit({ type: 'page', shot: `/api/shot/${shotId}`, width: VIEW_W, height: r.shotH, url: null, title: r.data.title, els: overlayEls(r.data) });
@@ -693,7 +693,11 @@ async function scanHtml(html, emit) {
 
 /* ---------------- HTTP server ---------------- */
 
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml',
+  '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff2': 'font/woff2' };
+const SITE = path.resolve(HERE, '..', '..');
+const SITE_OK = /\.(html|css|js|svg|png|jpe?g|webp|ico|woff2)$/i;
+const SITE_DENY = /^[/\\]?(tools|scripts|node_modules|\.[^/\\]+)([/\\]|$)/i;
 
 const server = http.createServer(async (req, res) => {
   const u = new URL(req.url, 'http://x');
@@ -722,12 +726,17 @@ const server = http.createServer(async (req, res) => {
       return res.end(buf);
     }
     if (req.method === 'GET') {
-      const rel = u.pathname === '/' ? '/index.html' : u.pathname;
-      const file = path.join(HERE, 'public', path.normalize(rel).replace(/^(\.\.[/\\])+/, ''));
-      if (!file.startsWith(path.join(HERE, 'public'))) { res.writeHead(403); return res.end(); }
-      const data = await readFile(file).catch(() => null);
+      if (u.pathname === '/') { res.writeHead(302, { location: '/crawl-lens.html' }); return res.end(); }
+      const rel = path.normalize(decodeURIComponent(u.pathname)).replace(/^([/\\]*\.\.)+/, '');
+      // 1) the tool's own files, 2) the portfolio site two folders up (brand CSS/JS, assets, nav pages)
+      let file = path.join(HERE, 'public', rel);
+      let data = file.startsWith(path.join(HERE, 'public')) ? await readFile(file).catch(() => null) : null;
+      if (!data && SITE_OK.test(rel) && !SITE_DENY.test(rel)) {
+        file = path.join(SITE, rel);
+        if (file.startsWith(SITE + path.sep)) data = await readFile(file).catch(() => null);
+      }
       if (!data) { res.writeHead(404); return res.end('Not found'); }
-      res.writeHead(200, { 'content-type': TYPES[path.extname(file)] || 'application/octet-stream' });
+      res.writeHead(200, { 'content-type': TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream' });
       return res.end(data);
     }
     res.writeHead(405); res.end();
@@ -736,6 +745,6 @@ const server = http.createServer(async (req, res) => {
     res.end(e.message);
   }
 });
-if (!process.env.CL_NO_LISTEN) server.listen(PORT, () => console.log(`Crawl Lens running at http://localhost:${PORT}${ALLOW_PRIVATE ? '  (private addresses allowed)' : ''}`));
+if (!process.env.CL_NO_LISTEN) server.listen(PORT, () => console.log(`Crawl Lens running at http://localhost:${PORT}/crawl-lens.html${ALLOW_PRIVATE ? '  (private addresses allowed)' : ''}`));
 
 export { renderLive, parseStatic, fetchChain, getBrowser };
