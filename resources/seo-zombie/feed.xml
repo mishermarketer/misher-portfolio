@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>SEO Zombie by Misher Webmaster</title>
+    <link>https://www.misherwebmaster.com/resources/seo-zombie/</link>
+    <description>What really died in SEO, what is still walking and what works now: algorithm updates, AI search and SEO tool news, with what to do next.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <atom:link href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google deindexed a 20-year-old retailer down to one page, with no manual action</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-algorithmic-deindexing/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-algorithmic-deindexing/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Zahida Misher</dc:creator>
+      <description>A legitimate parts retailer went from 352,000 indexed pages to one, with no manual action. Glenn Gabe&#x27;s case study, what was tried, and the warning signs to watch.</description>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>UK sites removed from Google&#x27;s index can now file a new appeal under competition rules</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-uk-cma-indexing-appeal/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-uk-cma-indexing-appeal/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shayan Shahzad</dc:creator>
+      <description>UK-facing sites that Google has manually removed from its index can now file an appeal under the CMA&#x27;s fair ranking rules. Who qualifies, what it doesn&#x27;t cover, and what to do.</description>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Newsweek sues OpenAI on behalf of every publisher without a licensing deal</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/newsweek-openai-lawsuit/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/newsweek-openai-lawsuit/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>Newsweek&#x27;s proposed class action asks a court to stop ChatGPT retrieving unlicensed news, not just to stop training on it. What it claims and why it matters for AI search.</description>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google preannounces a January 2027 core update focused on freshness</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-january-2027-core-update/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-january-2027-core-update/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shayan Shahzad</dc:creator>
+      <description>Google has preannounced a January 2027 core update that targets freshness and longer, complex questions, while December&#x27;s update is still rolling out. What it said and what to do.</description>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google now asks signed-out searchers to sign in after result 30, cutting rank trackers off</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-search-sign-in-wall/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-search-sign-in-wall/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Nauman Chaudhry</dc:creator>
+      <description>Signed-out Google searches now hit a sign-in page after 30 results, so rank trackers can no longer see positions 31 to 100. What tool vendors found, and what to use instead.</description>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>ChatGPT Business Hub now publishes business agents automatically</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-business-hub-auto-publish/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-business-hub-auto-publish/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Zahida Misher</dc:creator>
+      <description>OpenAI&#x27;s updated guide says ChatGPT Business Hub agents can go live three days after they are ready, before identity checks finish. What changed and what to do.</description>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google&#x27;s December 2026 core update has been rolling out since December 2</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-december-2026-core-update/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-december-2026-core-update/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Zahida Misher</dc:creator>
+      <description>Google&#x27;s December 2026 core update began on December 2, but Google only said so on December 16. Dates, what it targets, the spam update inside it, and what to do now.</description>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google refiles its SerpApi lawsuit, naming Getty Images and Musixmatch</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-serpapi-lawsuit/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-serpapi-lawsuit/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Zahida Misher</dc:creator>
+      <description>Google has filed a third complaint against SerpApi after two dismissals, now naming Getty Images and Musixmatch. What the case says and why SEO tools are watching.</description>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>
+    </item>
+  </channel>
+</rss>

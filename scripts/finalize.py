@@ -12,6 +12,8 @@ It is safe to re-run. It:
   - adds the Google tag, Microsoft Clarity, a self-referencing canonical tag and a
     plain HTML main nav to every page
   - writes sitemap.xml, robots.txt and vercel.json (301s from the old .html URLs)
+  - writes /resources/seo-zombie/feed.xml (RSS, newest 50 SEO Zombie posts) and
+    links it from every page's <head> so feed readers and Flipboard find it
   - writes llms.txt: every sitemap page, grouped by section, with its title and
     meta description (edit LLMS_INTRO below to change the summary at the top)
 
@@ -182,6 +184,73 @@ def write_news_sitemap(pages):
         + "</urlset>\n")
 
 
+# RSS feed for SEO Zombie, newest first: Flipboard, feed readers (Feedly, Inoreader)
+# and newsletter tools read it to pick up new posts on their own.
+FEED_PATH = NEWS_DIR + "feed.xml"
+FEED_TITLE = "SEO Zombie by Misher Webmaster"
+FEED_DESC = ("What really died in SEO, what is still walking and what works now: "
+             "algorithm updates, AI search and SEO tool news, with what to do next.")
+FEED_LIMIT = 50
+
+
+def news_article(s):
+    """The page's NewsArticle JSON-LD as a dict, or None."""
+    for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
+        try:
+            data = json.loads(block)
+        except ValueError:
+            continue
+        for node in data.get("@graph", [data]):
+            if node.get("@type") == "NewsArticle":
+                return node
+    return None
+
+
+def write_rss_feed(pages):
+    esc = lambda v: html_lib.escape(v, quote=True)
+    items = []
+    for url, path in pages:
+        if not url.startswith(NEWS_DIR) or url == NEWS_DIR or url.startswith(NEWS_DIR + "page/"):
+            continue
+        art = news_article(path.read_text())
+        if not art or not art.get("datePublished") or not art.get("headline"):
+            continue
+        images = art.get("image") or []
+        image = images[0].get("url") if images and isinstance(images[0], dict) else None
+        items.append((news_time(art["datePublished"]), url, art, image))
+    items.sort(key=lambda i: i[0], reverse=True)
+    items = items[:FEED_LIMIT]
+    rfc = lambda t: t.strftime("%a, %d %b %Y %H:%M:%S %z")
+    built = items[0][0] if items else datetime.datetime.now(datetime.timezone.utc)
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" '
+           'xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">',
+           "  <channel>",
+           f"    <title>{esc(FEED_TITLE)}</title>",
+           f"    <link>{SITE_URL}{NEWS_DIR}</link>",
+           f"    <description>{esc(FEED_DESC)}</description>",
+           "    <language>en</language>",
+           f"    <lastBuildDate>{rfc(built)}</lastBuildDate>",
+           f'    <atom:link href="{SITE_URL}{FEED_PATH}" rel="self" type="application/rss+xml"/>']
+    for when, url, art, image in items:
+        link = f"{SITE_URL}{url}"
+        out += ["    <item>",
+                f"      <title>{esc(art['headline'])}</title>",
+                f"      <link>{link}</link>",
+                f'      <guid isPermaLink="true">{link}</guid>',
+                f"      <pubDate>{rfc(when)}</pubDate>"]
+        author = (art.get("author") or {}).get("name") if isinstance(art.get("author"), dict) else None
+        if author:
+            out.append(f"      <dc:creator>{esc(author)}</dc:creator>")
+        if art.get("description"):
+            out.append(f"      <description>{esc(art['description'])}</description>")
+        if image:
+            out.append(f'      <media:content url="{esc(image)}" medium="image"/>')
+        out.append("    </item>")
+    out += ["  </channel>", "</rss>", ""]
+    (ROOT / FEED_PATH.strip("/")).write_text("\n".join(out))
+
+
 def write_llms(pages):
     groups = {name: [] for name in LLMS_SECTIONS}
     for url, path in pages:
@@ -274,7 +343,9 @@ def main():
         s = re.sub(r"(<head(?:\s[^>]*)?>)", lambda m: m.group(1) + "\n" + GOOGLE_TAG + "\n" + CLARITY_TAG, s, count=1)
 
         s = re.sub(r'\n?<link rel="canonical"[^>]*>', "", s)
-        canon = f'\n<link rel="canonical" href="{SITE_URL}{url}">'
+        s = re.sub(r'\n?<link rel="alternate" type="application/rss\+xml"[^>]*>', "", s)
+        canon = (f'\n<link rel="canonical" href="{SITE_URL}{url}">'
+                 f'\n<link rel="alternate" type="application/rss+xml" title="{FEED_TITLE}" href="{SITE_URL}{FEED_PATH}">')
         m = re.search(r'<meta name="description"[^>]*>', s)
         s = s[:m.end()] + canon + s[m.end():] if m else re.sub(r"\n*</head>", canon + "\n</head>", s, count=1)
 
@@ -299,6 +370,7 @@ def main():
                   for u, p in pages)
         + "</urlset>\n")
     write_news_sitemap(pages)
+    write_rss_feed(pages)
     (ROOT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\nSitemap: {SITE_URL}/news-sitemap.xml\n")
     redirects = [{"source": f"/{old}.html", "destination": new, "permanent": True}
