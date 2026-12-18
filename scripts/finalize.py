@@ -9,7 +9,8 @@ It is safe to re-run. It:
   - moves flat pages to folder URLs: case-*.html -> /work/<slug>/,
     posts -> /resources/<slug>/, work/about/contact/resources/authors -> /<name>/
   - rewrites relative links and asset paths to root-relative ones
-  - adds a self-referencing canonical tag and a plain HTML main nav to every page
+  - adds the Google tag, Microsoft Clarity, a self-referencing canonical tag and a
+    plain HTML main nav to every page
   - writes sitemap.xml, robots.txt and vercel.json (301s from the old .html URLs)
   - writes llms.txt: every sitemap page, grouped by section, with its title and
     meta description (edit LLMS_INTRO below to change the summary at the top)
@@ -91,6 +92,17 @@ GOOGLE_TAG = """<!-- Google tag -->
   gtag('js', new Date());
 </script>
 <!-- End Google tag -->"""
+
+# Microsoft Clarity (heatmaps and session recordings), placed right after the Google tag.
+CLARITY_TAG = """<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zuqv2eaqau");
+</script>
+<!-- End Microsoft Clarity -->"""
 
 
 def all_pages():
@@ -219,7 +231,8 @@ def main():
         s = re.sub(r'"(item|url|image|@id)": "([^"]+)"', ld, s)
 
         s = re.sub(r"\n?<!-- Google tag -->.*?<!-- End Google tag -->", "", s, flags=re.S)
-        s = re.sub(r"(<head(?:\s[^>]*)?>)", lambda m: m.group(1) + "\n" + GOOGLE_TAG, s, count=1)
+        s = re.sub(r"\n?<!-- Microsoft Clarity -->.*?<!-- End Microsoft Clarity -->", "", s, flags=re.S)
+        s = re.sub(r"(<head(?:\s[^>]*)?>)", lambda m: m.group(1) + "\n" + GOOGLE_TAG + "\n" + CLARITY_TAG, s, count=1)
 
         s = re.sub(r'\n?<link rel="canonical"[^>]*>', "", s)
         canon = f'\n<link rel="canonical" href="{SITE_URL}{url}">'
