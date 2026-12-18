@@ -26,6 +26,8 @@ import markdown
 ROOT = Path(__file__).resolve().parent.parent
 SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / "Documents/Dakyanusi/blogs/portfolio-seo"
 NAME = "Misher Webmaster"
+# The site owner's one Person entity, defined on /about/.
+OWNER_ID = "https://www.misherwebmaster.com/about/#person"
 AI_PREVIEW = 8  # stories shown per author on /authors/ before "Show all"
 PUBLISHED = ("2026-12-16", "16 Dec 2026")
 # Posts that went out after the first day carry their own publish date.
@@ -257,8 +259,8 @@ def author_schema(post):
     au = author_of(post)
     if au["slug"] == "zahida-misher":
         # The site owner: point at the one Person entity defined on /about/.
-        return {"@type": "Person", "@id": "https://www.misherwebmaster.com/about/#person",
-                "name": au["name"], "url": "https://www.misherwebmaster.com/about/"}
+        return {"@type": "Person", "@id": OWNER_ID, "name": au["name"],
+                "url": "https://www.misherwebmaster.com/about/", "sameAs": au["same_as"]}
     person = {"@type": "Person", "name": au["name"], "url": f"authors.html#{au['slug']}"}
     if au["same_as"]:
         person["sameAs"] = au["same_as"]
@@ -884,8 +886,10 @@ AUTHORS = [
             "and hanging out with her cats.",
      "knows": ["SEO", "Content strategy", "Growth marketing", "Keyword research"],
      "card": "SEO Content Manager at ImagineArt. I build topical authority and the content systems that keep it growing.",
-     "links": [("More about Misher", "about.html"), ("LinkedIn", "https://www.linkedin.com/in/misher/")],
-     "same_as": ["https://www.linkedin.com/in/misher/"]},
+     "links": [("More about Misher", "about.html"), ("LinkedIn", "https://www.linkedin.com/in/misher/"),
+               ("X", "https://x.com/ZahidaMisher"), ("Instagram", "https://www.instagram.com/misherwebmaster/")],
+     "same_as": ["https://www.linkedin.com/in/misher/", "https://x.com/ZahidaMisher",
+                 "https://www.instagram.com/misherwebmaster/", "https://www.loop11.com/author/zahida-misher/"]},
     {"slug": "nauman-chaudhry", "name": "Nauman Chaudhry", "niche": "Product engineering", "color": "ink",
      "role": "Product agnostic engineer",
      "bio": "Nauman Chaudhry is a product agnostic engineer: give Nauman any product, in any field, and it gets "
@@ -939,7 +943,8 @@ def write_authors(P):
     people = []
     for au in AUTHORS:
         au["posts"] = [p for p in posts if p["author"] == au["slug"]]
-        people.append({"@type": "Person", "@id": f"#{au['slug']}", "name": au["name"], "jobTitle": au["role"],
+        pid = OWNER_ID if au["slug"] == "zahida-misher" else f"#{au['slug']}"
+        people.append({"@type": "Person", "@id": pid, "name": au["name"], "jobTitle": au["role"],
                        "description": au["bio"], "image": f"assets/authors/{au['slug']}.jpg",
                        "knowsAbout": au["knows"], **({"sameAs": au["same_as"]} if au["same_as"] else {})})
     data = json.dumps({"@context": "https://schema.org", "@graph": [
