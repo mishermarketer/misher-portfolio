@@ -911,13 +911,18 @@ AUTHORS = [
      "knows": ["VFX", "Motion design", "Realtime visuals", "Projection mapping", "Generative pipelines"],
      "links": [("jazibali360.com", "https://jazibali360.com/")], "same_as": ["https://jazibali360.com/"]},
     {"slug": "iqra-asghar", "name": "Iqra Asghar", "niche": "Tips, client work & news", "color": "rose",
-     "role": "Writer, Search Notes and SEO Zombie",
-     "bio": "Iqra Asghar writes the quick tips, the client and freelance work pieces, and SEO Zombie news "
-            "for Search Notes: short, practical reads on what to change this week, how SEO work runs with real "
-            "clients, and what the latest search news means for your site.",
-     "knows": ["SEO", "Freelance SEO", "Client work", "Search news"],
-     "links": [("LinkedIn", "https://www.linkedin.com/in/iqra-asghar-b85168180/")],
-     "same_as": ["https://www.linkedin.com/in/iqra-asghar-b85168180/"]},
+     "role": "Content writer and freelance SEO copywriter",
+     "bio": "Iqra Asghar has written for clients since 2020: six years of freelance web content and SEO copy "
+            "on Upwork and Fiverr, plus in-house roles at SEOHUB.PK and 10X Digital, where Iqra went from "
+            "content writer to project coordinator, running the briefs and weekly syncs that kept work shipping. "
+            "On Search Notes, that means quick tips, how SEO really runs with clients, and SEO Zombie news. "
+            "Based in Karachi.",
+     "knows": ["SEO copywriting", "Web content writing", "Freelance SEO", "Client work", "Search news"],
+     "card": "Iqra Asghar has written web content and SEO copy for clients since 2020, and writes the quick "
+             "tips, client-work pieces and SEO Zombie news on Search Notes.",
+     "links": [("LinkedIn", "https://www.linkedin.com/in/iqra-asghar-b85168180/"),
+               ("Portfolio", "https://idotadoth.wordpress.com/")],
+     "same_as": ["https://www.linkedin.com/in/iqra-asghar-b85168180/", "https://idotadoth.wordpress.com/"]},
 ]
 BOOK_ROWS = 6  # contents entries per page
 
