@@ -218,7 +218,7 @@ def service_href(path, text):
     return SERVICES["hub"]
 
 
-# Contact button at the end of each blog post (news posts get none).
+# Contact button in the header and at the end of each post.
 CONTACT_CTA = {
     "content-strategy": "Plan my content strategy",
     "how-to-do-seo-yourself": "Get my SEO reviewed",
@@ -258,6 +258,18 @@ CONTACT_CTA = {
     "blog-post-template": "Get my blog posts written",
     "semrush-alternatives": "Find my Semrush alternative",
     "dofollow-vs-nofollow": "Get my backlinks audited",
+    # SEO Zombie news.
+    "google-serpapi-lawsuit": "Set up my rank tracking",
+    "chatgpt-business-hub-auto-publish": "Get cited by ChatGPT",
+    "google-december-2026-core-update": "Get a core update audit",
+    "google-search-sign-in-wall": "Improve my AI visibility",
+    "google-january-2027-core-update": "Get a core update audit",
+    "google-uk-cma-indexing-appeal": "Fix my indexing issues",
+    "google-algorithmic-deindexing": "Recover my lost rankings",
+    "newsweek-openai-lawsuit": "Track my AI citations",
+    "martin-splitt-leaves-google": "Get a technical SEO audit",
+    "gemini-helium-ai-mode": "Get seen in AI Mode",
+    "youtube-ai-overviews-citations": "Get cited in AI Overviews",
 }
 
 
