@@ -46,7 +46,7 @@ CASE_LINKS = {
         [("what-are-backlinks.html", "What backlinks are and how to get them"),
          ("best-seo-tools-for-small-businesses.html", "Best SEO tools for small businesses")]),
     "case-writing": (
-        [("/seo-services/content/", "SEO content writing")],
+        [("/seo-services/content/seo-copywriting/", "SEO copywriting")],
         [("how-to-write-a-blog-post.html", "How to write a blog post that ranks"),
          ("blog-post-examples.html", "17 blog post examples")]),
 }

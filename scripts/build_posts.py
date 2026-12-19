@@ -103,8 +103,7 @@ SERVICES = {
     "content": "/seo-services/content/",
     "prune": "/seo-services/content/#ct-mx-h",
     "plan": "/seo-services/content/#ct-life-h",
-    # No SEO copywriting page yet: point at content services until it exists.
-    "copy": "/seo-services/content/",
+    "copy": "/seo-services/content/seo-copywriting/",
     "pseo": "/seo-services/content/programmatic-seo/",
     "aeo": "/seo-services/aeo-geo/",
     "aiva": "/seo-services/aeo-geo/ai-visibility-audit/",
