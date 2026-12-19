@@ -79,7 +79,161 @@ PIN_RELATED = {
     "how-to-build-backlinks": ["what-are-backlinks", "seo-for-small-business", "ahrefs-review"],
     "how-to-write-a-content-brief": ["how-to-write-a-blog-post", "content-strategy", "seo-content-strategy"],
     "what-is-keyword-difficulty": ["keyword-research-checklist", "ahrefs-vs-semrush", "how-to-do-seo-yourself"],
+    "semrush-alternatives": ["ahrefs-alternatives", "ahrefs-vs-semrush", "best-seo-tools-for-small-businesses"],
+    "best-seo-tools-for-small-businesses": ["seo-for-small-business", "how-to-do-seo-yourself", "local-seo-for-small-business"],
+    "hreflang-and-canonical": ["check-internal-links", "what-is-a-title-tag"],
+    "local-seo-for-small-business": ["how-to-do-seo-yourself", "google-search-console-vs-google-analytics"],
+    "semrush-vs-similarweb": ["ahrefs-vs-semrush", "content-marketing-tools"],
+    "content-pillars": ["content-strategy", "seo-content-strategy", "what-is-a-content-calendar"],
+    "google-uk-cma-indexing-appeal": ["google-serpapi-lawsuit", "google-december-2026-core-update"],
+    "newsweek-openai-lawsuit": ["chatgpt-business-hub-auto-publish", "what-is-ai-seo"],
+    "google-algorithmic-deindexing": ["technical-seo-vs-on-page-seo", "content-audit"],
 }
+
+# ---------- Links to services and case studies ----------
+# Every post ends its article with a short "work with me" note: one or two
+# service pages (descriptive anchors) and one case study as proof. News posts
+# also link back to the evergreen guides that explain the topic.
+SERVICES = {
+    "hub": "/seo-services/",
+    "strat": "/seo-services/strategy-research/",
+    "audit": "/seo-services/strategy-research/seo-audit/",
+    "vis": "/seo-services/search-visibility/",
+    "local": "/seo-services/search-visibility/#vis-geo-h",
+    "content": "/seo-services/content/",
+    "prune": "/seo-services/content/#ct-mx-h",
+    "plan": "/seo-services/content/#ct-life-h",
+    "copy": "/seo-services/content/seo-copywriting/",
+    "pseo": "/seo-services/content/programmatic-seo/",
+    "aeo": "/seo-services/aeo-geo/",
+    "aiva": "/seo-services/aeo-geo/ai-visibility-audit/",
+    "pct": "/seo-services/aeo-geo/prompt-citation-tracking/",
+    "links": "/seo-services/backlinking/",
+    "bla": "/seo-services/backlinking/backlink-audit/",
+    "pr": "/seo-services/digital-pr/",
+    "conv": "/seo-services/conversion/",
+    "report": "/seo-services/conversion/#reporting",
+    "adv": "/seo-services/advisory/",
+    "frac": "/seo-services/advisory/fractional-seo/",
+}
+# Case study file slugs (case-<slug>.html) and the anchor used to link them.
+CASES = {
+    "imagineart": "how ImagineArt grew from 270K to 1.55M organic visits a month",
+    "imagineart-recovery": "how I'm leading ImagineArt's recovery from a manual action",
+    "downtown-dental": "how a Nashville dental practice grew organic traffic 4×",
+    "imagineart-programmatic": "134 programmatic tool pages for ImagineArt",
+    "vios": "the audit and 16-article content program for ViOS Coworking",
+    "chatly": "the SEO strategy I built for Chatly",
+    "seo-teardowns": "22 teardowns of small sites that beat big brands",
+    "writing": "my published writing samples",
+}
+# slug -> ([(service key, anchor), ...], case slug, [guide slugs] for news)
+WORK_WITH = {
+    "content-strategy": ([("content", "content strategy services")], "vios"),
+    "how-to-do-seo-yourself": ([("adv", "SEO advisory"), ("hub", "SEO services in Pakistan")], "downtown-dental"),
+    "keyword-research-checklist": ([("strat", "keyword research and topical maps")], "chatly"),
+    "how-to-turn-off-ai-mode": ([("aeo", "AI search optimization (AEO and GEO)")], "downtown-dental"),
+    "how-to-write-a-blog-post": ([("copy", "SEO content writing")], "vios"),
+    "what-is-a-title-tag": ([("audit", "SEO audits")], "vios"),
+    "google-search-console-vs-google-analytics": ([("conv", "GA4 and Search Console setup")], "imagineart"),
+    "technical-seo-vs-on-page-seo": ([("vis", "technical SEO services"), ("audit", "technical SEO audits")], "imagineart-recovery"),
+    "what-are-backlinks": ([("links", "white-hat link building"), ("bla", "backlink audits")], "seo-teardowns"),
+    "seo-for-small-business": ([("hub", "SEO services in Pakistan"), ("local", "local SEO")], "downtown-dental"),
+    "what-is-a-content-calendar": ([("plan", "editorial planning")], "vios"),
+    "what-is-ai-seo": ([("aeo", "generative engine optimization services"), ("aiva", "AI visibility audits")], "downtown-dental"),
+    "ahrefs-vs-semrush": ([("adv", "SEO tool and stack advice")], "seo-teardowns"),
+    "content-audit": ([("prune", "content audits"), ("audit", "full SEO audits")], "imagineart"),
+    "how-to-become-an-seo-specialist": ([("adv", "SEO training and SOPs")], "imagineart"),
+    "how-to-write-a-content-brief": ([("content", "content strategy services")], "vios"),
+    "seo-report-template": ([("report", "monthly SEO reporting"), ("frac", "fractional SEO leadership")], "imagineart"),
+    "ahrefs-pricing": ([("adv", "SEO tool reviews")], "seo-teardowns"),
+    "seo-content-strategy": ([("content", "SEO content strategy services"), ("strat", "topical maps")], "vios"),
+    "ahrefs-alternatives": ([("adv", "help picking SEO tools")], "seo-teardowns"),
+    "how-to-build-backlinks": ([("links", "white-hat link building"), ("pr", "digital PR")], "seo-teardowns"),
+    "influencer-content-strategy": ([("content", "content planning"), ("pr", "digital PR")], "vios"),
+    "ahrefs-vs-semrush-vs-moz": ([("adv", "SEO stack reviews")], "seo-teardowns"),
+    "content-marketing-tools": ([("content", "content strategy services")], "vios"),
+    "what-is-keyword-difficulty": ([("strat", "keyword research services"), ("pseo", "programmatic SEO")], "imagineart-programmatic"),
+    "ahrefs-review": ([("adv", "SEO advisory")], "seo-teardowns"),
+    "blog-post-examples": ([("copy", "SEO copywriting")], "writing"),
+    "what-is-an-seo-report": ([("report", "monthly SEO reporting")], "imagineart"),
+    "link-building-tools": ([("links", "link building services")], "seo-teardowns"),
+    "local-seo-for-small-business": ([("local", "local SEO services")], "downtown-dental"),
+    "semrush-vs-similarweb": ([("adv", "SEO tool stack reviews")], "seo-teardowns"),
+    "check-internal-links": ([("audit", "internal link audits"), ("vis", "technical SEO")], "imagineart-programmatic"),
+    "content-pillars": ([("content", "content strategy"), ("strat", "topical maps")], "vios"),
+    "best-seo-tools-for-small-businesses": ([("adv", "help choosing SEO tools"), ("hub", "SEO services")], "downtown-dental"),
+    "hreflang-and-canonical": ([("local", "international SEO fixes")], "imagineart"),
+    "blog-post-template": ([("copy", "SEO content writing")], "writing"),
+    "semrush-alternatives": ([("adv", "an SEO tool plan")], "seo-teardowns"),
+    "dofollow-vs-nofollow": ([("links", "link building"), ("bla", "backlink audits")], "seo-teardowns"),
+    # SEO Zombie news.
+    "google-serpapi-lawsuit": ([("pct", "rank and AI citation tracking")], None,
+                               ["ahrefs-vs-semrush", "semrush-alternatives"]),
+    "chatgpt-business-hub-auto-publish": ([("aeo", "getting cited by ChatGPT and other AI engines")], None,
+                                          ["what-is-ai-seo", "how-to-write-a-blog-post"]),
+    "google-december-2026-core-update": ([("audit", "SEO audits after a core update"), ("vis", "technical SEO")], None,
+                                         ["content-audit", "technical-seo-vs-on-page-seo"]),
+    "google-search-sign-in-wall": ([("aeo", "AI search visibility")], None,
+                                   ["how-to-turn-off-ai-mode", "google-search-console-vs-google-analytics"]),
+    "google-january-2027-core-update": ([("audit", "SEO audits"), ("prune", "content refreshes and pruning")], None,
+                                        ["content-audit", "seo-content-strategy"]),
+    "google-uk-cma-indexing-appeal": ([("vis", "fixing indexing problems")], None,
+                                      ["technical-seo-vs-on-page-seo", "check-internal-links"]),
+    "google-algorithmic-deindexing": ([("bla", "Google penalty recovery"), ("audit", "SEO audits")], "imagineart-recovery",
+                                      ["technical-seo-vs-on-page-seo", "content-audit"]),
+    "newsweek-openai-lawsuit": ([("pct", "AI citation tracking")], None, ["what-is-ai-seo"]),
+    "martin-splitt-leaves-google": ([("vis", "technical SEO services")], None,
+                                    ["technical-seo-vs-on-page-seo", "check-internal-links"]),
+    "gemini-helium-ai-mode": ([("aeo", "AI search optimization (AEO and GEO)")], None,
+                              ["how-to-turn-off-ai-mode", "what-is-ai-seo"]),
+    "youtube-ai-overviews-citations": ([("pct", "AI citation tracking"), ("aeo", "AI search optimization")], None,
+                                       ["what-is-ai-seo"]),
+}
+# News posts not listed above get the service for their beat.
+BEAT_WORK = {
+    "algorithm": ([("audit", "SEO audits"), ("vis", "technical SEO")], None, ["content-audit"]),
+    "ai": ([("aeo", "AI search optimization (AEO and GEO)")], None, ["what-is-ai-seo"]),
+    "tools": ([("adv", "SEO tool and stack advice")], None, ["ahrefs-vs-semrush"]),
+    "action": ([("hub", "SEO services")], None, ["how-to-do-seo-yourself"]),
+}
+
+
+def service_href(path, text):
+    """Where a writer's /services/... link goes. seo-consulting is a catch-all
+    in the briefs, so its anchor text picks the service page."""
+    t = text.lower()
+    if path.startswith("/services/seo-audit"):
+        return SERVICES["conv"] if "tracking" in t else SERVICES["audit"]
+    if path.startswith("/services/content-strategy"):
+        return SERVICES["content"]
+    if path.startswith("/services/seo-content-writing"):
+        return SERVICES["copy"]
+    for words, key in ((("link profile",), "bla"), (("link", "backlink"), "links"),
+                       (("ai search", "ai visibility", "ai "), "aeo"), (("local", "listing"), "local"),
+                       (("keyword",), "strat"), (("90 days",), "frac"),
+                       (("tool", "stack", "second opinion"), "adv")):
+        if any(w in t for w in words):
+            return SERVICES[key]
+    return SERVICES["hub"]
+
+
+def work_with_html(post, by_slug):
+    """The closing "work with me" note for a post (empty if nothing fits)."""
+    entry = WORK_WITH.get(post["slug"]) or BEAT_WORK.get(post.get("beat"))
+    if not entry:
+        return ""
+    services, case = entry[0], entry[1]
+    guides = [g for g in (entry[2] if len(entry) > 2 else []) if g in by_slug and g != post["slug"]]
+    links = [f'<a href="{SERVICES[k]}">{escape(a)}</a>' for k, a in services]
+    parts = [f"Need this done for you? I offer {' and '.join(links)}."]
+    if case:
+        parts.append(f'See it in practice: <a href="case-{case}.html">{escape(CASES[case])}</a>.')
+    html = f'<p>{" ".join(parts)}</p>'
+    if guides:
+        g = " and ".join(f'<a href="{s}.html">{escape(by_slug[s]["h1"])}</a>' for s in guides)
+        html += f"<p>Background reading: {g}.</p>"
+    return f'\n      <aside class="post-next" aria-label="Work with me">\n        {html}\n      </aside>'
 NOTE_ICON = {"A": "search", "B": "search", "C": "doc", "D": "target", "E": "doc", "F": "tool",
              "G": "chart", "H": "link", "I": "idea", "J": "chart", "K": "target", "L": "note", "M": "tool"}
 
@@ -183,6 +337,9 @@ def render_body(post, live):
             return f'<a href="{href}" target="_blank" rel="noopener">{rest}'
         return m.group(0)
 
+    # Writers' /services/... links go to the matching service page, by anchor text.
+    html = re.sub(r'<a href="(/services/[^"]*)">(.*?)</a>',
+                  lambda m: f'<a href="{service_href(m.group(1), m.group(2))}">{m.group(2)}</a>', html, flags=re.S)
     html = re.sub(r'<a href="([^"]+)">(.*?)', link, html)
     html = re.sub(r"<a data-drop>(.*?)</a>", r"\1", html, flags=re.S)
     # CTAs written as "**CTA:** [text](/services/...)" become buttons.
@@ -336,6 +493,7 @@ def write_post(post, posts, live):
     <article class="card article reveal" data-no-tilt>
 """)
     out.append(body)
+    out.append(work_with_html(post, {p["slug"]: p for p in posts}))
     out.append(f"""
       <div class="author-card">
         <img src="assets/authors/{au["slug"]}.jpg" alt="">

@@ -9,6 +9,59 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NAME = "Misher Webmaster"
 
+# What each case study links out to: the services used and the guides or news
+# that go deeper. Pages are flat names; finalize.py turns them into folder URLs.
+CASE_LINKS = {
+    "case-imagineart": (
+        [("/seo-services/content/", "content strategy services"),
+         ("/seo-services/strategy-research/seo-audit/", "SEO audits"),
+         ("/seo-services/advisory/fractional-seo/", "fractional SEO leadership")],
+        [("content-audit.html", "How to do a content audit"),
+         ("what-is-an-seo-report.html", "What an SEO report should show")]),
+    "case-imagineart-recovery": (
+        [("/seo-services/backlinking/backlink-audit/", "Google penalty recovery"),
+         ("/seo-services/strategy-research/seo-audit/", "SEO audits")],
+        [("google-algorithmic-deindexing.html", "Google deindexed a 20-year-old retailer, with no manual action"),
+         ("google-december-2026-core-update.html", "The December 2026 core update")]),
+    "case-imagineart-programmatic": (
+        [("/seo-services/content/programmatic-seo/", "programmatic SEO services"),
+         ("/seo-services/strategy-research/", "keyword research and topical maps")],
+        [("what-is-keyword-difficulty.html", "What keyword difficulty means"),
+         ("check-internal-links.html", "How to check internal links")]),
+    "case-vios": (
+        [("/seo-services/strategy-research/seo-audit/", "SEO audits"),
+         ("/seo-services/content/", "content strategy services")],
+        [("content-audit.html", "How to do a content audit"),
+         ("content-pillars.html", "What content pillars are"),
+         ("what-is-a-content-calendar.html", "How to build a content calendar")]),
+    "case-chatly": (
+        [("/seo-services/strategy-research/", "SEO strategy and keyword research"),
+         ("/seo-services/content/programmatic-seo/", "programmatic SEO"),
+         ("/seo-services/aeo-geo/", "AI search optimization (AEO and GEO)")],
+        [("keyword-research-checklist.html", "The keyword research checklist"),
+         ("content-pillars.html", "What content pillars are")]),
+    "case-seo-teardowns": (
+        [("/seo-services/backlinking/", "white-hat link building"),
+         ("/seo-services/strategy-research/", "SEO strategy")],
+        [("what-are-backlinks.html", "What backlinks are and how to get them"),
+         ("best-seo-tools-for-small-businesses.html", "Best SEO tools for small businesses")]),
+    "case-writing": (
+        [("/seo-services/content/seo-copywriting/", "SEO copywriting")],
+        [("how-to-write-a-blog-post.html", "How to write a blog post that ranks"),
+         ("blog-post-examples.html", "17 blog post examples")]),
+}
+
+
+def case_links(slug):
+    """The "services and further reading" block that closes a case study."""
+    if slug not in CASE_LINKS:
+        return ""
+    services, guides = CASE_LINKS[slug]
+    s = ", ".join(f'<a href="{h}">{escape(t)}</a>' for h, t in services)
+    g = "".join(f'<li><a href="{h}">{escape(t)}</a></li>' for h, t in guides)
+    return (f'      <section class="case-links">\n        <h2>Services and further reading</h2>\n'
+            f'        <p>The work in this project: {s}.</p>\n        <ul>{g}</ul>\n      </section>\n\n')
+
 HEAD = """<!doctype html>
 <html lang="en">
 <head>
@@ -58,6 +111,7 @@ def page(slug, *, title, desc, eyebrow, h1, intro, facts, tags, cover, cover_alt
 
     out.append('    <article class="card article reveal" data-no-tilt>\n')
     out.append(body.strip("\n") + "\n\n")
+    out.append(case_links(slug))
     out.append(f'''      <section class="end-cta" id="you">
         <span class="ico lg" data-icon="target"></span>
         <div>
