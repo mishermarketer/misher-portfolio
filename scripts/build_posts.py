@@ -65,6 +65,8 @@ POSTS = [
     "google-search-sign-in-wall", "google-january-2027-core-update",
     # 18 Dec 2026 news.
     "google-uk-cma-indexing-appeal", "google-algorithmic-deindexing", "newsweek-openai-lawsuit",
+    # 19 Dec 2026 news.
+    "martin-splitt-leaves-google", "gemini-helium-ai-mode", "youtube-ai-overviews-citations",
 ]
 
 CAT_LABEL = {"guide": "Guide", "tool": "Tool", "note": "Note", "freebie": "Freebie", "news": "News"}
@@ -707,7 +709,7 @@ NEWS_PUBLISHER = {"@type": "Organization", "name": "Misher Webmaster", "url": "i
                   "logo": {"@type": "ImageObject", "url": "assets/logo-spider.svg"}}
 # Slugs of published news posts (from POSTS). The newest lead the page,
 # 8 to a page, newest first; older ones go to /resources/seo-zombie/page/<n>/.
-NEWS_POSTS = ["newsweek-openai-lawsuit", "google-algorithmic-deindexing", "google-uk-cma-indexing-appeal", "google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit"]
+NEWS_POSTS = ["newsweek-openai-lawsuit", "google-algorithmic-deindexing", "google-uk-cma-indexing-appeal", "google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit", "martin-splitt-leaves-google", "gemini-helium-ai-mode", "youtube-ai-overviews-citations"]
 NEWS_BEATS = [("algorithm", "chart", "Algorithm weather",
                "Core and spam updates, ranking volatility and what Google actually confirmed."),
               ("ai", "search", "AI search",

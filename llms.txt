@@ -89,6 +89,9 @@ The site has four parts: SEO services, case studies (Work), Search Notes (guides
 ## SEO Zombie: news
 
 - [SEO Zombie: all news](https://www.misherwebmaster.com/resources/seo-zombie/): SEO is dead, or so the headlines say. SEO Zombie tracks what really died, what is still walking and what works now: algorithm updates, AI search and tool news, with what to do next.
+- [Gemini Helium comes to Google AI Mode for paying subscribers](https://www.misherwebmaster.com/resources/seo-zombie/gemini-helium-ai-mode/): Google's new Gemini Helium model is rolling out in AI Mode for Google AI Pro and Ultra subscribers. What changed, who gets it, and what it means for AI search visibility.
+- [Martin Splitt leaves Google after eight years](https://www.misherwebmaster.com/resources/seo-zombie/martin-splitt-leaves-google/): Martin Splitt, Google's main voice on how Googlebot renders JavaScript, has left the Search Relations team, citing changes in Search leadership. What it means for SEOs.
+- [YouTube now cited in 30% of AI Overviews, Scrunch study finds](https://www.misherwebmaster.com/resources/seo-zombie/youtube-ai-overviews-citations/): A year of Scrunch data shows YouTube, Facebook and Reddit gaining ground in Google's AI Overviews while ChatGPT shifted toward brand sites. What changed and what to do.
 - [Google deindexed a 20-year-old site to one page: what happened](https://www.misherwebmaster.com/resources/seo-zombie/google-algorithmic-deindexing/): A legitimate parts retailer went from 352,000 indexed pages to one, with no manual action. Glenn Gabe's case study, what was tried, and the warning signs to watch.
 - [Google's UK CMA indexing appeal: who can use it](https://www.misherwebmaster.com/resources/seo-zombie/google-uk-cma-indexing-appeal/): UK-facing sites that Google has manually removed from its index can now file an appeal under the CMA's fair ranking rules. Who qualifies, what it doesn't cover, and what to do.
 - [Newsweek sues OpenAI for publishers without a licensing deal](https://www.misherwebmaster.com/resources/seo-zombie/newsweek-openai-lawsuit/): Newsweek's proposed class action asks a court to stop ChatGPT retrieving unlicensed news, not just to stop training on it. What it claims and why it matters for AI search.
@@ -96,12 +99,14 @@ The site has four parts: SEO services, case studies (Work), Search Notes (guides
 - [Google's sign-in wall after result 30 breaks rank tracking](https://www.misherwebmaster.com/resources/seo-zombie/google-search-sign-in-wall/): Signed-out Google searches now hit a sign-in page after 30 results, so rank trackers can no longer see positions 31 to 100. What tool vendors found, and what to use instead.
 - [ChatGPT Business Hub now publishes business agents automatically](https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-business-hub-auto-publish/): OpenAI's updated guide says ChatGPT Business Hub agents can go live three days after they are ready, before identity checks finish. What changed and what to do.
 - [Google December 2026 core update: rolling out since December 2](https://www.misherwebmaster.com/resources/seo-zombie/google-december-2026-core-update/): Google's December 2026 core update began on December 2, but Google only said so on December 16. Dates, what it targets, the spam update inside it, and what to do now.
-- [SerpApi lawsuit: Google refiles, naming Getty Images and Musixmatch](https://www.misherwebmaster.com/resources/seo-zombie/google-serpapi-lawsuit/): Google has filed a third complaint against SerpApi after two dismissals, now naming Getty Images and Musixmatch. What the case says and why SEO tools are watching.
+- [SerpApi lawsuit: Google drops its case after two dismissals](https://www.misherwebmaster.com/resources/seo-zombie/google-serpapi-lawsuit/): Google has dropped its lawsuit against SerpApi a week after refiling it, without prejudice. What the dismissal settles, what it doesn't, and what it means for SEO tools.
 
 ## Optional
 
-- [Search Notes: page 2 of 6](https://www.misherwebmaster.com/resources/page/2/)
-- [Search Notes: page 3 of 6](https://www.misherwebmaster.com/resources/page/3/)
-- [Search Notes: page 4 of 6](https://www.misherwebmaster.com/resources/page/4/)
-- [Search Notes: page 5 of 6](https://www.misherwebmaster.com/resources/page/5/)
-- [Search Notes: page 6 of 6](https://www.misherwebmaster.com/resources/page/6/)
+- [Search Notes: page 2 of 7](https://www.misherwebmaster.com/resources/page/2/)
+- [Search Notes: page 3 of 7](https://www.misherwebmaster.com/resources/page/3/)
+- [Search Notes: page 4 of 7](https://www.misherwebmaster.com/resources/page/4/)
+- [Search Notes: page 5 of 7](https://www.misherwebmaster.com/resources/page/5/)
+- [Search Notes: page 6 of 7](https://www.misherwebmaster.com/resources/page/6/)
+- [Search Notes: page 7 of 7](https://www.misherwebmaster.com/resources/page/7/)
+- [SEO Zombie: page 2 of 2](https://www.misherwebmaster.com/resources/seo-zombie/page/2/)

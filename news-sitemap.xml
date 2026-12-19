@@ -2,6 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/youtube-ai-overviews-citations/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T09:00:00+05:00</news:publication_date>
+      <news:title>YouTube is now cited in 30% of AI Overviews, up from 9% a year ago, Scrunch finds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/martin-splitt-leaves-google/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T09:00:00+05:00</news:publication_date>
+      <news:title>Martin Splitt leaves Google after eight years, citing changes in Search leadership</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/gemini-helium-ai-mode/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T09:00:00+05:00</news:publication_date>
+      <news:title>Google puts its new Gemini Helium model into AI Mode for paying subscribers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.misherwebmaster.com/resources/seo-zombie/newsweek-openai-lawsuit/</loc>
     <news:news>
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
