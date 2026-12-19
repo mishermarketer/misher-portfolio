@@ -5,8 +5,41 @@
     <link>https://www.misherwebmaster.com/resources/seo-zombie/</link>
     <description>What really died in SEO, what is still walking and what works now: algorithm updates, AI search and SEO tool news, with what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0500</lastBuildDate>
     <atom:link href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google puts its new Gemini Helium model into AI Mode for paying subscribers</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/gemini-helium-ai-mode/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/gemini-helium-ai-mode/</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>Google has started using Gemini Helium, a new model it announced on Thursday, to answer questions in AI Mode in Search, but only for people who pay for Google AI Pro or Ultra. Free users of AI Mode are not included. Google announced Gemini Helium on December 18 in a blog post by Koray Kavukcuoglu, a senior vice president at Google DeepMind. The post says Helium is &quot;rolling out today&quot; in AI Mode in Google Search for Google AI Pro and Ultra subscribers, and &quot;rolling out globally&quot; across Google&#x27;s developer, enterprise and consumer products.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Martin Splitt leaves Google after eight years, citing changes in Search leadership</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/martin-splitt-leaves-google/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/martin-splitt-leaves-google/</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>Martin Splitt, the Google Search Relations team member best known for explaining how Googlebot crawls and renders JavaScript, has left the company. In posts announcing his exit, he said Google&#x27;s leadership and Search organization had changed in ways that left him no longer feeling at home. Splitt announced his departure on LinkedIn and on his personal blog, in a post dated Wednesday, December 17, which he said was his last day at Google. &quot;Well, that&#x27;s a wrap - I left Google,&quot; he wrote on LinkedIn, according to Search Engine Roundtable. In a Bluesky post he described &quot;a wild 8+ years&quot; at the company, Search Engine Journal reported.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" length="130570" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>YouTube is now cited in 30% of AI Overviews, up from 9% a year ago, Scrunch finds</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/youtube-ai-overviews-citations/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/youtube-ai-overviews-citations/</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Misher Webmaster</dc:creator>
+      <description>Google&#x27;s AI Overviews now cite YouTube, Facebook and Reddit far more often than they did a year ago, while news publishers, retailers and review sites have lost ground, according to new data from the AI-visibility company Scrunch. ChatGPT moved the other way, citing more brand websites and almost no Reddit.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
     <item>
       <title>Google deindexed a 20-year-old retailer down to one page, with no manual action</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/google-algorithmic-deindexing/</link>
@@ -85,12 +118,12 @@
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>
     </item>
     <item>
-      <title>Google refiles its SerpApi lawsuit, naming Getty Images and Musixmatch</title>
+      <title>Google drops its SerpApi lawsuit, a week after refiling it</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/google-serpapi-lawsuit/</link>
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-serpapi-lawsuit/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Misher Webmaster</dc:creator>
-      <description>Google has taken a third run at SerpApi, the company whose scraped search results power many SEO rank trackers and, reportedly, AI chatbots. Its new complaint, filed after a judge dismissed the previous two, names the licensing partners whose content Google says was taken. Google filed a second amended complaint against SerpApi on December 10 in the US District Court for the Northern District of California, court records show. The case (No. 4:25-cv-10826), before Chief Judge Yvonne Gonzalez Rogers, accuses SerpApi of breaking the Digital Millennium Copyright Act by getting around SearchGuard, the system Google uses to block automated queries.</description>
+      <description>Google has dropped its lawsuit against SerpApi, the company whose scraped search results feed many SEO rank trackers and AI tools. The dismissal came seven days after Google filed a third version of its complaint, and after a federal judge had thrown out the first two. Google filed a notice of voluntary dismissal on Thursday, December 17, covering the whole case, including every claim in the second amended complaint it had filed on December 10, court records show. The notice, Docket No. 66 in the US District Court for the Northern District of California (No. 4:25-cv-10826), says the dismissal is &quot;without prejudice,&quot; which means Google can bring the same claims again.</description>
       <category>SEO Zombie</category>
       <enclosure url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" length="110480" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>

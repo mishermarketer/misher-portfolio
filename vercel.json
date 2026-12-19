@@ -143,6 +143,11 @@
       "permanent": true
     },
     {
+      "source": "/gemini-helium-ai-mode.html",
+      "destination": "/resources/seo-zombie/gemini-helium-ai-mode/",
+      "permanent": true
+    },
+    {
       "source": "/google-algorithmic-deindexing.html",
       "destination": "/resources/seo-zombie/google-algorithmic-deindexing/",
       "permanent": true
@@ -238,6 +243,11 @@
       "permanent": true
     },
     {
+      "source": "/martin-splitt-leaves-google.html",
+      "destination": "/resources/seo-zombie/martin-splitt-leaves-google/",
+      "permanent": true
+    },
+    {
       "source": "/newsweek-openai-lawsuit.html",
       "destination": "/resources/seo-zombie/newsweek-openai-lawsuit/",
       "permanent": true
@@ -323,6 +333,11 @@
       "permanent": true
     },
     {
+      "source": "/youtube-ai-overviews-citations.html",
+      "destination": "/resources/seo-zombie/youtube-ai-overviews-citations/",
+      "permanent": true
+    },
+    {
       "source": "/resources/seo-is-dead/",
       "destination": "/resources/seo-zombie/",
       "permanent": true
@@ -330,6 +345,11 @@
     {
       "source": "/resources/chatgpt-business-hub-auto-publish/",
       "destination": "/resources/seo-zombie/chatgpt-business-hub-auto-publish/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/gemini-helium-ai-mode/",
+      "destination": "/resources/seo-zombie/gemini-helium-ai-mode/",
       "permanent": true
     },
     {
@@ -363,8 +383,18 @@
       "permanent": true
     },
     {
+      "source": "/resources/martin-splitt-leaves-google/",
+      "destination": "/resources/seo-zombie/martin-splitt-leaves-google/",
+      "permanent": true
+    },
+    {
       "source": "/resources/newsweek-openai-lawsuit/",
       "destination": "/resources/seo-zombie/newsweek-openai-lawsuit/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/youtube-ai-overviews-citations/",
+      "destination": "/resources/seo-zombie/youtube-ai-overviews-citations/",
       "permanent": true
     }
   ]
