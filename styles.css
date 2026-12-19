@@ -1018,3 +1018,12 @@ a.chip { text-decoration: none; }
 .download-card .template-head .eyebrow { white-space: nowrap; }
 .download-card .template-head .muted { font-size: 13px; }
 .download-card .post-cta { margin: 16px 0 0; font-family: inherit; font-size: inherit; display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* Contact button at the end of each blog post. */
+.post-next .post-cta-btn { margin-top: 14px; color: var(--black); text-decoration: none; }
+.post-next .post-cta-btn .arrow { margin-left: 8px; }
+@media (max-width: 480px) {
+  .post-next { padding: 16px; }
+  .post-next .post-cta-btn { padding: 0 18px; text-align: center; }
+  .post-next .post-cta-btn .arrow { display: none; }
+}
