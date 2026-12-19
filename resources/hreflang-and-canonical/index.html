@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W7FC65R2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google tag -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zuqv2eaqau");
+</script>
+<!-- End Microsoft Clarity -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hreflang canonical rules: using both tags together</title>
+<meta name="description" content="The hreflang canonical rules that keep language versions indexed: self-referencing canonicals, return links, x-default, and the conflicts that break both tags.">
+<link rel="canonical" href="https://www.misherwebmaster.com/resources/hreflang-and-canonical/">
+<link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Hreflang canonical rules: how to use both tags together", "description": "The hreflang canonical rules that keep language versions indexed: self-referencing canonicals, return links, x-default, and the conflicts that break both tags.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "image": "https://www.misherwebmaster.com/assets/covers/hreflang-and-canonical.jpg", "author": {"@type": "Person", "name": "Nauman Chaudhry", "url": "https://www.misherwebmaster.com/authors/#nauman-chaudhry", "sameAs": ["https://www.naumanchaudhry.me/about"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.misherwebmaster.com/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.misherwebmaster.com/resources/"}, {"@type": "ListItem", "position": 3, "name": "Hreflang canonical rules: how to use both tags together"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should hreflang point to the canonical URL?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Hreflang tags should list only the canonical, indexable version of each page. If a hreflang URL redirects, carries tracking parameters or canonicalizes to another page, Google gets conflicting signals and may ignore the annotation. Keep canonical and hreflang pointing at the same set of clean URLs."}}, {"@type": "Question", "name": "Can I canonicalize all language versions to the English page?", "acceptedAnswer": {"@type": "Answer", "text": "No. That tells Google the translations are duplicates of the English page, so they can drop out of the index and hreflang can't bring them back. Google says to point each page's canonical to a page in the same language. Each language version should use a self-referencing canonical."}}, {"@type": "Question", "name": "Do I need a self-referencing hreflang tag?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Google's documentation says each language version must list itself as well as all other versions. The simplest way to meet that rule is to output the same complete block of hreflang tags on every version, so each page automatically includes its own URL alongside the others."}}, {"@type": "Question", "name": "What is x-default in hreflang?", "acceptedAnswer": {"@type": "Answer", "text": "x-default marks the page to show users whose language or region doesn't match any version you list. It's commonly used for a language selector or a main international page. It's optional, but Google recommends it for language selectors and home pages that redirect visitors based on their location."}}, {"@type": "Question", "name": "Where should I put hreflang tags: HTML, header or sitemap?", "acceptedAnswer": {"@type": "Answer", "text": "Any of the three works. Google treats HTML link elements, HTTP headers and XML sitemaps as equivalent, and using more than one gives no benefit. HTML is easiest to check on small sites. Sitemaps are easier to maintain on large sites, and headers suit non-HTML files like PDFs."}}]}]}</script>
+</head>
+<body data-page="post">
+<nav class="nav" aria-label="Main" data-static><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources" aria-current="page"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+<main class="wrap wide">
+
+  <header class="card post-hero reveal" data-no-tilt>
+    <div class="post-hero-text">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/resources/">Resources</a><span>›</span><span aria-current="page">Hreflang canonical rules</span></nav>
+      <h1>Hreflang canonical rules: how to use both tags together</h1>
+      <p class="dek">The hreflang canonical rules that keep language versions indexed: self-referencing canonicals, return links, x-default, and the conflicts that break both tags.</p>
+      <div class="byline">
+        <img src="/assets/authors/nauman-chaudhry.jpg" alt="">
+        <span><strong><a href="/authors/#nauman-chaudhry">Nauman Chaudhry</a></strong></span>
+        <span class="dot">·</span><span><time datetime="2026-12-18">18 Dec 2026</time></span>
+        <span class="dot">·</span><span>8 min read</span>
+      </div>
+    </div>
+    <div class="post-hero-art thumb"><img class="art" src="/assets/covers/hreflang-and-canonical.jpg" alt=""></div>
+  </header>
+
+  <div class="post-layout">
+    <aside class="toc-wrap">
+      <nav class="card toc" aria-label="On this page" data-no-tilt data-toc>
+        <p class="eyebrow">On this page</p>
+        <ol>
+          <li><a href="#what-does-each-tag-actually-do">What does each tag actually do?</a></li>
+          <li><a href="#how-should-hreflang-and-canonical-tags-work-together">How should hreflang and canonical tags work together?</a></li>
+          <li><a href="#what-are-the-most-common-hreflang-and-canonical-conflicts">What are the most common hreflang and canonical conflicts?</a></li>
+          <li><a href="#how-do-you-check-your-hreflang-and-canonical-setup">How do you check your hreflang and canonical setup?</a></li>
+          <li><a href="#the-rules-in-short">The rules in short</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ol>
+        <div class="toc-progress" aria-hidden="true"><span data-progress></span></div>
+      </nav>
+    </aside>
+
+    <article class="card article reveal" data-no-tilt>
+<p class="lede">The fastest way to wipe a translated site out of Google is a single line copied into every template: a canonical tag pointing at the English homepage. It tells Google the German, French and Spanish pages are duplicates of the English one, and hreflang can't rescue them after that.</p>
+<p>Hreflang and canonical tags answer different questions, and the hreflang canonical problems people hit almost always come from making one tag do the other's job. Canonical says "this is the main URL for this content." Hreflang says "here are the other language or regional versions of this page." Used together correctly, they're simple.</p>
+<p>This guide gives you the rules for combining them, a code example you can copy, the conflicts that break each tag, and how to confirm Google read your setup the way you meant it. If you want the wider picture first, see how this fits in <a href="/resources/technical-seo-vs-on-page-seo/">technical SEO vs on-page SEO</a>.</p>
+<p class="post-cta"><a class="btn" href="/contact/"><span>Get your hreflang audited</span></a></p>
+<h2 id="what-does-each-tag-actually-do">What does each tag actually do?</h2>
+<p>A canonical tag tells search engines which URL is the preferred version among duplicates, and hreflang tells them which URL to show to users in each language or region. Canonical consolidates. Hreflang connects. They're not alternatives to each other.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Canonical (<code>rel="canonical"</code>)</th>
+<th>Hreflang (<code>rel="alternate" hreflang="..."</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Job</td>
+<td>Pick the main URL among duplicates</td>
+<td>Map equivalent pages across languages or regions</td>
+</tr>
+<tr>
+<td>Points to</td>
+<td>One URL</td>
+<td>Every version, including itself</td>
+</tr>
+<tr>
+<td>Typical use</td>
+<td>Parameter URLs, tracking codes, products in several categories</td>
+<td>en-us vs en-gb, English vs German</td>
+</tr>
+<tr>
+<td>Where it lives</td>
+<td>HTML head or HTTP header</td>
+<td>HTML head, HTTP header or XML sitemap</td>
+</tr>
+<tr>
+<td>If it's wrong</td>
+<td>The wrong URL gets indexed, or a page drops out</td>
+<td>The wrong language version shows in results</td>
+</tr>
+</tbody>
+</table></div>
+<p>The key idea: a translated page is not a duplicate of the original. A German page and an English page say the same thing in different words, so each one is its own canonical. Hreflang then tells Google they're siblings.</p>
+<p>The tricky case is same-language regional pages, like en-us and en-gb versions that are nearly identical. Those can look like duplicates, so the hreflang links matter even more there.</p>
+<h2 id="how-should-hreflang-and-canonical-tags-work-together">How should hreflang and canonical tags work together?</h2>
+<p>Each language or regional version should have a self-referencing canonical, and its hreflang tags should list every version, including itself, using those canonical URLs. That's the whole <strong>canonical hreflang</strong> setup in one sentence. Here are the rules in detail.</p>
+<h3 id="1-every-version-canonicalizes-to-itself">1. Every version canonicalizes to itself</h3>
+<p>The German page's canonical points to the German page, not to the English one. Google's guide to <a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" target="_blank" rel="noopener">consolidating duplicate URLs</a> says to specify a canonical page in the same language, or the best possible substitute if one doesn't exist.</p>
+<h3 id="2-hreflang-lists-every-version-including-the-page-itself">2. Hreflang lists every version, including the page itself</h3>
+<p>Google's documentation on <a href="https://developers.google.com/search/docs/specialty/international/localized-versions" target="_blank" rel="noopener">localized versions</a> is direct about this: "Each language version must list itself as well as all other language versions." So the same block of hreflang tags appears on every version.</p>
+<h3 id="3-links-must-go-both-ways">3. Links must go both ways</h3>
+<p>If the English page points to the German page, the German page must point back. The same Google page warns: "If two pages don't both point to each other, the tags will be ignored." Missing return links are one of the most common hreflang errors.</p>
+<h3 id="4-hreflang-urls-should-be-the-canonical-urls">4. Hreflang URLs should be the canonical URLs</h3>
+<p>Only list URLs that are indexable and canonical: no parameter versions, no redirects, no pages that canonicalize somewhere else. If your hreflang points to a URL whose canonical names a different URL, you're sending Google two answers to one question. Keep the two tags pointing at the same set of clean URLs.</p>
+<h3 id="5-use-full-urls-and-valid-codes">5. Use full URLs and valid codes</h3>
+<p>Hreflang URLs must be fully qualified, including https and the domain. Language codes use ISO 639-1 (like <code>de</code>), with an optional ISO 3166-1 Alpha 2 region (like <code>de-AT</code>). You can use a language alone, but you can't use a country code by itself. For canonicals, Google also recommends absolute URLs over relative paths.</p>
+<h3 id="6-add-x-default-for-everyone-else">6. Add x-default for everyone else</h3>
+<p>Use <code>hreflang="x-default"</code> for the page that should show when no other version matches, such as a language selector or your main international page.</p>
+<h3 id="7-never-put-hreflang-on-the-canonical-link-itself">7. Never put hreflang on the canonical link itself</h3>
+<p>Google ignores canonical links that carry an <code>hreflang</code>, <code>lang</code>, <code>media</code> or <code>type</code> attribute when it picks a canonical. Use a separate <code>rel="alternate"</code> link for each language version.</p>
+<p>Here's what the head of the US English page looks like with all of that applied:</p>
+<pre><code class="language-html">&lt;link rel=&quot;canonical&quot; href=&quot;https://example.com/en-us/pricing/&quot; /&gt;
+&lt;link rel=&quot;alternate&quot; hreflang=&quot;en-us&quot; href=&quot;https://example.com/en-us/pricing/&quot; /&gt;
+&lt;link rel=&quot;alternate&quot; hreflang=&quot;en-gb&quot; href=&quot;https://example.com/en-gb/pricing/&quot; /&gt;
+&lt;link rel=&quot;alternate&quot; hreflang=&quot;de&quot; href=&quot;https://example.com/de/preise/&quot; /&gt;
+&lt;link rel=&quot;alternate&quot; hreflang=&quot;x-default&quot; href=&quot;https://example.com/pricing/&quot; /&gt;
+</code></pre>
+<p>The en-gb page uses the identical alternate block, and only its canonical changes to its own URL. Same for the German page.</p>
+<p class="post-cta"><a class="btn" href="/contact/"><span>Request a technical SEO audit</span></a></p>
+<h2 id="what-are-the-most-common-hreflang-and-canonical-conflicts">What are the most common hreflang and canonical conflicts?</h2>
+<p>The most common conflicts are canonicals that point every language to one master page, hreflang that lists non-canonical URLs, and missing return links. Each one sends Google mixed signals, and Google then makes its own choice, which may not be yours.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Conflict</th>
+<th>What happens</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All language versions canonicalize to the English page</td>
+<td>Translations are treated as duplicates and drop out of the index</td>
+<td>Self-referencing canonical on each version</td>
+</tr>
+<tr>
+<td>Hreflang points to URLs with parameters, redirects or other canonicals</td>
+<td>Conflicting signals; the hreflang may be ignored</td>
+<td>List only clean, canonical, 200-status URLs</td>
+</tr>
+<tr>
+<td>No return link from one version</td>
+<td>Google ignores that pair</td>
+<td>Use the same full alternate block on every version</td>
+</tr>
+<tr>
+<td>Page lists the others but not itself</td>
+<td>The cluster is incomplete</td>
+<td>Add a self-referencing hreflang</td>
+</tr>
+<tr>
+<td>Canonical and hreflang set by different plugins or templates</td>
+<td>Duplicate or contradictory tags in the head</td>
+<td>One source for each tag; check the rendered head</td>
+</tr>
+<tr>
+<td>Relative URLs in hreflang</td>
+<td>Tags can be invalid</td>
+<td>Full URLs with https and domain</td>
+</tr>
+<tr>
+<td>Canonical tag in the body</td>
+<td>Google disregards it</td>
+<td>Keep it in the head</td>
+</tr>
+<tr>
+<td>Language version is noindex</td>
+<td>It can't be shown, so hreflang to it is wasted</td>
+<td>Index it, or remove it from the cluster</td>
+</tr>
+</tbody>
+</table></div>
+<p>The template problem deserves a special mention. Google's post on <a href="https://developers.google.com/search/blog/2013/04/5-common-mistakes-with-relcanonical" target="_blank" rel="noopener">common rel=canonical mistakes</a> flags copied templates and SEO plugins that add canonicals pointing to the wrong URL, and notes that multiple canonicals can cause all of them to be ignored. On multilingual sites, a translation plugin and an SEO plugin often both try to output these tags.</p>
+<h3 id="what-about-near-identical-regional-pages">What about near-identical regional pages?</h3>
+<p>If your en-us and en-gb pages are almost the same, Google may still cluster them and pick one as canonical. Google's guidance on <a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites" target="_blank" rel="noopener">multi-regional sites</a> recommends using rel canonical together with hreflang so "the correct language or regional URL is served to searchers." Giving each version real local differences, like currency, prices, spelling and contact details, also helps them stand apart.</p>
+<h2 id="how-do-you-check-your-hreflang-and-canonical-setup">How do you check your hreflang and canonical setup?</h2>
+<p>Check the rendered page source for the tags, then use Search Console's URL Inspection tool to see whether Google agrees with your canonical. A crawler that reports hreflang errors speeds this up on larger sites.</p>
+<ol>
+<li>Open each language version and view the rendered head (in Chrome, right-click and choose <strong>Inspect</strong>, not just <strong>View page source</strong>, so you see tags added by JavaScript). Confirm one canonical and the full alternate block.</li>
+<li>In Google Search Console, paste the URL into the <strong>URL Inspection</strong> bar at the top.</li>
+<li>Expand <strong>Page indexing</strong>. Compare <strong>User-declared canonical</strong> with <strong>Google-selected canonical</strong>, as described in Google's <a href="https://support.google.com/webmasters/answer/9012289" target="_blank" rel="noopener">URL Inspection help</a>. If they differ on a language version, Google has treated it as a duplicate.</li>
+<li>Repeat for at least one page per language or region.</li>
+<li>If Google picked a different canonical, work through its <a href="https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting" target="_blank" rel="noopener">canonicalization troubleshooting guide</a>. It lists missing localized annotations as a common cause and notes that pages can stay clustered for up to two weeks after a fix.</li>
+</ol>
+<h2 id="the-rules-in-short">The rules in short</h2>
+<p>Give every language version a canonical that points to itself, list every version (itself included) in a matching hreflang block, and use only clean, full, canonical URLs in both. Most hreflang canonical problems come from templates and plugins, so check the rendered head and URL Inspection rather than trusting the settings screen.</p>
+<p class="post-cta"><a class="btn" href="/contact/"><span>Book an SEO audit</span></a></p>
+<p>For the rest of the technical checklist, go back to <a href="/resources/technical-seo-vs-on-page-seo/">technical SEO vs on-page SEO</a>, or if you're doing this alone, start with the plan in <a href="/resources/how-to-do-seo-yourself/">how to do SEO yourself</a>.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq">
+<details><summary>Should hreflang point to the canonical URL?<span class="plus">+</span></summary><p>Yes. Hreflang tags should list only the canonical, indexable version of each page. If a hreflang URL redirects, carries tracking parameters or canonicalizes to another page, Google gets conflicting signals and may ignore the annotation. Keep canonical and hreflang pointing at the same set of clean URLs.</p></details>
+<details><summary>Can I canonicalize all language versions to the English page?<span class="plus">+</span></summary><p>No. That tells Google the translations are duplicates of the English page, so they can drop out of the index and hreflang can't bring them back. Google says to point each page's canonical to a page in the same language. Each language version should use a self-referencing canonical.</p></details>
+<details><summary>Do I need a self-referencing hreflang tag?<span class="plus">+</span></summary><p>Yes. Google's documentation says each language version must list itself as well as all other versions. The simplest way to meet that rule is to output the same complete block of hreflang tags on every version, so each page automatically includes its own URL alongside the others.</p></details>
+<details><summary>What is x-default in hreflang?<span class="plus">+</span></summary><p>x-default marks the page to show users whose language or region doesn't match any version you list. It's commonly used for a language selector or a main international page. It's optional, but Google recommends it for language selectors and home pages that redirect visitors based on their location.</p></details>
+<details><summary>Where should I put hreflang tags: HTML, header or sitemap?<span class="plus">+</span></summary><p>Any of the three works. Google treats HTML link elements, HTTP headers and XML sitemaps as equivalent, and using more than one gives no benefit. HTML is easiest to check on small sites. Sitemaps are easier to maintain on large sites, and headers suit non-HTML files like PDFs.</p></details>
+</div>
+
+      <div class="author-card">
+        <img src="/assets/authors/nauman-chaudhry.jpg" alt="">
+        <div>
+          <p class="eyebrow" style="margin-bottom: 6px">Written by</p>
+          <h3>Nauman Chaudhry</h3>
+          <p class="muted">Nauman Chaudhry is a product agnostic engineer:</p>
+          <a class="more" href="/authors/#nauman-chaudhry">More about Nauman →</a>
+        </div>
+      </div>
+    </article>
+
+    <aside class="side-wrap">
+      <div class="card side reveal" data-no-tilt>
+        <p class="eyebrow">Share</p>
+        <div class="share">
+          <a class="share-btn" href="#" data-share="x" aria-label="Share on X"><span data-icon="x"></span></a>
+          <a class="share-btn" href="#" data-share="linkedin" aria-label="Share on LinkedIn"><span data-icon="linkedin"></span></a>
+          <a class="share-btn" href="#" data-share="email" aria-label="Share by email"><span data-icon="contact"></span></a>
+          <button class="share-btn" type="button" data-share="copy" aria-label="Copy link"><span data-icon="link"></span></button>
+        </div>
+        <p class="form-note" data-share-note aria-live="polite"></p>
+      </div>
+      <div class="card side promo reveal" data-no-tilt>
+        <div class="promo-tiles"><span class="ico" data-icon="search"></span><span class="ico" data-icon="chart"></span><span class="ico" data-icon="doc"></span></div>
+        <h3>Want a hand with this?</h3>
+        <p class="muted">Tell me what you’re working on and I’ll reply with a short, prioritized plan.</p>
+        <a class="btn" href="/contact/"><span>Get in touch</span></a>
+      </div>
+    </aside>
+  </div>
+
+  <section class="card recent reveal" data-no-tilt>
+    <div class="recent-head"><h2>More from Search Notes</h2><a class="btn ghost" href="/resources/"><span data-icon="back"></span><span>All resources</span></a></div>
+    <div class="recent-grid">
+      <a class="img-story top" href="/resources/technical-seo-vs-on-page-seo/"><div class="thumb"><img class="art" src="/assets/covers/technical-seo-vs-on-page-seo.jpg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>10 min read</span></div><h3>Technical SEO vs on page SEO: what each covers and where to start</h3></a>
+      <a class="img-story top" href="/resources/content-strategy/"><div class="thumb"><img class="art" src="/assets/covers/content-strategy.jpg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>14 min read</span></div><h3>Content strategy: a framework, a worked example and a template</h3></a>
+      <a class="img-story top" href="/resources/how-to-do-seo-yourself/"><div class="thumb"><img class="art" src="/assets/covers/how-to-do-seo-yourself.jpg" alt=""></div><div class="meta"><span class="cat">Guide</span><span>11 min read</span></div><h3>How to do SEO yourself: a step-by-step 90-day plan</h3></a>
+      <a class="img-story top" href="/resources/keyword-research-checklist/"><div class="thumb"><img class="art" src="/assets/covers/keyword-research-checklist.jpg" alt=""></div><div class="meta"><span class="cat">Freebie</span><span>9 min read</span></div><h3>The keyword research checklist I&#x27;d use on any new site</h3></a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span data-year></span> Misher Webmaster</p>
+    <nav class="socials" aria-label="Misher Webmaster on social media">
+      <a class="ico sm hover-self" href="https://www.linkedin.com/in/misher/" rel="me noopener" target="_blank" aria-label="LinkedIn" data-icon="linkedin"></a>
+      <a class="ico sm hover-self" href="https://x.com/ZahidaMisher" rel="me noopener" target="_blank" aria-label="X" data-icon="xlogo"></a>
+      <a class="ico sm hover-self" href="https://www.instagram.com/misherwebmaster/" rel="me noopener" target="_blank" aria-label="Instagram" data-icon="instagram"></a>
+    </nav>
+  </footer>
+</main>
+
+<script src="/app.js?v=7"></script>
+</body>
+</html>

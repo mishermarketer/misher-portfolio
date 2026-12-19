@@ -34,6 +34,10 @@ PUBLISHED = ("2026-12-16", "16 Dec 2026")
 PUBLISH_DATES = {
     "local-seo-for-small-business": "2026-12-17", "semrush-vs-similarweb": "2026-12-17",
     "check-internal-links": "2026-12-17",
+    "content-pillars": "2026-12-18", "best-seo-tools-for-small-businesses": "2026-12-18",
+    "hreflang-and-canonical": "2026-12-18",
+    "blog-post-template": "2026-12-19", "semrush-alternatives": "2026-12-19",
+    "dofollow-vs-nofollow": "2026-12-19",
 }
 
 # Published posts, in calendar order (the first 26 of the content plan).
@@ -52,6 +56,10 @@ POSTS = [
     "blog-post-examples", "what-is-an-seo-report", "link-building-tools",
     # 17 Dec 2026 batch.
     "local-seo-for-small-business", "semrush-vs-similarweb", "check-internal-links",
+    # 18 Dec 2026 batch.
+    "content-pillars", "best-seo-tools-for-small-businesses", "hreflang-and-canonical",
+    # 19 Dec 2026 batch.
+    "blog-post-template", "semrush-alternatives", "dofollow-vs-nofollow",
     # SEO Zombie news, newest last.
     "google-serpapi-lawsuit", "chatgpt-business-hub-auto-publish", "google-december-2026-core-update",
     "google-search-sign-in-wall", "google-january-2027-core-update",

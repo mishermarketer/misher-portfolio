@@ -48,8 +48,18 @@
       "permanent": true
     },
     {
+      "source": "/best-seo-tools-for-small-businesses.html",
+      "destination": "/resources/best-seo-tools-for-small-businesses/",
+      "permanent": true
+    },
+    {
       "source": "/blog-post-examples.html",
       "destination": "/resources/blog-post-examples/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-post-template.html",
+      "destination": "/resources/blog-post-template/",
       "permanent": true
     },
     {
@@ -118,8 +128,18 @@
       "permanent": true
     },
     {
+      "source": "/content-pillars.html",
+      "destination": "/resources/content-pillars/",
+      "permanent": true
+    },
+    {
       "source": "/content-strategy.html",
       "destination": "/resources/content-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/dofollow-vs-nofollow.html",
+      "destination": "/resources/dofollow-vs-nofollow/",
       "permanent": true
     },
     {
@@ -188,6 +208,11 @@
       "permanent": true
     },
     {
+      "source": "/hreflang-and-canonical.html",
+      "destination": "/resources/hreflang-and-canonical/",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
@@ -220,6 +245,11 @@
     {
       "source": "/resources.html",
       "destination": "/resources/",
+      "permanent": true
+    },
+    {
+      "source": "/semrush-alternatives.html",
+      "destination": "/resources/semrush-alternatives/",
       "permanent": true
     },
     {

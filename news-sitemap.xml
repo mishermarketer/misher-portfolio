@@ -25,20 +25,4 @@
       <news:title>Google deindexed a 20-year-old retailer down to one page, with no manual action</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-search-sign-in-wall/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T09:00:00+05:00</news:publication_date>
-      <news:title>Google now asks signed-out searchers to sign in after result 30, cutting rank trackers off</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-january-2027-core-update/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T09:00:00+05:00</news:publication_date>
-      <news:title>Google preannounces a January 2027 core update focused on freshness</news:title>
-    </news:news>
-  </url>
 </urlset>

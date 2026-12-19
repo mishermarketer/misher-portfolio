@@ -44,10 +44,14 @@ The site has four parts: SEO services, case studies (Work), Search Notes (guides
 ## Search Notes: guides
 
 - [Search Notes: all guides](https://www.misherwebmaster.com/resources/): Search Notes: guides, tool comparisons, notes and free templates on SEO and content strategy from Misher Webmaster.
+- [Best SEO tools for small businesses on a budget (2027)](https://www.misherwebmaster.com/resources/best-seo-tools-for-small-businesses/): The best SEO tools for small businesses at $0, under $50 and around $100 a month, with live December 2026 prices and the order to add them in.
 - [17 blog post examples and what makes each one work](https://www.misherwebmaster.com/resources/blog-post-examples/): 17 blog post examples sorted by type, from how-to guides and data studies to essays and postmortems, with the one thing worth copying from each post.
+- [Blog post template: 8 formats you can copy](https://www.misherwebmaster.com/resources/blog-post-template/): A free blog post template with the fields every post needs, plus 8 formats to copy: how-to, list, explainer, comparison and more, for Google Docs or Word.
 - [How to check internal links on any website (free)](https://www.misherwebmaster.com/resources/check-internal-links/): How to check internal links on one page or a whole site with free tools, which problems to look for first, and how to fix orphan pages and broken links.
 - [How to do a content audit: keep, refresh, merge or delete](https://www.misherwebmaster.com/resources/content-audit/): A step-by-step content audit that ends in one decision per URL: keep, refresh, merge or delete. Includes the decision rules and a spreadsheet template.
+- [What are content pillars? Definition, examples and setup](https://www.misherwebmaster.com/resources/content-pillars/): What are content pillars? A plain definition, the two ways marketers use the term, examples for six business types, and a five-step way to choose your own.
 - [Content strategy: a framework, worked example and template](https://www.misherwebmaster.com/resources/content-strategy/): A practical content strategy guide: six decisions that make the plan, a worked example from goal to calendar, and a fill-in template you can copy today.
+- [Dofollow vs nofollow links: do nofollow links help SEO?](https://www.misherwebmaster.com/resources/dofollow-vs-nofollow/): Dofollow vs nofollow links explained: what each tag tells Google, when to use sponsored and ugc, whether nofollow links still help SEO, and how to check them.
 - [Google Search Console vs Google Analytics: what each shows](https://www.misherwebmaster.com/resources/google-search-console-vs-google-analytics/): Google Search Console vs Google Analytics: what each tool measures, why clicks never match sessions, and which one to open for each SEO question you have.
 - [How to become SEO specialist: a no-experience roadmap](https://www.misherwebmaster.com/resources/how-to-become-an-seo-specialist/): How to become SEO specialist material with no experience: the skills to learn, free courses, a portfolio site to practice on, and how to land the first job.
 - [How to build backlinks: 11 methods that still work](https://www.misherwebmaster.com/resources/how-to-build-backlinks/): How to build backlinks without buying them: 11 methods that still work, from reclaiming mentions to citable assets, plus what Google counts as link spam.
@@ -55,6 +59,7 @@ The site has four parts: SEO services, case studies (Work), Search Notes (guides
 - [How to turn off AI Mode on Google (and what really works)](https://www.misherwebmaster.com/resources/how-to-turn-off-ai-mode/): How to turn off AI Mode on Google: there's no master switch, but these desktop, Chrome and mobile workarounds hide it. Steps checked December 2026.
 - [How to write a blog post that ranks: a 12-step process](https://www.misherwebmaster.com/resources/how-to-write-a-blog-post/): How to write a blog post that ranks: 12 steps from search intent and outline to draft, on-page SEO and updates, plus a free template you can copy.
 - [How to write a content brief writers actually follow](https://www.misherwebmaster.com/resources/how-to-write-a-content-brief/): How to write a content brief in 8 steps, with the fields to include, an annotated SEO example and the mistakes that make writers ignore the brief.
+- [Hreflang canonical rules: using both tags together](https://www.misherwebmaster.com/resources/hreflang-and-canonical/): The hreflang canonical rules that keep language versions indexed: self-referencing canonicals, return links, x-default, and the conflicts that break both tags.
 - [What is influencer content strategy? A plain-English guide](https://www.misherwebmaster.com/resources/influencer-content-strategy/): What is influencer content strategy? How it differs from influencer marketing, what goes into one, the FTC disclosure rules, and a 6-step way to build one.
 - [Keyword research checklist: 15 steps to a keyword map](https://www.misherwebmaster.com/resources/keyword-research-checklist/): A 15-step keyword research checklist that takes you from a seed list to a finished keyword map, plus a free template with every column filled in.
 - [Local SEO for small business: the 20 things that matter](https://www.misherwebmaster.com/resources/local-seo-for-small-business/): Local SEO for small business, cut to the 20 tasks that move map rankings: Business Profile, reviews, local pages, citations and tracking. Plus what to skip.
@@ -78,6 +83,7 @@ The site has four parts: SEO services, case studies (Work), Search Notes (guides
 - [Ahrefs vs Semrush: prices, limits and which to pick](https://www.misherwebmaster.com/resources/ahrefs-vs-semrush/): Ahrefs vs Semrush compared on December 2026 prices, plan limits, backlinks, keywords and AI search tracking, with a clear pick for each type of team.
 - [Content marketing tools and platforms worth paying for](https://www.misherwebmaster.com/resources/content-marketing-tools/): The content marketing tools worth paying for, by job: research, planning, writing, design, distribution and reporting, with 2026 prices and a lean stack.
 - [Best link building tools: 8 picks by job and budget](https://www.misherwebmaster.com/resources/link-building-tools/): The best link building tools sorted by job: finding links, finding contacts and running outreach. Prices as of December 2026, free options, and what to skip.
+- [Semrush alternative picks for 2027, including cheaper ones](https://www.misherwebmaster.com/resources/semrush-alternatives/): Looking for a Semrush alternative? Six options compared on December 2026 prices and limits, from free tools to Ahrefs, with a pick for each kind of team.
 - [Semrush vs Similarweb: traffic data compared](https://www.misherwebmaster.com/resources/semrush-vs-similarweb/): Semrush vs Similarweb: where each tool's traffic numbers come from, which one to trust for SEO or market research, and what each costs as of December 2026.
 
 ## SEO Zombie: news
@@ -94,7 +100,8 @@ The site has four parts: SEO services, case studies (Work), Search Notes (guides
 
 ## Optional
 
-- [Search Notes: page 2 of 5](https://www.misherwebmaster.com/resources/page/2/)
-- [Search Notes: page 3 of 5](https://www.misherwebmaster.com/resources/page/3/)
-- [Search Notes: page 4 of 5](https://www.misherwebmaster.com/resources/page/4/)
-- [Search Notes: page 5 of 5](https://www.misherwebmaster.com/resources/page/5/)
+- [Search Notes: page 2 of 6](https://www.misherwebmaster.com/resources/page/2/)
+- [Search Notes: page 3 of 6](https://www.misherwebmaster.com/resources/page/3/)
+- [Search Notes: page 4 of 6](https://www.misherwebmaster.com/resources/page/4/)
+- [Search Notes: page 5 of 6](https://www.misherwebmaster.com/resources/page/5/)
+- [Search Notes: page 6 of 6](https://www.misherwebmaster.com/resources/page/6/)
