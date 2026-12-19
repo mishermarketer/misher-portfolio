@@ -504,6 +504,8 @@ def write_post(post, posts, live):
         dated += f' · Updated <time datetime="{post["modified"]}">{post["updated_label"]}</time>'
     if post.get("developing"):
         dated += " · Developing story"
+    hero_cta = (f'\n      <a class="btn hero-cta-btn" href="contact.html"><span>{escape(CONTACT_CTA[post["slug"]])}</span>'
+                f'<span class="arrow" aria-hidden="true">→</span></a>' if post["slug"] in CONTACT_CTA else "")
     out = [HEAD.format(title=escape(post["title"]), desc=escape(post["desc"]),
                        schema=schema(post, faqs), page="post")]
     out.append(f"""<main class="wrap wide">
@@ -512,7 +514,7 @@ def write_post(post, posts, live):
     <div class="post-hero-text">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>›</span><a href="resources.html">Resources</a><span>›</span>{zombie}<span aria-current="page">{escape(short(post["h1"]))}</span></nav>
       <h1>{escape(post["h1"])}</h1>
-      <p class="dek">{escape(post["desc"])}</p>
+      <p class="dek">{escape(post["desc"])}</p>{hero_cta}
       <div class="byline">
         <img src="assets/authors/{au["slug"]}.jpg" alt="">
         <span><strong><a href="authors.html#{au["slug"]}">{escape(au["name"])}</a></strong></span>
