@@ -997,3 +997,10 @@ a.chip { text-decoration: none; }
   .nav a svg { width: 22px; height: 22px; }
   .nav a.nav-brand img { width: 26px; height: 26px; }
 }
+
+/* Downloadable template box inside a post (#download). */
+.download-card { scroll-margin-top: 100px; }
+.download-card .template-head { flex-wrap: wrap; justify-content: flex-start; column-gap: 16px; row-gap: 4px; }
+.download-card .template-head .eyebrow { white-space: nowrap; }
+.download-card .template-head .muted { font-size: 13px; }
+.download-card .post-cta { margin: 16px 0 0; font-family: inherit; font-size: inherit; }
