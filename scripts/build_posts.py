@@ -218,6 +218,49 @@ def service_href(path, text):
     return SERVICES["hub"]
 
 
+# Contact button at the end of each blog post (news posts get none).
+CONTACT_CTA = {
+    "content-strategy": "Plan my content strategy",
+    "how-to-do-seo-yourself": "Get my SEO reviewed",
+    "keyword-research-checklist": "Get my keyword research",
+    "how-to-turn-off-ai-mode": "Improve my AI visibility",
+    "how-to-write-a-blog-post": "Get my blog posts written",
+    "what-is-a-title-tag": "Get my title tags reviewed",
+    "google-search-console-vs-google-analytics": "Set up my analytics",
+    "technical-seo-vs-on-page-seo": "Get a technical SEO audit",
+    "what-are-backlinks": "Get help with backlinks",
+    "seo-for-small-business": "Get SEO for my business",
+    "what-is-a-content-calendar": "Build my content calendar",
+    "what-is-ai-seo": "Get cited by AI search",
+    "ahrefs-vs-semrush": "Pick the right SEO tool",
+    "content-audit": "Get a content audit",
+    "how-to-become-an-seo-specialist": "Ask about SEO training",
+    "how-to-write-a-content-brief": "Get content briefs written",
+    "seo-report-template": "Get monthly SEO reports",
+    "ahrefs-pricing": "Pick the right Ahrefs plan",
+    "seo-content-strategy": "Plan my SEO content",
+    "ahrefs-alternatives": "Help me pick an SEO tool",
+    "how-to-build-backlinks": "Get link building help",
+    "influencer-content-strategy": "Plan my influencer content",
+    "ahrefs-vs-semrush-vs-moz": "Choose my SEO stack",
+    "content-marketing-tools": "Set up my content stack",
+    "what-is-keyword-difficulty": "Find keywords I can win",
+    "ahrefs-review": "Ask me about Ahrefs",
+    "blog-post-examples": "Get my blog posts written",
+    "what-is-an-seo-report": "Get monthly SEO reports",
+    "link-building-tools": "Get link building help",
+    "local-seo-for-small-business": "Get local SEO help",
+    "semrush-vs-similarweb": "Choose the right tool",
+    "check-internal-links": "Audit my internal links",
+    "content-pillars": "Plan my content pillars",
+    "best-seo-tools-for-small-businesses": "Choose my SEO tools",
+    "hreflang-and-canonical": "Fix my hreflang tags",
+    "blog-post-template": "Get my blog posts written",
+    "semrush-alternatives": "Find my Semrush alternative",
+    "dofollow-vs-nofollow": "Get my backlinks audited",
+}
+
+
 def work_with_html(post, by_slug):
     """The closing "work with me" note for a post (empty if nothing fits)."""
     entry = WORK_WITH.get(post["slug"]) or BEAT_WORK.get(post.get("beat"))
@@ -233,6 +276,9 @@ def work_with_html(post, by_slug):
     if guides:
         g = " and ".join(f'<a href="{s}.html">{escape(by_slug[s]["h1"])}</a>' for s in guides)
         html += f"<p>Background reading: {g}.</p>"
+    if post["slug"] in CONTACT_CTA:
+        html += (f'\n        <a class="btn post-cta-btn" href="contact.html">'
+                 f'<span>{escape(CONTACT_CTA[post["slug"]])}</span><span class="arrow" aria-hidden="true">→</span></a>')
     return f'\n      <aside class="post-next" aria-label="Work with me">\n        {html}\n      </aside>'
 NOTE_ICON = {"A": "search", "B": "search", "C": "doc", "D": "target", "E": "doc", "F": "tool",
              "G": "chart", "H": "link", "I": "idea", "J": "chart", "K": "target", "L": "note", "M": "tool"}
