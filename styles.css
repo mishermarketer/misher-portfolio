@@ -1027,3 +1027,11 @@ a.chip { text-decoration: none; }
   .post-next .post-cta-btn { padding: 0 18px; text-align: center; }
   .post-next .post-cta-btn .arrow { display: none; }
 }
+
+/* Contact button in each blog post's header. */
+.post-hero .hero-cta-btn { color: var(--black); text-decoration: none; }
+.post-hero .hero-cta-btn .arrow { margin-left: 8px; }
+@media (max-width: 480px) {
+  .post-hero .hero-cta-btn { padding: 0 18px; }
+  .post-hero .hero-cta-btn .arrow { display: none; }
+}
