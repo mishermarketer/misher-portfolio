@@ -1011,3 +1011,10 @@ a.chip { text-decoration: none; }
 .hero-links a:hover { color: var(--amber-soft); border-color: currentColor; }
 .tl-row h3 a, .step h3 a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.25); }
 .tl-row h3 a:hover, .step h3 a:hover { color: var(--amber-soft); border-color: currentColor; }
+
+/* Downloadable template box inside a post (#download). */
+.download-card { scroll-margin-top: 100px; }
+.download-card .template-head { flex-wrap: wrap; justify-content: flex-start; column-gap: 16px; row-gap: 4px; }
+.download-card .template-head .eyebrow { white-space: nowrap; }
+.download-card .template-head .muted { font-size: 13px; }
+.download-card .post-cta { margin: 16px 0 0; font-family: inherit; font-size: inherit; }
