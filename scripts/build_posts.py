@@ -104,12 +104,13 @@ def category(fmt):
 
 
 def site_href(url, live):
-    """Map the Markdown's site-relative links onto this site's flat pages."""
-    m = re.match(r"/resources/(?:seo-zombie/)?([a-z0-9-]+)", url)
+    """Map the Markdown's site-relative links onto this site's flat pages.
+    A #fragment on a post link is kept, so CTAs can point at a section (#download)."""
+    m = re.match(r"/resources/(?:seo-zombie/)?([a-z0-9-]+)/?(#[\w-]+)?", url)
     if m and m.group(1) == "seo-zombie":
         return "seo-zombie.html"
     if m:
-        return f"{m.group(1)}.html" if m.group(1) in live else None
+        return f"{m.group(1)}.html{m.group(2) or ''}" if m.group(1) in live else None
     for prefix, page in (("/services", "contact.html"), ("/about", "about.html"),
                          ("/work", "work.html"), ("/contact", "contact.html"),
                          ("/resources", "resources.html"), ("/free", "resources.html")):
