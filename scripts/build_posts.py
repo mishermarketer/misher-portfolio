@@ -76,6 +76,8 @@ POSTS = [
     "google-uk-cma-indexing-appeal", "google-algorithmic-deindexing", "newsweek-openai-lawsuit",
     # 19 Dec 2026 news.
     "martin-splitt-leaves-google", "gemini-helium-ai-mode", "youtube-ai-overviews-citations",
+    # 20 Dec 2026 news.
+    "google-ftc-settlement-ai-search-opt-out", "google-discover-traffic-adapt", "google-rater-guidelines-multi-part-queries",
 ]
 
 CAT_LABEL = {"guide": "Guide", "tool": "Tool", "note": "Note", "freebie": "Freebie", "news": "News"}
@@ -201,6 +203,12 @@ WORK_WITH = {
                               ["how-to-turn-off-ai-mode", "what-is-ai-seo"]),
     "youtube-ai-overviews-citations": ([("pct", "AI citation tracking"), ("aeo", "AI search optimization")], None,
                                        ["what-is-ai-seo"]),
+    "google-ftc-settlement-ai-search-opt-out": ([("aeo", "AI search optimization (AEO and GEO)")], None,
+                                                ["how-to-turn-off-ai-mode", "what-is-ai-seo"]),
+    "google-discover-traffic-adapt": ([("audit", "SEO audits"), ("prune", "content audits")], None,
+                                      ["content-audit", "google-search-console-vs-google-analytics"]),
+    "google-rater-guidelines-multi-part-queries": ([("prune", "content audits"), ("local", "local SEO")], None,
+                                                   ["local-seo-for-small-business", "how-to-write-a-blog-post"]),
 }
 # News posts not listed above get the service for their beat.
 BEAT_WORK = {
@@ -285,6 +293,9 @@ CONTACT_CTA = {
     "martin-splitt-leaves-google": "Get a technical SEO audit",
     "gemini-helium-ai-mode": "Get seen in AI Mode",
     "youtube-ai-overviews-citations": "Get cited in AI Overviews",
+    "google-ftc-settlement-ai-search-opt-out": "Improve my AI visibility",
+    "google-discover-traffic-adapt": "Diagnose my traffic drop",
+    "google-rater-guidelines-multi-part-queries": "Get a content audit",
 }
 
 
@@ -946,7 +957,7 @@ NEWS_PUBLISHER = {"@type": "Organization", "name": "Misher Webmaster", "url": "i
                   "logo": {"@type": "ImageObject", "url": "assets/logo-spider.svg"}}
 # Slugs of published news posts (from POSTS). The newest lead the page,
 # 8 to a page, newest first; older ones go to /resources/seo-zombie/page/<n>/.
-NEWS_POSTS = ["newsweek-openai-lawsuit", "google-algorithmic-deindexing", "google-uk-cma-indexing-appeal", "google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit", "martin-splitt-leaves-google", "gemini-helium-ai-mode", "youtube-ai-overviews-citations"]
+NEWS_POSTS = ["newsweek-openai-lawsuit", "google-algorithmic-deindexing", "google-uk-cma-indexing-appeal", "google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit", "martin-splitt-leaves-google", "gemini-helium-ai-mode", "youtube-ai-overviews-citations", "google-ftc-settlement-ai-search-opt-out", "google-discover-traffic-adapt", "google-rater-guidelines-multi-part-queries"]
 NEWS_BEATS = [("algorithm", "chart", "Algorithm weather",
                "Core and spam updates, ranking volatility and what Google actually confirmed."),
               ("ai", "search", "AI search",
