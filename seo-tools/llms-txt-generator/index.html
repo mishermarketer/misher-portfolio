@@ -20,8 +20,8 @@
 <!-- End Microsoft Clarity -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>llms.txt Generator &amp; Checker (Free) — Misher Webmaster</title>
-<meta name="description" content="Free llms.txt generator and validator. Enter your site, check any llms.txt you already have, and build a new one from your sitemap in a minute. Edit, copy or download.">
+<title>Free llms.txt Generator, Checker &amp; Validator — Misher Webmaster</title>
+<meta name="description" content="Free llms.txt generator and validator. Check the llms.txt you have, build a new one from your sitemap in a minute, and see what llms.txt is, with a real example.">
 <link rel="canonical" href="https://www.misherwebmaster.com/seo-tools/llms-txt-generator/">
 <link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
 <meta property="og:title" content="llms.txt Generator & Checker — Misher Webmaster">
@@ -32,7 +32,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/seo-tools/tools.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"llms.txt Generator & Checker","url":"https://www.misherwebmaster.com/seo-tools/llms-txt-generator/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "llms.txt Generator & Checker", "url": "https://www.misherwebmaster.com/seo-tools/llms-txt-generator/", "applicationCategory": "SEO tool", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Misher Webmaster", "url": "https://www.misherwebmaster.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.misherwebmaster.com/"}, {"@type": "ListItem", "position": 2, "name": "Free AI SEO tools", "item": "https://www.misherwebmaster.com/seo-tools/"}, {"@type": "ListItem", "position": 3, "name": "llms.txt Generator"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is llms.txt used for?", "acceptedAnswer": {"@type": "Answer", "text": "llms.txt gives AI tools a short markdown guide to your website: a title, a one-line summary and links to your most important pages with a note on each. AI agents and coding assistants use it to understand a site without crawling every page."}}, {"@type": "Question", "name": "Where do I put my llms.txt file?", "acceptedAnswer": {"@type": "Answer", "text": "At the root of your domain, so it loads at yoursite.com/llms.txt, in the same place as robots.txt. A file in a subfolder or on a different subdomain won’t be found by tools that look for the standard location."}}, {"@type": "Question", "name": "Is llms.txt the same as robots.txt?", "acceptedAnswer": {"@type": "Answer", "text": "No. robots.txt tells crawlers what they may and may not fetch. llms.txt doesn’t allow or block anything; it summarises your site and points AI tools to the pages worth reading. You need robots.txt to control AI bots."}}, {"@type": "Question", "name": "What is llms-full.txt?", "acceptedAnswer": {"@type": "Answer", "text": "llms-full.txt is an optional companion file that contains the full text of your key pages in markdown, so an AI tool can read everything in one request. It’s mostly used for documentation sites. Most business sites only need llms.txt."}}, {"@type": "Question", "name": "Does Google use llms.txt?", "acceptedAnswer": {"@type": "Answer", "text": "Google has said it doesn’t use llms.txt for Search, and AI Overviews draw on Google’s normal search index. To appear in Google’s AI features, focus on crawlable, indexable pages with clear content and structured data."}}, {"@type": "Question", "name": "How often should I update llms.txt?", "acceptedAnswer": {"@type": "Answer", "text": "Whenever you add or retire an important page, change your services, or rename a section. For most sites that means a quick review every few months. Run this checker after each change to confirm the file is still live."}}]}]}</script>
 </head>
 <body data-page="tools">
 <nav class="nav" aria-label="Main" data-static><a href="/seo-tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
@@ -60,24 +60,104 @@
   <div id="check" aria-live="polite"></div>
   <div id="gen" aria-live="polite"></div>
 
-  <section class="card" data-no-tilt>
-    <p class="eyebrow">How llms.txt is laid out</p>
-    <div class="grid-2">
-      <div>
-        <p>The <a href="https://llmstxt.org/" rel="noopener" target="_blank">llms.txt proposal</a> asks for, in order:</p>
-        <ol class="muted" style="padding-left: 20px; margin: 0">
-          <li>A <code># Title</code> with your site or brand name (the only required part).</li>
-          <li>A <code>&gt; summary</code> blockquote saying what you do.</li>
-          <li>Optional notes in plain paragraphs.</li>
-          <li><code>## Sections</code> listing key pages as <code>- [Name](url): note</code>.</li>
-          <li>An <code>## Optional</code> section for pages that can be skipped.</li>
-        </ol>
-      </div>
-      <div>
-        <p><strong>Does it help?</strong> No major AI company has said it reads llms.txt for search yet, and Google has said it doesn’t use it for Search. It’s still a cheap, low-risk file: coding assistants and AI agents already use it, and it gives you a clean summary of your site in one place.</p>
-        <p class="muted">Upload the finished file to the root of your site so it loads at <code>yoursite.com/llms.txt</code>.</p>
-      </div>
+  <article class="card tools-copy" data-no-tilt>
+    <h2>What is llms.txt?</h2>
+    <p>llms.txt is a plain-text file, written in markdown, that sits at the root of your website (<code>yoursite.com/llms.txt</code>) and gives AI tools a short, curated guide to your site: who you are, what you do and which pages matter most. Jeremy Howard of Answer.AI proposed it in September 2024 at <a href="https://llmstxt.org/" rel="noopener" target="_blank">llmstxt.org</a>.</p>
+    <p>The idea is simple. Web pages are full of navigation, scripts and ads, and a language model working with a limited context window can’t read a whole site. A single clean file that points to your best pages, each with a one-line note, is much easier for an AI agent to use.</p>
+
+    <h2>llms.txt vs robots.txt vs sitemap.xml</h2>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>File</th><th>What it does</th><th>Who reads it</th></tr></thead>
+        <tbody>
+          <tr><td><strong>robots.txt</strong></td><td>Says which bots may crawl which parts of the site</td><td>Search and AI crawlers, before they fetch anything</td></tr>
+          <tr><td><strong>sitemap.xml</strong></td><td>Lists every URL you want indexed, with update dates</td><td>Search engines discovering pages</td></tr>
+          <tr><td><strong>llms.txt</strong></td><td>Summarises the site and links the pages that matter, in readable markdown</td><td>AI agents, coding assistants and LLM tools that look for it</td></tr>
+        </tbody>
+      </table>
     </div>
+    <p>llms.txt doesn’t replace either of the others, and it doesn’t control access. To block or allow AI bots, you still need robots.txt. The <a href="/seo-tools/ai-crawler-checker/">AI Crawler Checker</a> shows what yours currently allows.</p>
+
+    <h2>An llms.txt example</h2>
+    <p>Here is a short llms.txt for a made-up dental clinic. It follows the format in the proposal: a title, a one-line summary, optional notes, then sections of links.</p>
+    <pre class="code"># Riverside Dental
+
+&gt; Family and cosmetic dentistry in Lahore, Pakistan. Open six days a week, with same-day emergency appointments.
+
+We treat adults and children. Prices are listed on each treatment page.
+
+## Treatments
+
+- [Teeth whitening](https://www.example.com/whitening/): In-clinic and take-home options, from PKR 25,000
+- [Dental implants](https://www.example.com/implants/): Single and full-arch implants, with a free consultation
+- [Children’s dentistry](https://www.example.com/kids/): Check-ups and fillings for ages 3 to 16
+
+## About
+
+- [Our dentists](https://www.example.com/team/): Qualifications and specialisms of each dentist
+- [Contact and opening hours](https://www.example.com/contact/): Address, phone and booking
+
+## Optional
+
+- [Blog](https://www.example.com/blog/): Guides on oral health and aftercare</pre>
+    <p>The generator above builds the same structure from your own sitemap, grouping pages by the first folder in their URL. Rename the sections, untick pages AI readers don’t need and add your own notes before you publish.</p>
+
+    <h2>How to use this llms.txt generator</h2>
+    <ol>
+      <li><strong>Enter your domain</strong> and press <em>Check &amp; generate</em>.</li>
+      <li><strong>Read the checker results.</strong> If you already have an llms.txt, it’s validated against the format first (see below).</li>
+      <li><strong>Edit the draft.</strong> Fix the site name, write a one-line summary that says what you do and who for, and untick thin pages such as tag archives, legal pages and old posts.</li>
+      <li><strong>Copy or download</strong> the file, then upload it so it loads at <code>yoursite.com/llms.txt</code>.</li>
+      <li><strong>Run the checker again</strong> to confirm it’s live and served as plain text.</li>
+    </ol>
+
+    <h2>What the llms.txt checker and validator looks for</h2>
+    <ul>
+      <li>The file exists at the root and returns a <code>200</code> status, not a redirect to your homepage or a 404 page.</li>
+      <li>It’s served as <code>text/plain</code> or <code>text/markdown</code>, not as an HTML page.</li>
+      <li>It starts with a <code># Title</code>, the only part the proposal requires.</li>
+      <li>It has a <code>&gt; summary</code> line, <code>## section</code> headings and markdown links.</li>
+      <li>Whether you also publish <code>llms-full.txt</code>, the optional companion file with your full content.</li>
+    </ul>
+
+    <h2>How to add llms.txt to your site</h2>
+    <ul>
+      <li><strong>Any site with file access</strong> (static sites, Vercel, Netlify, custom servers): put <code>llms.txt</code> in the public root folder, next to <code>robots.txt</code>.</li>
+      <li><strong>WordPress:</strong> upload the file to the site root with your host’s file manager or SFTP, or use an SEO plugin that generates one. Yoast SEO, for example, has an llms.txt option.</li>
+      <li><strong>Hosted builders</strong> (Shopify, Wix, Squarespace, Webflow): most don’t let you place files at the root. Check the platform’s settings and app store for llms.txt support before trying workarounds.</li>
+    </ul>
+
+    <h2>Does llms.txt help with AI search?</h2>
+    <p>Be realistic about it. As of December 2026, no major AI search engine has confirmed that it reads llms.txt when deciding what to cite, and Google has said it doesn’t use it for Search. Getting cited still depends on AI crawlers being able to reach your pages, reading your content without JavaScript, and finding clear answers. The <a href="/seo-tools/ai-readiness-checker/">AI Readiness Checker</a> scores those.</p>
+    <p>So why bother? It takes a few minutes, it can’t hurt, and AI agents and coding assistants already use it to understand documentation and sites. If AI search engines do start reading it, you’ll be ready. For the full picture of getting cited, see my <a href="/seo-services/aeo-geo/">AEO and GEO services</a> or the other <a href="/seo-tools/">free AI SEO tools</a>.</p>
+  </article>
+
+  <section class="card tools-copy" data-no-tilt>
+    <h2>llms.txt questions</h2>
+    <details>
+      <summary>What is llms.txt used for?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>llms.txt gives AI tools a short markdown guide to your website: a title, a one-line summary and links to your most important pages with a note on each. AI agents and coding assistants use it to understand a site without crawling every page.</p>
+    </details>
+    <details>
+      <summary>Where do I put my llms.txt file?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>At the root of your domain, so it loads at yoursite.com/llms.txt, in the same place as robots.txt. A file in a subfolder or on a different subdomain won’t be found by tools that look for the standard location.</p>
+    </details>
+    <details>
+      <summary>Is llms.txt the same as robots.txt?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>No. robots.txt tells crawlers what they may and may not fetch. llms.txt doesn’t allow or block anything; it summarises your site and points AI tools to the pages worth reading. You need robots.txt to control AI bots.</p>
+    </details>
+    <details>
+      <summary>What is llms-full.txt?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>llms-full.txt is an optional companion file that contains the full text of your key pages in markdown, so an AI tool can read everything in one request. It’s mostly used for documentation sites. Most business sites only need llms.txt.</p>
+    </details>
+    <details>
+      <summary>Does Google use llms.txt?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Google has said it doesn’t use llms.txt for Search, and AI Overviews draw on Google’s normal search index. To appear in Google’s AI features, focus on crawlable, indexable pages with clear content and structured data.</p>
+    </details>
+    <details>
+      <summary>How often should I update llms.txt?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Whenever you add or retire an important page, change your services, or rename a section. For most sites that means a quick review every few months. Run this checker after each change to confirm the file is still live.</p>
+    </details>
   </section>
 
   <footer class="footer">

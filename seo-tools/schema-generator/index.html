@@ -20,7 +20,7 @@
 <!-- End Microsoft Clarity -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Schema Markup Generator (JSON-LD) — Misher Webmaster</title>
+<title>Free Schema Markup Generator: JSON-LD for FAQ, Product, Local Business &amp; More — Misher Webmaster</title>
 <meta name="description" content="Free JSON-LD schema generator for Organization, LocalBusiness, Person, Article, FAQPage, Product and BreadcrumbList. Fill in a form, copy ready-to-paste structured data.">
 <link rel="canonical" href="https://www.misherwebmaster.com/seo-tools/schema-generator/">
 <link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
@@ -32,7 +32,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/seo-tools/tools.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Schema Markup Generator","url":"https://www.misherwebmaster.com/seo-tools/schema-generator/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Schema Markup Generator", "url": "https://www.misherwebmaster.com/seo-tools/schema-generator/", "applicationCategory": "SEO tool", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Misher Webmaster", "url": "https://www.misherwebmaster.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.misherwebmaster.com/"}, {"@type": "ListItem", "position": 2, "name": "Free AI SEO tools", "item": "https://www.misherwebmaster.com/seo-tools/"}, {"@type": "ListItem", "position": 3, "name": "Schema Markup Generator"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a schema markup generator?", "acceptedAnswer": {"@type": "Answer", "text": "A schema markup generator turns a simple form into structured data code, usually JSON-LD, that you paste into a web page. It saves you writing the code by hand and avoids syntax mistakes, such as a missing comma or a misspelled property, that make search engines ignore the markup."}}, {"@type": "Question", "name": "Is JSON-LD better than Microdata?", "acceptedAnswer": {"@type": "Answer", "text": "Google supports JSON-LD, Microdata and RDFa, but recommends JSON-LD. It sits in one script block instead of being woven through your HTML, so it’s easier to add, check and update without touching the page design."}}, {"@type": "Question", "name": "Does schema markup improve rankings?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly. Google has said structured data isn’t a ranking factor. It helps search engines and AI systems understand a page, and it can make a page eligible for rich results such as review stars, product prices and breadcrumbs, which can lift click-through rates."}}, {"@type": "Question", "name": "Can I add more than one schema type to a page?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as long as each one describes something actually on the page. A product page can carry Product and BreadcrumbList, and a blog post can carry Article, BreadcrumbList and FAQPage if it ends with real questions and answers. Paste each block separately or combine them in one @graph."}}, {"@type": "Question", "name": "Why isn’t my FAQ schema showing in Google?", "acceptedAnswer": {"@type": "Answer", "text": "Since 2023 Google shows FAQ rich results only for well-known government and health websites. FAQPage markup is still valid and still helps search engines and AI tools read your questions and answers; it just won’t produce the drop-down result for most sites."}}, {"@type": "Question", "name": "How do I check that my schema works?", "acceptedAnswer": {"@type": "Answer", "text": "Paste the page URL or the code into Google’s Rich Results Test to see which rich results it qualifies for, and use the Schema Markup Validator at validator.schema.org to check every property. After publishing, the Enhancements reports in Google Search Console flag errors across the whole site."}}]}]}</script>
 </head>
 <body data-page="tools">
 <nav class="nav" aria-label="Main" data-static><a href="/seo-tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
@@ -76,6 +76,86 @@
     <h2>Not sure which schema your site needs?</h2>
     <p style="color:#E9D6E2">Check what a page already has, along with everything else AI search engines look for.</p>
     <div class="btn-row"><a class="btn" href="/seo-tools/ai-readiness-checker/">Check AI readiness</a><a class="btn ghost" href="/seo-services/strategy-research/seo-audit/">Book an audit</a></div>
+  </section>
+
+  <article class="card tools-copy" data-no-tilt>
+    <h2>What is schema markup?</h2>
+    <p>Schema markup is structured data: a block of code that labels what a page is about in a vocabulary search engines share, published at <a href="https://schema.org/" rel="noopener" target="_blank">schema.org</a>. Your visitors read “Open 9 to 6, Monday to Saturday”. Schema tells Google, Bing and AI assistants that this is a <code>LocalBusiness</code> with <code>openingHours</code> of <code>Mo-Sa 09:00-18:00</code>, with no guesswork.</p>
+    <p>This generator writes it in <strong>JSON-LD</strong>, the format Google recommends. JSON-LD lives in a single <code>&lt;script type="application/ld+json"&gt;</code> tag, separate from your page’s HTML, so you can add or change it without touching the design.</p>
+
+    <h2>Which schema types this generator covers</h2>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>Type</th><th>Use it on</th><th>What it can show in Google</th></tr></thead>
+        <tbody>
+          <tr><td><strong><a href="/?type=Organization">Organization</a></strong></td><td>Your homepage or About page</td><td>Logo and details in the knowledge panel</td></tr>
+          <tr><td><strong><a href="/?type=LocalBusiness">LocalBusiness</a></strong></td><td>Homepage or location pages of a business with an address</td><td>Hours, address and phone in local results</td></tr>
+          <tr><td><strong><a href="/?type=Person">Person</a></strong></td><td>An author, founder or consultant’s profile page</td><td>Helps connect the person to their work and profiles</td></tr>
+          <tr><td><strong><a href="/?type=Article">Article</a></strong></td><td>Blog posts, news and guides</td><td>Headline, image and date in Top Stories and Discover</td></tr>
+          <tr><td><strong><a href="/?type=FAQPage">FAQPage</a></strong></td><td>Pages with a real list of questions and answers</td><td>Rich results only for government and health sites; still read by AI tools</td></tr>
+          <tr><td><strong><a href="/?type=Product">Product</a></strong></td><td>A page selling one product</td><td>Price, stock and review stars</td></tr>
+          <tr><td><strong><a href="/?type=BreadcrumbList">BreadcrumbList</a></strong></td><td>Any page below the homepage</td><td>A readable path instead of the raw URL</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>How to use the schema generator</h2>
+    <ol>
+      <li><strong>Pick the type</strong> that matches the main thing on the page. One page, one main type; add BreadcrumbList on top if you like.</li>
+      <li><strong>Fill in what you know.</strong> Empty fields are left out of the code, so skip anything that doesn’t apply. Use full URLs, including <code>https://</code>, for links and images.</li>
+      <li><strong>Copy the code</strong> with the &lt;script&gt; tag included.</li>
+      <li><strong>Paste it into the page</strong>, in the <code>&lt;head&gt;</code> or anywhere in the <code>&lt;body&gt;</code>.</li>
+      <li><strong>Test it</strong> with Google’s Rich Results Test before and after you publish.</li>
+    </ol>
+
+    <h2>How to add schema markup to your site</h2>
+    <ul>
+      <li><strong>WordPress:</strong> SEO plugins such as Yoast and Rank Math add Organization, Article and breadcrumb schema automatically. For anything else, paste the code into a Custom HTML block on the page, or use a header-and-footer plugin to add it to a single page.</li>
+      <li><strong>Shopify:</strong> most themes already output Product schema. Check a product page in the Rich Results Test first; add your own in the theme’s <code>theme.liquid</code> or a product template only for what’s missing, so you don’t publish two conflicting Product blocks.</li>
+      <li><strong>Wix and Squarespace:</strong> both have a structured data or custom code setting per page where you can paste JSON-LD.</li>
+      <li><strong>Webflow and custom sites:</strong> paste it into the page’s custom code area, or into your template so every page of that kind gets it.</li>
+      <li><strong>Google Tag Manager:</strong> works, but Google has to run JavaScript to see it, and many AI crawlers don’t run JavaScript at all. Put schema in the page HTML when you can.</li>
+    </ul>
+
+    <h2>Schema markup rules that keep you out of trouble</h2>
+    <ul>
+      <li><strong>Mark up only what’s visible.</strong> Every review, price and answer in your schema must appear on the page. Invisible or invented markup breaks Google’s structured data policies and can earn a manual action.</li>
+      <li><strong>Don’t mark up reviews of yourself.</strong> Google ignores self-serving review stars on Organization and LocalBusiness pages.</li>
+      <li><strong>Keep it current.</strong> A Product with an old price or an Article with the wrong date is worse than none. Update schema when the page changes.</li>
+      <li><strong>Avoid duplicates.</strong> If a plugin or theme already outputs a type, edit that rather than adding a second block.</li>
+    </ul>
+
+    <h2>Does schema markup help with AI search?</h2>
+    <p>Structured data isn’t a direct ranking factor in Google, and the AI search engines haven’t published how much they weigh it. What it does is remove ambiguity. Organization and Person schema with <code>sameAs</code> links tell a machine exactly which business or person a page belongs to, which matters when an AI is deciding whether a source is trustworthy enough to cite. Article schema with an author and dates gives the same signals in a form a parser can’t misread.</p>
+    <p>Schema works best alongside the basics: AI crawlers that are allowed in and text that’s in the HTML. The <a href="/seo-tools/ai-readiness-checker/">AI Readiness Checker</a> shows which schema types a page already has and scores the rest, and the <a href="/seo-tools/">other free AI SEO tools</a> cover crawler access and llms.txt. For a full structured data plan across your site, see <a href="/seo-services/aeo-geo/">AEO and GEO services</a> or <a href="/seo-services/strategy-research/seo-audit/">book an SEO audit</a>.</p>
+  </article>
+
+  <section class="card tools-copy" data-no-tilt>
+    <h2>Schema markup questions</h2>
+    <details>
+      <summary>What is a schema markup generator?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>A schema markup generator turns a simple form into structured data code, usually JSON-LD, that you paste into a web page. It saves you writing the code by hand and avoids syntax mistakes, such as a missing comma or a misspelled property, that make search engines ignore the markup.</p>
+    </details>
+    <details>
+      <summary>Is JSON-LD better than Microdata?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Google supports JSON-LD, Microdata and RDFa, but recommends JSON-LD. It sits in one script block instead of being woven through your HTML, so it’s easier to add, check and update without touching the page design.</p>
+    </details>
+    <details>
+      <summary>Does schema markup improve rankings?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Not directly. Google has said structured data isn’t a ranking factor. It helps search engines and AI systems understand a page, and it can make a page eligible for rich results such as review stars, product prices and breadcrumbs, which can lift click-through rates.</p>
+    </details>
+    <details>
+      <summary>Can I add more than one schema type to a page?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Yes, as long as each one describes something actually on the page. A product page can carry Product and BreadcrumbList, and a blog post can carry Article, BreadcrumbList and FAQPage if it ends with real questions and answers. Paste each block separately or combine them in one @graph.</p>
+    </details>
+    <details>
+      <summary>Why isn’t my FAQ schema showing in Google?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Since 2023 Google shows FAQ rich results only for well-known government and health websites. FAQPage markup is still valid and still helps search engines and AI tools read your questions and answers; it just won’t produce the drop-down result for most sites.</p>
+    </details>
+    <details>
+      <summary>How do I check that my schema works?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Paste the page URL or the code into Google’s Rich Results Test to see which rich results it qualifies for, and use the Schema Markup Validator at validator.schema.org to check every property. After publishing, the Enhancements reports in Google Search Console flag errors across the whole site.</p>
+    </details>
   </section>
 
   <footer class="footer">
