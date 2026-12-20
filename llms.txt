@@ -113,6 +113,7 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 
 ## Optional
 
+- [Privacy Policy](https://www.misherwebmaster.com/privacy/)
 - [Search Notes: page 2 of 7](https://www.misherwebmaster.com/resources/page/2/)
 - [Search Notes: page 3 of 7](https://www.misherwebmaster.com/resources/page/3/)
 - [Search Notes: page 4 of 7](https://www.misherwebmaster.com/resources/page/4/)
@@ -120,3 +121,4 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 - [Search Notes: page 6 of 7](https://www.misherwebmaster.com/resources/page/6/)
 - [Search Notes: page 7 of 7](https://www.misherwebmaster.com/resources/page/7/)
 - [SEO Zombie: page 2 of 2](https://www.misherwebmaster.com/resources/seo-zombie/page/2/)
+- [Terms of Use](https://www.misherwebmaster.com/terms/)

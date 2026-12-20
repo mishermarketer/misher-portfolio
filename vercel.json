@@ -253,6 +253,11 @@
       "permanent": true
     },
     {
+      "source": "/privacy.html",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
       "source": "/resources.html",
       "destination": "/resources/",
       "permanent": true
@@ -300,6 +305,11 @@
     {
       "source": "/technical-seo-vs-on-page-seo.html",
       "destination": "/resources/technical-seo-vs-on-page-seo/",
+      "permanent": true
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/terms/",
       "permanent": true
     },
     {

@@ -137,7 +137,7 @@ LLMS_SECTIONS = ["About", "SEO services", "Free SEO tools", "Case studies", "Sea
 
 
 def llms_section(url):
-    if "/page/" in url:
+    if "/page/" in url or url in ("/privacy/", "/terms/"):
         return "Optional"
     if url.startswith("/seo-services/"):
         return "SEO services"
