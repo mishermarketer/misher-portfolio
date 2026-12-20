@@ -22,7 +22,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>llms.txt Generator &amp; Checker (Free) — Misher Webmaster</title>
 <meta name="description" content="Free llms.txt generator and validator. Enter your site, check any llms.txt you already have, and build a new one from your sitemap in a minute. Edit, copy or download.">
-<link rel="canonical" href="https://www.misherwebmaster.com/tools/llms-txt-generator/">
+<link rel="canonical" href="https://www.misherwebmaster.com/seo-tools/llms-txt-generator/">
 <link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
 <meta property="og:title" content="llms.txt Generator & Checker — Misher Webmaster">
 <meta property="og:description" content="Check your llms.txt or build one from your sitemap in a minute.">
@@ -31,17 +31,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/styles.css">
-<link rel="stylesheet" href="/tools/tools.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"llms.txt Generator & Checker","url":"https://www.misherwebmaster.com/tools/llms-txt-generator/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
+<link rel="stylesheet" href="/seo-tools/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"llms.txt Generator & Checker","url":"https://www.misherwebmaster.com/seo-tools/llms-txt-generator/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
 </head>
 <body data-page="tools">
-<nav class="nav" aria-label="Main" data-static><a href="/tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+<nav class="nav" aria-label="Main" data-static><a href="/seo-tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
 
 <main class="wrap wide">
   <header class="card title" data-no-tilt>
     <div class="tool-head">
       <div>
-        <p class="eyebrow" style="margin-bottom: 10px"><a href="/tools/" style="color: inherit">Free SEO tools</a> · <span class="free-badge">Free</span></p>
+        <p class="eyebrow" style="margin-bottom: 10px"><a href="/seo-tools/" style="color: inherit">Free SEO tools</a> · <span class="free-badge">Free</span></p>
         <h1>llms.txt Generator &amp; Checker</h1>
         <p class="tool-lede muted">llms.txt is a short markdown file at the root of your site that tells AI tools what you do and which pages matter. Check yours, or build one from your sitemap.</p>
       </div>
@@ -85,8 +85,8 @@
   </footer>
 </main>
 
-<script src="/app.js?v=8"></script>
-<script src="/tools/tools.js?v=2"></script>
+<script src="/app.js?v=9"></script>
+<script src="/seo-tools/tools.js?v=2"></script>
 <script>
 (function () {
   var esc = MT.esc, checkEl = document.getElementById('check'), genEl = document.getElementById('gen');
@@ -169,7 +169,7 @@
         '<div><p class="eyebrow" style="margin:6px 0 10px">Pages (' + state.pages.length + ')</p><div class="rows" id="g-pages" style="max-height:420px;overflow:auto;padding-right:6px">' + list + '</div></div>' +
       '</div><div><div class="copy-row"><p class="eyebrow" style="margin:0">llms.txt</p><div class="btn-row"><button class="chip copy" type="button" id="g-copy">Copy</button><button class="chip copy" type="button" id="g-dl">Download</button></div></div>' +
         '<textarea class="code" id="g-out" spellcheck="false" aria-label="Generated llms.txt"></textarea><p class="muted" style="font-size:13px;margin-top:8px">You can edit the file directly. Changing the fields on the left rebuilds it.</p></div></div></section>' +
-      '<section class="card cta-card" data-no-tilt><h2>llms.txt is the easy part</h2><p style="color:#E9D6E2">See whether AI bots can actually reach and read your pages.</p><div class="btn-row"><a class="btn" href="/tools/ai-readiness-checker/?url=' + encodeURIComponent(d.finalUrl) + '">Check AI readiness</a><a class="btn ghost" href="/seo-services/strategy-research/seo-audit/">Book an audit</a></div></section>';
+      '<section class="card cta-card" data-no-tilt><h2>llms.txt is the easy part</h2><p style="color:#E9D6E2">See whether AI bots can actually reach and read your pages.</p><div class="btn-row"><a class="btn" href="/seo-tools/ai-readiness-checker/?url=' + encodeURIComponent(d.finalUrl) + '">Check AI readiness</a><a class="btn ghost" href="/seo-services/strategy-research/seo-audit/">Book an audit</a></div></section>';
 
     var outTa = document.getElementById('g-out');
     var refresh = function () { outTa.value = build(); };

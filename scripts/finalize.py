@@ -39,10 +39,13 @@ ROOT = Path(__file__).resolve().parent.parent
 CORE = {"work", "about", "contact", "resources", "authors"}
 # Case study file slug -> URL slug, where they differ.
 WORK_SLUGS = {"imagineart-programmatic": "imagineart-programmatic-seo"}
-NAV = [("tools", "/tools/", "Free SEO tools"), ("home", "/", "Home"), ("work", "/work/", "Work"), ("about", "/about/", "About"),
+NAV = [("tools", "/seo-tools/", "Free SEO tools"), ("home", "/", "Home"), ("work", "/work/", "Work"), ("about", "/about/", "About"),
        ("services", "/seo-services/", "SEO services"), ("resources", "/resources/", "Resources"), ("contact", "/contact/", "Contact")]
 # Pages that were live at a folder URL and then moved: old path -> new path.
 MOVED = {"/resources/seo-is-dead/": "/resources/seo-zombie/"}
+# The free tools launched at /tools/ and moved to /seo-tools/ the same week.
+MOVED.update({f"/tools/{t}": f"/seo-tools/{t}" for t in (
+    "", "ai-readiness-checker/", "ai-crawler-checker/", "llms-txt-generator/", "schema-generator/", "serp-preview/")})
 # News posts (SEO Zombie) live under this folder; blog posts sit directly under /resources/.
 # News posts first published at /resources/<slug>/ get a 301 to their SEO Zombie URL.
 NEWS_DIR = "/resources/seo-zombie/"
@@ -126,7 +129,7 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 # Fixed link text for hub pages, so their <title> (often a keyword title) isn't used.
 LLMS_NAMES = {"/": "Home", "/about/": "About", "/authors/": "Authors", "/contact/": "Contact",
               "/work/": "Work: all case studies", "/resources/": "Search Notes: all guides",
-              "/seo-services/": "SEO services", "/tools/": "Free SEO tools: all tools", NEWS_DIR: "SEO Zombie: all news"}
+              "/seo-services/": "SEO services", "/seo-tools/": "Free SEO tools: all tools", NEWS_DIR: "SEO Zombie: all news"}
 # Search Notes posts whose slug matches this go under tool comparisons, not guides.
 LLMS_TOOL_POST = re.compile(r"ahrefs|semrush|moz|similarweb|-tools$")
 LLMS_SECTIONS = ["About", "SEO services", "Free SEO tools", "Case studies", "Search Notes: guides",
@@ -138,7 +141,7 @@ def llms_section(url):
         return "Optional"
     if url.startswith("/seo-services/"):
         return "SEO services"
-    if url.startswith("/tools/"):
+    if url.startswith("/seo-tools/"):
         return "Free SEO tools"
     if url.startswith("/work/"):
         return "Case studies"

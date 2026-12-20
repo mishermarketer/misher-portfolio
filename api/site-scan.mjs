@@ -10,7 +10,7 @@ import { lookup } from 'node:dns/promises';
 import net from 'node:net';
 
 const UA_BROWSER = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
-const UA_SELF = 'Mozilla/5.0 (compatible; MisherWebmasterTools/1.0; +https://www.misherwebmaster.com/tools/)';
+const UA_SELF = 'Mozilla/5.0 (compatible; MisherWebmasterTools/1.0; +https://www.misherwebmaster.com/seo-tools/)';
 const TIMEOUT = 9000;
 const MAX_HTML = 2_000_000;
 
