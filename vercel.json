@@ -173,8 +173,23 @@
       "permanent": true
     },
     {
+      "source": "/google-discover-traffic-adapt.html",
+      "destination": "/resources/seo-zombie/google-discover-traffic-adapt/",
+      "permanent": true
+    },
+    {
+      "source": "/google-ftc-settlement-ai-search-opt-out.html",
+      "destination": "/resources/seo-zombie/google-ftc-settlement-ai-search-opt-out/",
+      "permanent": true
+    },
+    {
       "source": "/google-january-2027-core-update.html",
       "destination": "/resources/seo-zombie/google-january-2027-core-update/",
+      "permanent": true
+    },
+    {
+      "source": "/google-rater-guidelines-multi-part-queries.html",
+      "destination": "/resources/seo-zombie/google-rater-guidelines-multi-part-queries/",
       "permanent": true
     },
     {
@@ -423,8 +438,23 @@
       "permanent": true
     },
     {
+      "source": "/resources/google-discover-traffic-adapt/",
+      "destination": "/resources/seo-zombie/google-discover-traffic-adapt/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-ftc-settlement-ai-search-opt-out/",
+      "destination": "/resources/seo-zombie/google-ftc-settlement-ai-search-opt-out/",
+      "permanent": true
+    },
+    {
       "source": "/resources/google-january-2027-core-update/",
       "destination": "/resources/seo-zombie/google-january-2027-core-update/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-rater-guidelines-multi-part-queries/",
+      "destination": "/resources/seo-zombie/google-rater-guidelines-multi-part-queries/",
       "permanent": true
     },
     {

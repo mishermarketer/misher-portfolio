@@ -5,8 +5,41 @@
     <link>https://www.misherwebmaster.com/resources/seo-zombie/</link>
     <description>What really died in SEO, what is still walking and what works now: algorithm updates, AI search and SEO tool news, with what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +0500</lastBuildDate>
     <atom:link href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google tells publishers losing Discover traffic to AI formats: adapt</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-discover-traffic-adapt/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-discover-traffic-adapt/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>A Google manager responsible for trust and safety in Discover has told news publishers that AI Overviews and combined AI cards in the feed are part of ongoing experiments, and that publishers losing traffic will have to adapt, according to notes from the event posted by an attendee. He declined to say the new formats give users a better experience.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" length="130570" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google to pay $1bn in FTC settlement and let schools and parents switch off AI in Search</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-ftc-settlement-ai-search-opt-out/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-ftc-settlement-ai-search-opt-out/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>Google has agreed to pay $1bn to settle Federal Trade Commission charges that it switched on its Gemini chatbot by default for children under 13 without proper parental consent, the agency said on December 16. As part of the deal, Google says school administrators and parents will be able to choose a version of Search without AI Overviews, AI Mode or Lens.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google&#x27;s rater guidelines now define &quot;multi-part&quot; queries, and say partial answers fall short</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-rater-guidelines-multi-part-queries/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-rater-guidelines-multi-part-queries/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>Google has added a section to its Search Quality Rater Guidelines on searches that pack several details into one request. A result that covers only some of those details should not be rated as fully meeting the user&#x27;s need, the guidelines say, and one that covers few or none can be rated useless. The new section, numbered 12.7.6 and titled &quot;Multi-Part Queries,&quot; appears in the version of the General Guidelines dated December 10, 2026. Search Engine Roundtable reported the update the same day, and Search Engine Journal detailed the multi-part section on December 15.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" length="130570" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>
+    </item>
     <item>
       <title>Google puts its new Gemini Helium model into AI Mode for paying subscribers</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/gemini-helium-ai-mode/</link>
