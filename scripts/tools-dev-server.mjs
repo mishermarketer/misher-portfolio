@@ -5,6 +5,7 @@ import { readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import siteScan from '../api/site-scan.mjs';
+import mcp from '../api/mcp.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PORT = Number(process.env.PORT || 4190);
@@ -16,6 +17,7 @@ http.createServer(async (req, res) => {
     req.query = Object.fromEntries(url.searchParams);
     return siteScan(req, res);
   }
+  if (url.pathname === '/api/mcp' || url.pathname === '/api/mcp/') return mcp(req, res);
   let file = path.join(ROOT, decodeURIComponent(url.pathname));
   if (!file.startsWith(ROOT)) { res.statusCode = 403; return res.end(); }
   try {
@@ -30,4 +32,4 @@ http.createServer(async (req, res) => {
   } catch {
     res.statusCode = 404; res.end('Not found');
   }
-}).listen(PORT, () => console.log(`Tools preview on http://localhost:${PORT}/tools/`));
+}).listen(PORT, () => console.log(`Tools preview on http://localhost:${PORT}/seo-tools/ (MCP server at /api/mcp/)`));

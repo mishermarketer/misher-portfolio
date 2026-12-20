@@ -21,7 +21,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Misher Webmaster</title>
-<meta name="description" content="How Misher Webmaster handles information on misherwebmaster.com, the free SEO tools and the SEO Content Score GPT and plugin for ChatGPT.">
+<meta name="description" content="How Misher Webmaster handles information on misherwebmaster.com, the free SEO tools, and the Misher Webmaster SEO app and SEO Content Score GPT for ChatGPT.">
 <link rel="canonical" href="https://www.misherwebmaster.com/privacy/">
 <link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,13 +41,13 @@
 
   <article class="card article" data-no-tilt>
     <p class="muted">Last updated: 20 December 2026</p>
-    <p>This policy explains what information Misher Webmaster collects when you use misherwebmaster.com, the free SEO tools on it, and the SEO Content Score GPT and plugin for ChatGPT, and what happens to it. Misher Webmaster is run by Zahida Misher, an SEO consultant based in Pakistan. For any question about this policy, email <a href="mailto:zahidamisher1@gmail.com">zahidamisher1@gmail.com</a>.</p>
+    <p>This policy explains what information Misher Webmaster collects when you use misherwebmaster.com, the free SEO tools on it, and the Misher Webmaster SEO app and the SEO Content Score GPT for ChatGPT, and what happens to it. Misher Webmaster is run by Zahida Misher, an SEO consultant based in Pakistan. For any question about this policy, email <a href="mailto:zahidamisher1@gmail.com">zahidamisher1@gmail.com</a>.</p>
 
     <h2>The short version</h2>
     <ul>
       <li>There are no accounts, and you never have to give your name or email to use anything here.</li>
       <li>The website uses Google Tag Manager, Google Analytics and Microsoft Clarity to understand how people use it.</li>
-      <li>The SEO Content Score GPT and plugin run inside ChatGPT. I don’t receive, see or store what you paste into them.</li>
+      <li>The ChatGPT app sends only what each tool needs to this site’s server, which keeps nothing. The GPT sends nothing to me at all.</li>
       <li>I don’t sell personal information, and I don’t use it for advertising.</li>
     </ul>
 
@@ -60,14 +60,18 @@
     <p>The <strong>AI Readiness Checker</strong>, <strong>AI Crawler Checker</strong> and <strong>llms.txt Generator</strong> send the web address you enter to a server function on this site. That function fetches the public page, plus its robots.txt, sitemap and llms.txt, analyses them and returns the result to your browser. It doesn’t store the results, and it only fetches publicly reachable pages. The address you entered appears in the request and may be kept in Vercel’s request logs for a limited period.</p>
     <p>The <strong>Schema Markup Generator</strong> and <strong>SERP Snippet Preview</strong> run entirely in your browser. Nothing you type into them is sent anywhere, except when you ask the SERP preview to fetch a live page, which works the same way as the checkers above.</p>
 
-    <h2>The SEO Content Score GPT and plugin for ChatGPT</h2>
-    <p>SEO Content Score is a set of instructions and a scoring rubric that runs inside ChatGPT. When you use it, the text, files or links you share are processed by OpenAI as part of your ChatGPT conversation, under <a href="https://openai.com/policies/privacy-policy/" rel="noopener" target="_blank">OpenAI’s privacy policy</a> and your ChatGPT settings.</p>
+    <h2>The Misher Webmaster SEO app for ChatGPT</h2>
+    <p>The Misher Webmaster SEO app (a ChatGPT plugin) lets ChatGPT use the tools on this site. When ChatGPT decides to use one of them, it sends the tool’s input to a server function on this site at <code>misherwebmaster.com/api/mcp/</code>:</p>
     <ul>
-      <li>Misher Webmaster doesn’t receive, see or store your conversations, the content you score or your results.</li>
-      <li>It has no server of its own, makes no calls to this website or any other service run by me, and asks for no personal information.</li>
-      <li>If you share a URL, ChatGPT fetches that page to read its content. The page’s owner may see that visit in their logs.</li>
-      <li>Please don’t paste anything confidential or personal that you wouldn’t otherwise share with ChatGPT.</li>
+      <li><strong>Content score:</strong> the text you asked ChatGPT to score, or the address of the page to score, plus any content type or target keyword.</li>
+      <li><strong>AI crawler, AI readiness and llms.txt tools:</strong> the web address you asked about. The server fetches that public page and the site’s robots.txt, sitemap and llms.txt, exactly as the free tools on this site do.</li>
+      <li><strong>Schema generator:</strong> the details you want in the markup, such as a business name, address or FAQ answers.</li>
     </ul>
+    <p>The server processes each request in memory, returns the result to ChatGPT, and keeps nothing: no content, no results, no accounts. Vercel’s request logs record the request itself (time, IP address and user agent of OpenAI’s servers) for a limited period, but not the text you sent. If a request fails, an error message without your content may be logged so I can fix the problem.</p>
+    <p>Everything else in the conversation is handled by OpenAI under <a href="https://openai.com/policies/privacy-policy/" rel="noopener" target="_blank">OpenAI’s privacy policy</a> and your ChatGPT settings. The app never receives your name, email or ChatGPT account details. Please don’t send it anything confidential or personal.</p>
+
+    <h2>The SEO Content Score GPT</h2>
+    <p>The SEO Content Score GPT is a set of instructions and a scoring rubric that runs entirely inside ChatGPT. It has no server of its own and sends nothing to this website. What you share with it is processed by OpenAI under OpenAI’s privacy policy. If you share a URL, ChatGPT fetches that page itself.</p>
 
     <h2>Your rights</h2>
     <p>Depending on where you live, you may have the right to ask what personal information I hold about you, to have it corrected or deleted, or to object to how it’s used. Because I don’t run accounts, the only personal information I’m likely to hold is correspondence you’ve sent me. Email <a href="mailto:zahidamisher1@gmail.com">zahidamisher1@gmail.com</a> and I’ll respond within 30 days. For analytics data held by Google or Microsoft, you can also use their own privacy tools.</p>

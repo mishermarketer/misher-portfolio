@@ -25,28 +25,4 @@
       <news:title>Google puts its new Gemini Helium model into AI Mode for paying subscribers</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/newsweek-openai-lawsuit/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T09:00:00+05:00</news:publication_date>
-      <news:title>Newsweek sues OpenAI on behalf of every publisher without a licensing deal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-uk-cma-indexing-appeal/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T09:00:00+05:00</news:publication_date>
-      <news:title>UK sites removed from Google's index can now file a new appeal under competition rules</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-algorithmic-deindexing/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T09:00:00+05:00</news:publication_date>
-      <news:title>Google deindexed a 20-year-old retailer down to one page, with no manual action</news:title>
-    </news:news>
-  </url>
 </urlset>
