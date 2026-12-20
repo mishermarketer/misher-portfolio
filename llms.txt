@@ -2,7 +2,7 @@
 
 > Misher Webmaster is the SEO and content strategy practice of Zahida Misher, based in Islamabad, Pakistan. It helps brands grow organic traffic in Google and get cited in AI search (ChatGPT, Gemini, Perplexity, Google AI Overviews and AI Mode). Services cover SEO audits, keyword research, content strategy, technical SEO, link building, digital PR, conversion rate optimization and generative engine optimization (AEO/GEO).
 
-The site has four parts: SEO services, case studies (Work), Search Notes (guides and tool comparisons) and SEO Zombie (news on algorithm updates, AI search and SEO tools, newest first below).
+The site has five parts: SEO services, free SEO tools for AI search, case studies (Work), Search Notes (guides and tool comparisons) and SEO Zombie (news on algorithm updates, AI search and SEO tools, newest first below).
 
 ## About
 
@@ -29,6 +29,15 @@ The site has four parts: SEO services, case studies (Work), Search Notes (guides
 - [Technical SEO Consultant & Services](https://www.misherwebmaster.com/seo-services/search-visibility/): Technical SEO consultant for crawling, indexing, schema, local and international SEO. Find where Google drops your pages and fix it in priority order.
 - [SEO Strategy Consultant, Audit to Roadmap](https://www.misherwebmaster.com/seo-services/strategy-research/): SEO strategy consultant for audits, keyword research and topical maps, turned into a scored 3–6 month roadmap your team can ship. Free 30-minute call.
 - [SEO Audit Services, Ranked Fix List](https://www.misherwebmaster.com/seo-services/strategy-research/seo-audit/): SEO audit services with a fixed scope and price: crawl, indexing, rendering, content and links, ending in one ranked fix list your team can ship.
+
+## Free SEO tools
+
+- [Free SEO tools: all tools](https://www.misherwebmaster.com/tools/): Free SEO tools for AI search: check AI readiness, see which AI bots can crawl your site, build an llms.txt, generate schema and preview your Google snippet.
+- [AI Crawler Checker: Can GPTBot, ClaudeBot & PerplexityBot Reach Your Site?](https://www.misherwebmaster.com/tools/ai-crawler-checker/): Free AI crawler checker. See whether GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and 13 more bots can crawl your site, in robots.txt and at your firewall.
+- [AI Readiness Checker: Is Your Site Ready for AI Search?](https://www.misherwebmaster.com/tools/ai-readiness-checker/): Free AI readiness checker. Score any page out of 100 on what ChatGPT, Perplexity, Claude and Google AI Overviews need: crawler access, readable content, schema and llms.txt.
+- [llms.txt Generator & Checker (Free)](https://www.misherwebmaster.com/tools/llms-txt-generator/): Free llms.txt generator and validator. Enter your site, check any llms.txt you already have, and build a new one from your sitemap in a minute. Edit, copy or download.
+- [Free Schema Markup Generator (JSON-LD)](https://www.misherwebmaster.com/tools/schema-generator/): Free JSON-LD schema generator for Organization, LocalBusiness, Person, Article, FAQPage, Product and BreadcrumbList. Fill in a form, copy ready-to-paste structured data.
+- [SERP Snippet Preview: Title & Meta Description Checker](https://www.misherwebmaster.com/tools/serp-preview/): Free SERP preview tool. See how your title tag and meta description look in Google on desktop and mobile, with pixel-width limits so nothing gets cut off.
 
 ## Case studies
 

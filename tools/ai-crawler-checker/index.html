@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W7FC65R2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google tag -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zuqv2eaqau");
+</script>
+<!-- End Microsoft Clarity -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Crawler Checker: Can GPTBot, ClaudeBot &amp; PerplexityBot Reach Your Site? — Misher Webmaster</title>
+<meta name="description" content="Free AI crawler checker. See whether GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and 13 more bots can crawl your site, in robots.txt and at your firewall.">
+<link rel="canonical" href="https://www.misherwebmaster.com/tools/ai-crawler-checker/">
+<link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
+<meta property="og:title" content="AI Crawler Checker — Misher Webmaster">
+<meta property="og:description" content="See which AI bots can crawl your site, in robots.txt and at your firewall.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"AI Crawler Checker","url":"https://www.misherwebmaster.com/tools/ai-crawler-checker/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
+</head>
+<body data-page="tools">
+<nav class="nav" aria-label="Main" data-static><a href="/tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+
+<main class="wrap wide">
+  <header class="card title" data-no-tilt>
+    <div class="tool-head">
+      <div>
+        <p class="eyebrow" style="margin-bottom: 10px"><a href="/tools/" style="color: inherit">Free SEO tools</a> · <span class="free-badge">Free</span></p>
+        <h1>AI Crawler Checker</h1>
+        <p class="tool-lede muted">See which AI bots can crawl your site. We read your robots.txt the way Google does, then visit the page as each bot to catch firewalls that block them silently.</p>
+      </div>
+      <span class="ico lg" data-icon="search"></span>
+    </div>
+  </header>
+
+  <section class="card" data-no-tilt>
+    <form class="url-form" id="f" novalidate>
+      <input type="text" inputmode="url" autocomplete="url" placeholder="example.com" aria-label="Site or page address" required>
+      <button class="btn" type="submit">Check AI bots</button>
+    </form>
+    <p class="form-error" aria-live="polite"></p>
+  </section>
+
+  <div id="out" aria-live="polite"></div>
+
+  <section class="card" data-no-tilt>
+    <p class="eyebrow">Search bots vs training bots</p>
+    <div class="grid-2">
+      <p><strong>Search and user bots</strong> (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot, Googlebot, Bingbot) fetch pages to answer questions and cite sources. Block them and you disappear from those answers.</p>
+      <p><strong>Training bots</strong> (GPTBot, ClaudeBot, Google-Extended, CCBot…) collect content to train future models. Blocking them is a business choice and doesn’t remove you from AI search results.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span data-year></span> Misher Webmaster</p>
+  </footer>
+</main>
+
+<script src="/app.js?v=8"></script>
+<script src="/tools/tools.js"></script>
+<script>
+(function () {
+  var esc = MT.esc, out = document.getElementById('out'), last = null;
+  var USE = { search: 'AI search', user: 'User fetch', training: 'Training' };
+
+  function serverPill(b, browser) {
+    if (b.uaOnly) return '<span class="pill na">Not a crawler</span><small>robots.txt switch only</small>';
+    var s = b.serverStatus;
+    if (!s) return '<span class="pill mid">No answer</span><small>Timed out or refused</small>';
+    if (s >= 200 && s < 300) return '<span class="pill ok">' + s + ' OK</span>';
+    if (s === browser) return '<span class="pill mid">' + s + '</span><small>Same as a browser</small>';
+    return '<span class="pill no">' + s + ' blocked</span><small>A browser got ' + browser + '</small>';
+  }
+
+  function verdict(b, browser) {
+    var robotsOk = b.robots.page.allowed;
+    var serverBad = !b.uaOnly && b.serverStatus && b.serverStatus !== browser && (b.serverStatus === 403 || b.serverStatus === 429 || b.serverStatus >= 500);
+    if (!robotsOk) return '<span class="pill no">Blocked</span>';
+    if (serverBad) return '<span class="pill no">Blocked by server</span>';
+    return '<span class="pill ok">Can crawl</span>';
+  }
+
+  function snippet(kind) {
+    var train = ['GPTBot', 'ClaudeBot', 'Google-Extended', 'Applebot-Extended', 'Meta-ExternalAgent', 'CCBot', 'Bytespider'];
+    var all = train.concat(['OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Amazonbot', 'DuckAssistBot']);
+    if (kind === 'open') return '# Let every crawler in, including AI search and training bots\nUser-agent: *\nAllow: /\n';
+    if (kind === 'search') return '# Appear in AI answers, but keep content out of model training\n' + train.map(function (t) { return 'User-agent: ' + t; }).join('\n') + '\nDisallow: /\n\nUser-agent: *\nAllow: /\n';
+    return '# Block AI bots entirely (you will not be cited in ChatGPT, Claude or Perplexity answers)\n' + all.map(function (t) { return 'User-agent: ' + t; }).join('\n') + '\nDisallow: /\n\nUser-agent: *\nAllow: /\n';
+  }
+
+  function render(d) {
+    last = d;
+    var b = d.bots, browser = d.browserStatus;
+    var answer = b.filter(function (x) { return x.use !== 'training'; });
+    var answerOk = answer.filter(function (x) { return /Can crawl/.test(verdict(x, browser)); }).length;
+    var train = b.filter(function (x) { return x.use === 'training'; });
+    var trainBlocked = train.filter(function (x) { return !x.robots.page.allowed; }).length;
+    var fw = b.filter(function (x) { return /server/.test(verdict(x, browser)); }).length;
+
+    var rows = b.slice().sort(function (a, c) { return ['search', 'user', 'training'].indexOf(a.use) - ['search', 'user', 'training'].indexOf(c.use); }).map(function (x) {
+      var r = x.robots.page;
+      return '<tr><td><strong>' + esc(x.token) + '</strong><small>' + esc(x.owner) + ' · ' + esc(x.label) + '</small></td>' +
+        '<td><span class="use-tag">' + USE[x.use] + '</span></td>' +
+        '<td>' + (r.allowed ? '<span class="pill ok">Allowed</span>' : '<span class="pill no">Disallowed</span>') + '<small>' + (r.rule ? '<code>' + esc(r.rule) + '</code>' + (r.group === '*' ? ' under *' : '') : 'No rule applies') + '</small></td>' +
+        '<td>' + serverPill(x, browser) + '</td><td>' + verdict(x, browser) + '</td></tr>';
+    }).join('');
+
+    var rb = d.robots;
+    out.innerHTML =
+      '<section class="card" data-no-tilt><p class="eyebrow">' + esc(MT.host(d.finalUrl)) + '</p><div class="summary-row">' +
+        '<div class="inset"><b>' + answerOk + '/' + answer.length + '</b><span>AI search and answer bots can reach this page</span></div>' +
+        '<div class="inset"><b>' + trainBlocked + '/' + train.length + '</b><span>AI training bots blocked in robots.txt</span></div>' +
+        '<div class="inset"><b>' + fw + '</b><span>bots turned away by your server or firewall</span></div>' +
+      '</div>' + (browser >= 400 ? '<p class="form-error" style="margin-top:14px">This site blocked our checker even when it visited as a normal browser (' + browser + '), so we can’t tell whether its firewall treats AI bots differently. The robots.txt results are still accurate.</p>' : '') + (fw ? '<p class="form-error" style="margin-top:14px">Your server answers some AI bots differently from a normal browser. That’s usually bot protection in Cloudflare or a security plugin, and robots.txt can’t override it.</p>' : '') + '</section>' +
+      '<section class="card" data-no-tilt><p class="eyebrow">Bot by bot</p><p class="muted" style="margin-top:-8px">Checked for <code>' + esc(new URL(d.finalUrl).pathname) + '</code>. A normal browser got ' + browser + '.</p><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Bot</th><th>Type</th><th>robots.txt</th><th>Server answer</th><th>Result</th></tr></thead><tbody>' + rows + '</tbody></table></div></section>' +
+      '<section class="card" data-no-tilt><div class="copy-row"><p class="eyebrow" style="margin:0">Your robots.txt</p><a class="chip copy" href="/' + esc(rb.url) + '" target="_blank" rel="noopener">Open</a></div>' +
+        (rb.found ? '<pre class="code">' + esc(rb.text) + '</pre>' : '<p class="muted">No robots.txt at <code>' + esc(rb.url) + '</code> (status ' + rb.status + '). Without one, every bot may crawl everything.</p>') + '</section>' +
+      '<section class="card" data-no-tilt><div class="copy-row"><p class="eyebrow" style="margin:0">Starter rules</p><div class="seg" role="group" aria-label="Rule preset"><button type="button" data-k="search" aria-pressed="true">AI search only</button><button type="button" data-k="open" aria-pressed="false">Allow all</button><button type="button" data-k="block" aria-pressed="false">Block AI</button></div></div>' +
+        '<p class="muted">Add these lines to your robots.txt. Keep any rules you already have for other bots.</p><pre class="code" id="snip"></pre><div class="btn-row" style="margin-top:12px"><button class="btn ghost" type="button" id="cp">Copy rules</button></div></section>' +
+      '<section class="card cta-card" data-no-tilt><h2>Get the full AI-readiness picture</h2><p style="color:#E9D6E2">Bot access is one part. Score this page on content, schema and llms.txt too.</p><div class="btn-row"><a class="btn" href="/tools/ai-readiness-checker/?url=' + encodeURIComponent(d.finalUrl) + '">Check AI readiness</a><a class="btn ghost" href="/seo-services/strategy-research/seo-audit/">Book an audit</a></div></section>';
+
+    var snip = document.getElementById('snip');
+    var set = function (k) {
+      snip.textContent = snippet(k);
+      out.querySelectorAll('.seg button').forEach(function (bt) { bt.setAttribute('aria-pressed', bt.dataset.k === k); });
+    };
+    out.querySelectorAll('.seg button').forEach(function (bt) { bt.addEventListener('click', function () { set(bt.dataset.k); }); });
+    document.getElementById('cp').addEventListener('click', function (e) { MT.copy(snip.textContent, e.currentTarget); });
+    set('search');
+  }
+
+  MT.urlForm(document.getElementById('f'), function (url, fail) {
+    MT.loading(out, 'Reading robots.txt and visiting the page as each bot…');
+    MT.scan(url, ['robots', 'bots']).then(render).catch(function (e) { out.innerHTML = ''; fail(e.message); });
+  });
+})();
+</script>
+</body>
+</html>

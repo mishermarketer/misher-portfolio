@@ -12,6 +12,14 @@
       "port": 4173
     },
     {
+      "name": "tools",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/tools-dev-server.mjs"
+      ],
+      "port": 4190
+    },
+    {
       "name": "crawl-lens",
       "runtimeExecutable": "node",
       "runtimeArgs": [

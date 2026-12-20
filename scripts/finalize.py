@@ -39,14 +39,16 @@ ROOT = Path(__file__).resolve().parent.parent
 CORE = {"work", "about", "contact", "resources", "authors"}
 # Case study file slug -> URL slug, where they differ.
 WORK_SLUGS = {"imagineart-programmatic": "imagineart-programmatic-seo"}
-NAV = [("home", "/", "Home"), ("work", "/work/", "Work"), ("about", "/about/", "About"),
+NAV = [("tools", "/tools/", "Free SEO tools"), ("home", "/", "Home"), ("work", "/work/", "Work"), ("about", "/about/", "About"),
        ("services", "/seo-services/", "SEO services"), ("resources", "/resources/", "Resources"), ("contact", "/contact/", "Contact")]
 # Pages that were live at a folder URL and then moved: old path -> new path.
 MOVED = {"/resources/seo-is-dead/": "/resources/seo-zombie/"}
 # News posts (SEO Zombie) live under this folder; blog posts sit directly under /resources/.
 # News posts first published at /resources/<slug>/ get a 301 to their SEO Zombie URL.
 NEWS_DIR = "/resources/seo-zombie/"
-SKIP_DIRS = {"tools", "news-desk", "scripts", "assets", "node_modules", ".git", ".claude"}
+SKIP_DIRS = {"news-desk", "scripts", "assets", "node_modules", ".git", ".claude"}
+# Source folders under a served folder: the free tools pages are pages, Crawl Lens is not.
+SKIP_PATHS = {"tools/crawl-lens"}
 
 
 def url_for(name, html):
@@ -109,7 +111,8 @@ CLARITY_TAG = """<!-- Microsoft Clarity -->
 
 def all_pages():
     for p in sorted(ROOT.rglob("index.html")):
-        if not SKIP_DIRS & set(p.relative_to(ROOT).parts):
+        rel = p.relative_to(ROOT)
+        if not SKIP_DIRS & set(rel.parts) and not any(rel.as_posix().startswith(x + "/") for x in SKIP_PATHS):
             yield p
 
 
@@ -118,15 +121,15 @@ LLMS_INTRO = """# Misher Webmaster
 
 > Misher Webmaster is the SEO and content strategy practice of Zahida Misher, based in Islamabad, Pakistan. It helps brands grow organic traffic in Google and get cited in AI search (ChatGPT, Gemini, Perplexity, Google AI Overviews and AI Mode). Services cover SEO audits, keyword research, content strategy, technical SEO, link building, digital PR, conversion rate optimization and generative engine optimization (AEO/GEO).
 
-The site has four parts: SEO services, case studies (Work), Search Notes (guides and tool comparisons) and SEO Zombie (news on algorithm updates, AI search and SEO tools, newest first below).
+The site has five parts: SEO services, free SEO tools for AI search, case studies (Work), Search Notes (guides and tool comparisons) and SEO Zombie (news on algorithm updates, AI search and SEO tools, newest first below).
 """
 # Fixed link text for hub pages, so their <title> (often a keyword title) isn't used.
 LLMS_NAMES = {"/": "Home", "/about/": "About", "/authors/": "Authors", "/contact/": "Contact",
               "/work/": "Work: all case studies", "/resources/": "Search Notes: all guides",
-              "/seo-services/": "SEO services", NEWS_DIR: "SEO Zombie: all news"}
+              "/seo-services/": "SEO services", "/tools/": "Free SEO tools: all tools", NEWS_DIR: "SEO Zombie: all news"}
 # Search Notes posts whose slug matches this go under tool comparisons, not guides.
 LLMS_TOOL_POST = re.compile(r"ahrefs|semrush|moz|similarweb|-tools$")
-LLMS_SECTIONS = ["About", "SEO services", "Case studies", "Search Notes: guides",
+LLMS_SECTIONS = ["About", "SEO services", "Free SEO tools", "Case studies", "Search Notes: guides",
                  "Search Notes: tool comparisons", "SEO Zombie: news", "Optional"]
 
 
@@ -135,6 +138,8 @@ def llms_section(url):
         return "Optional"
     if url.startswith("/seo-services/"):
         return "SEO services"
+    if url.startswith("/tools/"):
+        return "Free SEO tools"
     if url.startswith("/work/"):
         return "Case studies"
     if url.startswith(NEWS_DIR):
