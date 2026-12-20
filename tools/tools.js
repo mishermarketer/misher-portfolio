@@ -7,7 +7,7 @@ window.MT = (function () {
   };
 
   function scan(url, parts) {
-    var q = '/api/site-scan?url=' + encodeURIComponent(url) + (parts ? '&parts=' + parts.join(',') : '');
+    var q = '/api/site-scan/?url=' + encodeURIComponent(url) + (parts ? '&parts=' + parts.join(',') : '');
     return fetch(q).then(function (r) {
       return r.json().catch(function () { return { error: 'The checker sent back something unexpected. Try again.' }; })
         .then(function (d) { if (!r.ok || d.error) throw new Error(d.error || 'Something went wrong.'); return d; });
