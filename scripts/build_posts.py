@@ -30,6 +30,11 @@ NAME = "Misher Webmaster"
 OWNER_ID = "https://www.misherwebmaster.com/about/#person"
 AI_PREVIEW = 8  # stories shown per author on /authors/ before "Show all"
 PUBLISHED = ("2026-12-16", "16 Dec 2026")
+# Posts revised after publishing: slug -> date of the last real content change.
+# Shown as "Updated <date>" in the byline and used as dateModified.
+UPDATED_DATES = {
+    "ahrefs-review": "2026-12-20", "ahrefs-pricing": "2026-12-20",
+}
 # Posts that went out after the first day carry their own publish date.
 PUBLISH_DATES = {
     "local-seo-for-small-business": "2026-12-17", "semrush-vs-similarweb": "2026-12-17",
@@ -356,6 +361,9 @@ def load(slug):
     if slug in PUBLISH_DATES:
         post.update(published=PUBLISH_DATES[slug], modified=PUBLISH_DATES[slug],
                     date_label=day_label(PUBLISH_DATES[slug]))
+    if slug in UPDATED_DATES:
+        post["modified"] = UPDATED_DATES[slug]
+        post["updated_label"] = day_label(post["modified"])
     if cat == "news":
         # News posts carry their own dates and beat in the front matter. The
         # cover is shared by every post on the same beat (assets/covers/news-<beat>.jpg).
