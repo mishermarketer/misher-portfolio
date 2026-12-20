@@ -432,7 +432,10 @@ def main():
                   "destination": f"{SITE_URL}/$1", "permanent": True}
                  for host in OLD_HOSTS if host not in SITE_URL] + redirects
     (ROOT / "vercel.json").write_text(json.dumps(
-        {"trailingSlash": True, "redirects": redirects}, indent=2) + "\n")
+        {"trailingSlash": True, "redirects": redirects, "headers": [
+            # OpenAI plugin domain verification: the token must be served as plain text.
+            {"source": "/.well-known/openai-apps-challenge",
+             "headers": [{"key": "Content-Type", "value": "text/plain; charset=utf-8"}]}]}, indent=2) + "\n")
     write_llms(pages)
     print(f"{len(urls)} pages finalized for {SITE_URL}; sitemap.xml, robots.txt, vercel.json, llms.txt written")
 

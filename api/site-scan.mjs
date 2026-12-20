@@ -60,7 +60,7 @@ async function assertPublic(u) {
   return url;
 }
 
-class UserError extends Error {}
+export class UserError extends Error {}
 
 /* ---------------- fetching ---------------- */
 
@@ -78,7 +78,7 @@ async function readCapped(res, max) {
 }
 
 // Follows up to 6 redirects by hand so every hop is checked against private networks.
-async function get(u, { ua = UA_BROWSER, max = MAX_HTML, body = true } = {}) {
+export async function get(u, { ua = UA_BROWSER, max = MAX_HTML, body = true } = {}) {
   let url = u; const hops = [];
   for (let i = 0; i < 7; i++) {
     await assertPublic(url);
@@ -155,8 +155,8 @@ export function robotsVerdict(parsed, token, path) {
 
 /* ---------------- page analysis ---------------- */
 
-const decode = s => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&#x27;/g, "'").replace(/&nbsp;/g, ' ').replace(/&mdash;/g, '—').replace(/&ndash;/g, '–').replace(/&rsquo;/g, '’').replace(/&lsquo;/g, '‘').replace(/&hellip;/g, '…').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n));
-const attr = (tag, name) => { const m = tag.match(new RegExp(`\\s${name}\\s*=\\s*("([^"]*)"|'([^']*)'|([^\\s>]+))`, 'i')); return m ? decode(m[2] ?? m[3] ?? m[4] ?? '') : null; };
+export const decode = s => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&#x27;/g, "'").replace(/&nbsp;/g, ' ').replace(/&mdash;/g, '—').replace(/&ndash;/g, '–').replace(/&rsquo;/g, '’').replace(/&lsquo;/g, '‘').replace(/&hellip;/g, '…').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n));
+export const attr = (tag, name) => { const m = tag.match(new RegExp(`\\s${name}\\s*=\\s*("([^"]*)"|'([^']*)'|([^\\s>]+))`, 'i')); return m ? decode(m[2] ?? m[3] ?? m[4] ?? '') : null; };
 
 function metaContent(html, key, val) {
   for (const tag of html.match(/<meta\b[^>]*>/gi) || []) if ((attr(tag, key) || '').toLowerCase() === val) return attr(tag, 'content');
@@ -240,7 +240,7 @@ async function fetchText(u, max = 300_000) {
   } catch (e) { return { url: u, status: 0, headers: {}, text: '', error: e.message }; }
 }
 
-const looksHtml = (r) => /text\/html/i.test(r.headers['content-type'] || '') || /^\s*<(!doctype|html)/i.test(r.text);
+export const looksHtml = (r) => /text\/html/i.test(r.headers['content-type'] || '') || /^\s*<(!doctype|html)/i.test(r.text);
 
 /* ---------------- sitemap ---------------- */
 
