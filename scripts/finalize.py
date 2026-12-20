@@ -22,6 +22,7 @@ that one line (or run with SITE_URL=https://yourdomain.com), add the old host to
 OLD_HOSTS, and re-run.
 """
 import datetime
+import hashlib
 import html as html_lib
 import json
 import os
@@ -74,20 +75,46 @@ def file_for(url):
     return ROOT / url.strip("/") / "index.html" if url != "/" else ROOT / "index.html"
 
 
-def lastmod(path):
-    """Date the page last changed: its last commit, or today if it has uncommitted edits."""
-    rel = path.relative_to(ROOT).as_posix()
+# sitemap lastmod: the date a page's own content last changed. Template edits that
+# touch every page (nav, footer, scripts, contact buttons) don't count,
+# so Google can trust the dates. Posts carry their content date as dateModified;
+# other pages are fingerprinted, and the date of each fingerprint is kept in
+# scripts/lastmod.json (seeded from git history by scripts/seed_lastmod.py).
+LASTMOD_DB = ROOT / "scripts" / "lastmod.json"
+_BOILERPLATE = [re.compile(p, re.S | re.I) for p in (
+    r"<script\b.*?</script>", r"<style\b.*?</style>", r"<noscript\b.*?</noscript>", r"<svg\b.*?</svg>",
+    r"<nav\b.*?</nav>", r"<footer\b.*?</footer>",
+    r'<a class="btn [^"]*cta-btn[^"]*"[^>]*>.*?</a>')]
+
+
+def content_fingerprint(html):
+    """Hash of the page's visible text, minus site-wide boilerplate."""
+    for rx in _BOILERPLATE:
+        html = rx.sub(" ", html)
+    m = re.search(r"<body\b[^>]*>(.*)</body>", html, re.S | re.I)
+    text = re.sub(r"<[^>]+>", " ", m.group(1) if m else html)
+    text = " ".join(html_lib.unescape(text).split())
+    return hashlib.sha1(text.encode()).hexdigest()[:16]
+
+
+def load_lastmod_db():
     try:
-        dirty = subprocess.run(["git", "status", "--porcelain", "--", rel], cwd=ROOT,
-                               capture_output=True, text=True).stdout.strip()
-        if not dirty:
-            out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", rel], cwd=ROOT,
-                                 capture_output=True, text=True).stdout.strip()
-            if out:
-                return out
-    except OSError:
-        pass
-    return datetime.date.today().isoformat()
+        return json.loads(LASTMOD_DB.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def lastmod(url, path, db):
+    """Date the page's content last changed (see LASTMOD_DB above)."""
+    html = path.read_text()
+    m = re.search(r'"dateModified": "(\d{4}-\d{2}-\d{2})', html)
+    if m:
+        return m.group(1)
+    fp = content_fingerprint(html)
+    entry = db.get(url)
+    if not entry or entry.get("fp") != fp:
+        entry = db[url] = {"fp": fp, "date": datetime.date.today().isoformat()}
+    return entry["date"]
 
 
 # Google tag (GTM container), placed right after <head> on every page, as Google asks.
@@ -413,12 +440,14 @@ def main():
     # 3. sitemap.xml, robots.txt, vercel.json
     pages.sort(key=lambda up: (up[0] != "/", up[0].count("/"), up[0]))
     urls = [u for u, _ in pages]
+    db = load_lastmod_db()
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{SITE_URL}{u}</loc><lastmod>{lastmod(p)}</lastmod></url>\n"
+        + "".join(f"  <url><loc>{SITE_URL}{u}</loc><lastmod>{lastmod(u, p, db)}</lastmod></url>\n"
                   for u, p in pages)
         + "</urlset>\n")
+    LASTMOD_DB.write_text(json.dumps({u: db[u] for u in sorted(db) if u in set(urls)}, indent=1) + "\n")
     write_news_sitemap(pages)
     write_rss_feed(pages)
     (ROOT / "robots.txt").write_text(
