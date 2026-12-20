@@ -37,11 +37,13 @@ CASE_LINKS = {
     "case-chatly": (
         [("/seo-services/strategy-research/", "SEO strategy and keyword research"),
          ("/seo-services/content/programmatic-seo/", "programmatic SEO"),
-         ("/seo-services/aeo-geo/", "AI search optimization (AEO and GEO)")],
+         ("/seo-services/aeo-geo/", "AI search optimization (AEO and GEO)"),
+         ("/seo-services/aeo-geo/ai-visibility-audit/", "AI visibility audits")],
         [("keyword-research-checklist.html", "The keyword research checklist"),
          ("content-pillars.html", "What content pillars are")]),
     "case-seo-teardowns": (
         [("/seo-services/backlinking/", "white-hat link building"),
+         ("/seo-services/digital-pr/", "digital PR"),
          ("/seo-services/strategy-research/", "SEO strategy")],
         [("what-are-backlinks.html", "What backlinks are and how to get them"),
          ("best-seo-tools-for-small-businesses.html", "Best SEO tools for small businesses")]),
