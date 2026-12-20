@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W7FC65R2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google tag -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zuqv2eaqau");
+</script>
+<!-- End Microsoft Clarity -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SERP Snippet Preview: Title &amp; Meta Description Checker — Misher Webmaster</title>
+<meta name="description" content="Free SERP preview tool. See how your title tag and meta description look in Google on desktop and mobile, with pixel-width limits so nothing gets cut off.">
+<link rel="canonical" href="https://www.misherwebmaster.com/tools/serp-preview/">
+<link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
+<meta property="og:title" content="SERP Snippet Preview — Misher Webmaster">
+<meta property="og:description" content="See how your title and meta description look in Google, with pixel-width limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"SERP Snippet Preview","url":"https://www.misherwebmaster.com/tools/serp-preview/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
+</head>
+<body data-page="tools">
+<nav class="nav" aria-label="Main" data-static><a href="/tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+
+<main class="wrap wide">
+  <header class="card title" data-no-tilt>
+    <div class="tool-head">
+      <div>
+        <p class="eyebrow" style="margin-bottom: 10px"><a href="/tools/" style="color: inherit">Free SEO tools</a> · <span class="free-badge">Free</span></p>
+        <h1>SERP Snippet Preview</h1>
+        <p class="tool-lede muted">See how your title tag and meta description will look in Google. Google cuts snippets off by pixel width, not character count, so we measure them the same way.</p>
+      </div>
+      <span class="ico lg" data-icon="search"></span>
+    </div>
+  </header>
+
+  <section class="card" data-no-tilt>
+    <p class="eyebrow">Load a live page (optional)</p>
+    <form class="url-form" id="f" novalidate>
+      <input type="text" inputmode="url" autocomplete="url" placeholder="example.com/your-page" aria-label="Page address">
+      <button class="btn ghost" type="submit">Fetch title &amp; description</button>
+    </form>
+    <p class="form-error" aria-live="polite"></p>
+  </section>
+
+  <div style="display:flex;flex-direction:column;gap:16px">
+    <section class="card" data-no-tilt>
+      <div class="copy-row">
+        <div class="seg" role="group" aria-label="Device"><button type="button" data-dev="desktop" aria-pressed="true">Desktop</button><button type="button" data-dev="mobile" aria-pressed="false">Mobile</button></div>
+        <div class="seg" role="group" aria-label="Theme"><button type="button" data-th="light" aria-pressed="true">Light</button><button type="button" data-th="dark" aria-pressed="false">Dark</button></div>
+      </div>
+      <div class="serp" id="serp">
+        <div class="serp-result">
+          <div class="serp-site"><span class="serp-fav"><img id="p-fav" alt=""></span><div><div class="serp-name" id="p-name"></div><div class="serp-url" id="p-url"></div></div></div>
+          <h3 class="serp-title" id="p-title"></h3>
+          <p class="serp-desc"><span class="serp-date" id="p-date"></span><span id="p-desc"></span></p>
+        </div>
+      </div>
+      <ul class="checks" id="tips" style="margin-top:16px"></ul>
+    </section>
+    <section class="card" data-no-tilt>
+      <form id="fields" onsubmit="return false">
+        <label>Title tag
+          <input id="t" value="Free SEO Tools for AI Search — Misher Webmaster">
+        </label>
+        <div class="meter" id="tm"></div>
+        <label>Meta description
+          <textarea id="d" style="min-height:110px">Check whether ChatGPT, Perplexity and Google AI Overviews can find, read and cite your site. Free AI readiness, crawler and llms.txt tools.</textarea>
+        </label>
+        <div class="meter" id="dm"></div>
+        <div class="field-grid">
+          <label>Page URL<input id="u" value="https://www.misherwebmaster.com/tools/"></label>
+          <label>Site name<input id="s" value="Misher Webmaster"></label>
+          <label>Date <span class="hint">Optional, shown before the description</span><input id="dt" type="date"></label>
+          <label>Favicon URL<input id="fv" value="/assets/favicon.svg"></label>
+        </div>
+      </form>
+    </section>
+
+  </div>
+
+  <section class="card cta-card" data-no-tilt>
+    <h2>Snippets are only the start</h2>
+    <p style="color:#E9D6E2">AI answers don’t show your snippet at all. They pull from your page. Check whether AI tools can read it.</p>
+    <div class="btn-row"><a class="btn" href="/tools/ai-readiness-checker/">Check AI readiness</a><a class="btn ghost" href="/seo-services/">See SEO services</a></div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span data-year></span> Misher Webmaster</p>
+  </footer>
+</main>
+
+<script src="/app.js?v=8"></script>
+<script src="/tools/tools.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var ctx = document.createElement('canvas').getContext('2d');
+  var dev = 'desktop';
+  var LIMITS = { desktop: { title: 600, desc: 920 }, mobile: { title: 600, desc: 680 } };
+
+  function width(text, font) { ctx.font = font; return ctx.measureText(text).width; }
+  function fit(text, font, max) {
+    if (width(text, font) <= max) return { text: text, cut: false };
+    var words = text.split(' '), outText = '';
+    for (var i = 0; i < words.length; i++) {
+      var next = outText ? outText + ' ' + words[i] : words[i];
+      if (width(next + ' ...', font) > max) break;
+      outText = next;
+    }
+    return { text: outText.replace(/[\s,;:.–—-]+$/, '') + ' ...', cut: true };
+  }
+  function meter(el, label, px, max, chars) {
+    var pct = Math.min(100, px / max * 100), over = px > max, low = px < max * 0.5;
+    el.innerHTML = '<div class="meter-top"><span>' + label + ': ' + chars + ' characters</span><b class="' + (over ? 'over' : 'ok') + '">' + Math.round(px) + ' / ' + max + ' px</b></div><div class="track"><div class="fill ' + (over ? 'over' : low ? 'warn' : '') + '" style="width:' + pct + '%"></div></div>';
+  }
+  function crumbs(u) {
+    try {
+      var x = new URL(u), segs = x.pathname.split('/').filter(Boolean);
+      return x.origin + (segs.length ? ' › ' + segs.map(decodeURIComponent).join(' › ') : '');
+    } catch (e) { return u; }
+  }
+
+  function update() {
+    var t = $('t').value.trim(), d = $('d').value.trim(), lim = LIMITS[dev];
+    var tFont = (dev === 'mobile' ? '18px' : '20px') + ' Arial', dFont = '14px Arial';
+    var tw = width(t, '20px Arial'), dw = width(d, dFont);
+    var date = $('dt').value ? new Date($('dt').value + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) + ' — ' : '';
+    var tf = dev === 'mobile' ? (width(t, tFont) > lim.title * 1.15 ? fit(t, tFont, lim.title * 1.15) : { text: t, cut: false }) : fit(t, tFont, lim.title);
+    var df = fit(d, dFont, lim.desc - (date ? width(date, dFont) : 0));
+    $('p-title').textContent = tf.text || 'Your page title';
+    $('p-desc').textContent = df.text || 'Google will write its own description if you leave this empty.';
+    $('p-date').textContent = date;
+    $('p-name').textContent = $('s').value || MT.host($('u').value);
+    $('p-url').textContent = crumbs($('u').value);
+    var fv = $('fv').value.trim(); $('p-fav').src = fv || ''; $('p-fav').style.visibility = fv ? 'visible' : 'hidden';
+    meter($('tm'), 'Title', tw, lim.title, t.length);
+    meter($('dm'), 'Description', dw, lim.desc, d.length);
+
+    var tips = [];
+    var tip = function (st, txt) { tips.push('<li class="check ' + st + '"><span class="mark">' + ({ pass: '✓', warn: '!', fail: '✕' })[st] + '</span><div><strong>' + txt + '</strong></div><span></span></li>'); };
+    if (!t) tip('fail', 'Add a title tag.');
+    else if (tw > lim.title) tip('fail', 'Your title is ' + Math.round(tw - lim.title) + 'px too wide and will be cut off.');
+    else if (tw < 300) tip('warn', 'Your title is short. There’s room for a keyword or your brand.');
+    else tip('pass', 'Title fits.');
+    if (!d) tip('warn', 'No description. Google will pick text from the page.');
+    else if (dw > lim.desc) tip('warn', 'The description will be cut off on ' + dev + '. Put the key point first.');
+    else if (dw < lim.desc * 0.5) tip('warn', 'The description is short. Google may replace it with text from the page.');
+    else tip('pass', 'Description fits on ' + dev + '.');
+    $('tips').innerHTML = tips.join('');
+  }
+
+  document.querySelectorAll('[data-dev]').forEach(function (b) { b.addEventListener('click', function () {
+    dev = b.dataset.dev; document.querySelectorAll('[data-dev]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    $('serp').classList.toggle('mobile', dev === 'mobile'); update();
+  }); });
+  document.querySelectorAll('[data-th]').forEach(function (b) { b.addEventListener('click', function () {
+    document.querySelectorAll('[data-th]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    $('serp').classList.toggle('dark', b.dataset.th === 'dark');
+  }); });
+  $('fields').addEventListener('input', update);
+
+  MT.urlForm($('f'), function (url, fail) {
+    var btn = $('f').querySelector('button'), old = btn.textContent; btn.textContent = 'Fetching…'; btn.disabled = true;
+    MT.scan(url, ['page']).then(function (r) {
+      var p = r.page || {};
+      $('t').value = p.title || ''; $('d').value = p.description || '';
+      $('u').value = r.finalUrl; $('s').value = p.siteName || MT.host(r.finalUrl); $('fv').value = p.favicon || '';
+      update();
+    }).catch(function (e) { fail(e.message); }).then(function () { btn.textContent = old; btn.disabled = false; });
+  });
+  update();
+})();
+</script>
+</body>
+</html>

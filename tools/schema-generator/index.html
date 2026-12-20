@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W7FC65R2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google tag -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zuqv2eaqau");
+</script>
+<!-- End Microsoft Clarity -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Schema Markup Generator (JSON-LD) — Misher Webmaster</title>
+<meta name="description" content="Free JSON-LD schema generator for Organization, LocalBusiness, Person, Article, FAQPage, Product and BreadcrumbList. Fill in a form, copy ready-to-paste structured data.">
+<link rel="canonical" href="https://www.misherwebmaster.com/tools/schema-generator/">
+<link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
+<meta property="og:title" content="Schema Markup Generator — Misher Webmaster">
+<meta property="og:description" content="Fill in a form, copy ready-to-paste JSON-LD structured data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Schema Markup Generator","url":"https://www.misherwebmaster.com/tools/schema-generator/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
+</head>
+<body data-page="tools">
+<nav class="nav" aria-label="Main" data-static><a href="/tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+
+<main class="wrap wide">
+  <header class="card title" data-no-tilt>
+    <div class="tool-head">
+      <div>
+        <p class="eyebrow" style="margin-bottom: 10px"><a href="/tools/" style="color: inherit">Free SEO tools</a> · <span class="free-badge">Free</span></p>
+        <h1>Schema Markup Generator</h1>
+        <p class="tool-lede muted">Fill in the form and get JSON-LD structured data you can paste straight into your page. It runs in your browser, so nothing you type is sent anywhere.</p>
+      </div>
+      <span class="ico lg" data-icon="code"></span>
+    </div>
+  </header>
+
+  <div class="grid-2">
+    <section class="card" data-no-tilt>
+      <label>Schema type
+        <select id="type"></select>
+      </label>
+      <p class="muted" id="type-note" style="font-size:14px;margin:10px 0 18px"></p>
+      <form id="fields" onsubmit="return false"></form>
+    </section>
+
+    <section class="card" data-no-tilt style="position: sticky; top: 96px">
+      <div class="copy-row">
+        <p class="eyebrow" style="margin:0">Your JSON-LD</p>
+        <label style="flex-direction:row;align-items:center;gap:8px;font-size:13px;font-weight:600"><input type="checkbox" id="wrap" checked style="width:auto;padding:0">Include &lt;script&gt; tag</label>
+      </div>
+      <pre class="code" id="out"></pre>
+      <div class="btn-row" style="margin-top:14px">
+        <button class="btn" type="button" id="copy">Copy code</button>
+        <a class="btn ghost" href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Test in Google</a>
+      </div>
+      <p class="muted" style="font-size:13px;margin-top:12px">Paste it into the page’s <code>&lt;head&gt;</code> or anywhere in the <code>&lt;body&gt;</code>. Empty fields are left out.</p>
+    </section>
+  </div>
+
+  <section class="card cta-card" data-no-tilt>
+    <h2>Not sure which schema your site needs?</h2>
+    <p style="color:#E9D6E2">Check what a page already has, along with everything else AI search engines look for.</p>
+    <div class="btn-row"><a class="btn" href="/tools/ai-readiness-checker/">Check AI readiness</a><a class="btn ghost" href="/seo-services/strategy-research/seo-audit/">Book an audit</a></div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span data-year></span> Misher Webmaster</p>
+  </footer>
+</main>
+
+<script src="/app.js?v=8"></script>
+<script src="/tools/tools.js"></script>
+<script>
+(function () {
+  var esc = MT.esc;
+  // f: [key, label, kind, placeholder, full]. kinds: text, url, textarea, date, list (one per line), select:<a|b>
+  var TYPES = {
+    Organization: {
+      note: 'For your homepage or about page. Tells search engines and AI who runs the site.',
+      f: [['name', 'Organization name', 'text', 'Misher Webmaster'], ['url', 'Website', 'url', 'https://www.example.com/'], ['logo', 'Logo URL', 'url', 'https://www.example.com/logo.png'], ['description', 'Description', 'textarea', 'What the business does', 1], ['email', 'Email', 'text', 'hello@example.com'], ['telephone', 'Phone', 'text', '+92 300 0000000'], ['founder', 'Founder', 'text', 'Full name'], ['foundingDate', 'Founded', 'date'], ['sameAs', 'Social profiles', 'list', 'https://www.linkedin.com/company/…\nhttps://x.com/…', 1]],
+      build: function (v) {
+        return { '@type': 'Organization', name: v.name, url: v.url, logo: v.logo, description: v.description, email: v.email, telephone: v.telephone, foundingDate: v.foundingDate, founder: v.founder && { '@type': 'Person', name: v.founder }, sameAs: v.sameAs };
+      }
+    },
+    LocalBusiness: {
+      note: 'For businesses with a physical location or service area. Helps with local results and map answers.',
+      f: [['subtype', 'Business type', 'select:LocalBusiness|ProfessionalService|Dentist|Restaurant|Store|LegalService|MedicalClinic|RealEstateAgent|AutoRepair|HomeAndConstructionBusiness'], ['name', 'Business name', 'text', 'Downtown Dental'], ['url', 'Website', 'url', 'https://www.example.com/'], ['image', 'Photo or logo URL', 'url', 'https://www.example.com/photo.jpg'], ['telephone', 'Phone', 'text', '+92 51 0000000'], ['priceRange', 'Price range', 'text', '$$'], ['street', 'Street address', 'text', '12 Main Boulevard', 1], ['city', 'City', 'text', 'Islamabad'], ['region', 'Province or state', 'text', 'Islamabad Capital Territory'], ['postal', 'Postcode', 'text', '44000'], ['country', 'Country code', 'text', 'PK'], ['lat', 'Latitude', 'text', '33.6844'], ['lng', 'Longitude', 'text', '73.0479'], ['hours', 'Opening hours', 'list', 'Mo-Fr 09:00-18:00\nSa 10:00-14:00', 1], ['sameAs', 'Profiles (Google Business, socials)', 'list', 'https://maps.google.com/…', 1]],
+      build: function (v) {
+        return { '@type': v.subtype || 'LocalBusiness', name: v.name, url: v.url, image: v.image, telephone: v.telephone, priceRange: v.priceRange,
+          address: (v.street || v.city) && { '@type': 'PostalAddress', streetAddress: v.street, addressLocality: v.city, addressRegion: v.region, postalCode: v.postal, addressCountry: v.country },
+          geo: v.lat && v.lng && { '@type': 'GeoCoordinates', latitude: +v.lat || v.lat, longitude: +v.lng || v.lng },
+          openingHours: v.hours, sameAs: v.sameAs };
+      }
+    },
+    Person: {
+      note: 'For an author page or personal brand. Builds the entity behind your byline.',
+      f: [['name', 'Full name', 'text', 'Zahida Misher'], ['jobTitle', 'Job title', 'text', 'SEO Strategist'], ['url', 'Profile page', 'url', 'https://www.example.com/about/'], ['image', 'Photo URL', 'url', 'https://www.example.com/me.jpg'], ['worksFor', 'Works for', 'text', 'Company name'], ['description', 'Short bio', 'textarea', '', 1], ['knowsAbout', 'Topics (one per line)', 'list', 'SEO\nContent strategy', 1], ['sameAs', 'Profiles', 'list', 'https://www.linkedin.com/in/…', 1]],
+      build: function (v) {
+        return { '@type': 'Person', name: v.name, jobTitle: v.jobTitle, url: v.url, image: v.image, description: v.description, worksFor: v.worksFor && { '@type': 'Organization', name: v.worksFor }, knowsAbout: v.knowsAbout, sameAs: v.sameAs };
+      }
+    },
+    Article: {
+      note: 'For blog posts and news. Shows authorship and dates, which matter for AI citations.',
+      f: [['subtype', 'Article type', 'select:Article|BlogPosting|NewsArticle'], ['headline', 'Headline', 'text', 'How to write a content brief', 1], ['url', 'Article URL', 'url', 'https://www.example.com/blog/post/'], ['image', 'Main image URL', 'url', 'https://www.example.com/cover.jpg'], ['description', 'Summary', 'textarea', '', 1], ['author', 'Author name', 'text', 'Full name'], ['authorUrl', 'Author page', 'url', 'https://www.example.com/authors/name/'], ['datePublished', 'Published', 'date'], ['dateModified', 'Last updated', 'date'], ['publisher', 'Publisher', 'text', 'Site name'], ['publisherLogo', 'Publisher logo URL', 'url', 'https://www.example.com/logo.png']],
+      build: function (v) {
+        return { '@type': v.subtype || 'Article', headline: v.headline, description: v.description, image: v.image, mainEntityOfPage: v.url && { '@type': 'WebPage', '@id': v.url },
+          author: v.author && { '@type': 'Person', name: v.author, url: v.authorUrl }, datePublished: v.datePublished, dateModified: v.dateModified,
+          publisher: v.publisher && { '@type': 'Organization', name: v.publisher, logo: v.publisherLogo && { '@type': 'ImageObject', url: v.publisherLogo } } };
+      }
+    },
+    FAQPage: {
+      note: 'For pages with a list of questions and answers. Clear Q&A is easy for AI to quote.',
+      rows: { key: 'faq', label: 'Question', f: [['q', 'Question', 'text', 'How long does SEO take?'], ['a', 'Answer', 'textarea', 'Most sites see results in 3 to 6 months…']] },
+      f: [],
+      build: function (v) {
+        return { '@type': 'FAQPage', mainEntity: (v.faq || []).filter(function (r) { return r.q && r.a; }).map(function (r) { return { '@type': 'Question', name: r.q, acceptedAnswer: { '@type': 'Answer', text: r.a } }; }) };
+      }
+    },
+    Product: {
+      note: 'For a product page. Price, availability and reviews can show in search results.',
+      f: [['name', 'Product name', 'text', 'Product name', 1], ['image', 'Image URL', 'url', 'https://www.example.com/product.jpg'], ['brand', 'Brand', 'text', 'Brand'], ['description', 'Description', 'textarea', '', 1], ['sku', 'SKU', 'text', 'ABC-123'], ['url', 'Product URL', 'url', 'https://www.example.com/product/'], ['price', 'Price', 'text', '49.99'], ['currency', 'Currency', 'text', 'USD'], ['availability', 'Availability', 'select:InStock|OutOfStock|PreOrder|BackOrder|Discontinued'], ['rating', 'Average rating (out of 5)', 'text', '4.7'], ['reviews', 'Number of reviews', 'text', '128']],
+      build: function (v) {
+        return { '@type': 'Product', name: v.name, image: v.image, description: v.description, sku: v.sku, brand: v.brand && { '@type': 'Brand', name: v.brand },
+          offers: v.price && { '@type': 'Offer', url: v.url, price: v.price, priceCurrency: v.currency || 'USD', availability: 'https://schema.org/' + (v.availability || 'InStock') },
+          aggregateRating: v.rating && v.reviews && { '@type': 'AggregateRating', ratingValue: v.rating, reviewCount: v.reviews } };
+      }
+    },
+    BreadcrumbList: {
+      note: 'Shows where a page sits in your site, for example Home › Resources › Article.',
+      rows: { key: 'crumbs', label: 'Step', f: [['name', 'Name', 'text', 'Resources'], ['item', 'URL', 'url', 'https://www.example.com/resources/']] },
+      f: [],
+      build: function (v) {
+        return { '@type': 'BreadcrumbList', itemListElement: (v.crumbs || []).filter(function (r) { return r.name; }).map(function (r, i) { return { '@type': 'ListItem', position: i + 1, name: r.name, item: r.item }; }) };
+      }
+    }
+  };
+
+  var typeSel = document.getElementById('type'), form = document.getElementById('fields'), out = document.getElementById('out'), wrapBox = document.getElementById('wrap');
+  var values = {};
+  Object.keys(TYPES).forEach(function (k) { typeSel.insertAdjacentHTML('beforeend', '<option>' + k + '</option>'); });
+
+  function input(f, prefix) {
+    var key = (prefix || '') + f[0], kind = f[2] || 'text', ph = f[3] ? ' placeholder="' + esc(f[3]) + '"' : '';
+    var ctl;
+    if (kind === 'textarea' || kind === 'list') ctl = '<textarea data-k="' + key + '"' + ph + ' style="min-height:' + (kind === 'list' ? 80 : 90) + 'px"></textarea>';
+    else if (kind.indexOf('select:') === 0) ctl = '<select data-k="' + key + '">' + kind.slice(7).split('|').map(function (o) { return '<option>' + o + '</option>'; }).join('') + '</select>';
+    else ctl = '<input data-k="' + key + '" type="' + (kind === 'date' ? 'date' : kind === 'url' ? 'url' : 'text') + '"' + ph + '>';
+    return '<label class="' + (f[4] ? 'full' : '') + '">' + esc(f[1]) + (kind === 'list' ? ' <span class="hint">One per line</span>' : '') + ctl + '</label>';
+  }
+
+  function rowHtml(def, i) {
+    return '<div class="row-item" data-row="' + i + '"><button type="button" class="rm" aria-label="Remove">×</button>' + def.f.map(function (f) { return input(f, def.key + '.' + i + '.'); }).join('') + '</div>';
+  }
+
+  function draw() {
+    var t = TYPES[typeSel.value];
+    document.getElementById('type-note').textContent = t.note;
+    var html = '<div class="field-grid">' + t.f.map(function (f) { return input(f); }).join('') + '</div>';
+    if (t.rows) {
+      html += '<div class="rows" id="rows">' + rowHtml(t.rows, 0) + rowHtml(t.rows, 1) + '</div><button type="button" class="link-btn" id="add">+ Add ' + t.rows.label.toLowerCase() + '</button>';
+    }
+    form.innerHTML = html;
+    if (t.rows) {
+      var n = 2;
+      document.getElementById('add').addEventListener('click', function () { document.getElementById('rows').insertAdjacentHTML('beforeend', rowHtml(t.rows, n++)); });
+    }
+    update();
+  }
+
+  function collect() {
+    var t = TYPES[typeSel.value], v = {};
+    var kinds = {}; t.f.forEach(function (f) { kinds[f[0]] = f[2]; });
+    form.querySelectorAll('[data-k]').forEach(function (el) {
+      var k = el.dataset.k, val = el.value.trim();
+      if (k.indexOf('.') > -1) {
+        var p = k.split('.'); v[p[0]] = v[p[0]] || {}; v[p[0]][p[1]] = v[p[0]][p[1]] || {}; v[p[0]][p[1]][p[2]] = val; return;
+      }
+      if (kinds[k] === 'list') val = val.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
+      v[k] = val;
+    });
+    Object.keys(v).forEach(function (k) { if (v[k] && typeof v[k] === 'object' && !Array.isArray(v[k])) v[k] = Object.keys(v[k]).map(function (i) { return v[k][i]; }); });
+    return v;
+  }
+
+  function prune(o) {
+    if (Array.isArray(o)) { var a = o.map(prune).filter(function (x) { return x !== undefined; }); return a.length ? a : undefined; }
+    if (o && typeof o === 'object') {
+      var r = {}, keep = false;
+      Object.keys(o).forEach(function (k) { var x = prune(o[k]); if (x !== undefined) { r[k] = x; if (k !== '@type') keep = true; } });
+      return keep ? r : undefined;
+    }
+    return o === '' || o == null || o === false ? undefined : o;
+  }
+
+  function update() {
+    var data = prune(TYPES[typeSel.value].build(collect())) || { '@type': typeSel.value };
+    var json = JSON.stringify(Object.assign({ '@context': 'https://schema.org' }, data), null, 2);
+    out.textContent = wrapBox.checked ? '<script type="application/ld+json">\n' + json + '\n<\/script>' : json;
+  }
+
+  typeSel.addEventListener('change', draw);
+  form.addEventListener('input', update);
+  form.addEventListener('click', function (e) { if (e.target.classList.contains('rm')) { e.target.parentNode.remove(); update(); } });
+  wrapBox.addEventListener('change', update);
+  document.getElementById('copy').addEventListener('click', function (e) { MT.copy(out.textContent, e.currentTarget); });
+  var start = new URLSearchParams(location.search).get('type');
+  if (start && TYPES[start]) typeSel.value = start;
+  draw();
+})();
+</script>
+</body>
+</html>

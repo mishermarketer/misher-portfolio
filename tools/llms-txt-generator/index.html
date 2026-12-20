@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W7FC65R2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google tag -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zuqv2eaqau");
+</script>
+<!-- End Microsoft Clarity -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>llms.txt Generator &amp; Checker (Free) — Misher Webmaster</title>
+<meta name="description" content="Free llms.txt generator and validator. Enter your site, check any llms.txt you already have, and build a new one from your sitemap in a minute. Edit, copy or download.">
+<link rel="canonical" href="https://www.misherwebmaster.com/tools/llms-txt-generator/">
+<link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
+<meta property="og:title" content="llms.txt Generator & Checker — Misher Webmaster">
+<meta property="og:description" content="Check your llms.txt or build one from your sitemap in a minute.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"llms.txt Generator & Checker","url":"https://www.misherwebmaster.com/tools/llms-txt-generator/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
+</head>
+<body data-page="tools">
+<nav class="nav" aria-label="Main" data-static><a href="/tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+
+<main class="wrap wide">
+  <header class="card title" data-no-tilt>
+    <div class="tool-head">
+      <div>
+        <p class="eyebrow" style="margin-bottom: 10px"><a href="/tools/" style="color: inherit">Free SEO tools</a> · <span class="free-badge">Free</span></p>
+        <h1>llms.txt Generator &amp; Checker</h1>
+        <p class="tool-lede muted">llms.txt is a short markdown file at the root of your site that tells AI tools what you do and which pages matter. Check yours, or build one from your sitemap.</p>
+      </div>
+      <span class="ico lg" data-icon="doc"></span>
+    </div>
+  </header>
+
+  <section class="card" data-no-tilt>
+    <form class="url-form" id="f" novalidate>
+      <input type="text" inputmode="url" autocomplete="url" placeholder="example.com" aria-label="Site address" required>
+      <button class="btn" type="submit">Check &amp; generate</button>
+    </form>
+    <p class="form-error" aria-live="polite"></p>
+  </section>
+
+  <div id="check" aria-live="polite"></div>
+  <div id="gen" aria-live="polite"></div>
+
+  <section class="card" data-no-tilt>
+    <p class="eyebrow">How llms.txt is laid out</p>
+    <div class="grid-2">
+      <div>
+        <p>The <a href="https://llmstxt.org/" rel="noopener" target="_blank">llms.txt proposal</a> asks for, in order:</p>
+        <ol class="muted" style="padding-left: 20px; margin: 0">
+          <li>A <code># Title</code> with your site or brand name (the only required part).</li>
+          <li>A <code>&gt; summary</code> blockquote saying what you do.</li>
+          <li>Optional notes in plain paragraphs.</li>
+          <li><code>## Sections</code> listing key pages as <code>- [Name](url): note</code>.</li>
+          <li>An <code>## Optional</code> section for pages that can be skipped.</li>
+        </ol>
+      </div>
+      <div>
+        <p><strong>Does it help?</strong> No major AI company has said it reads llms.txt for search yet, and Google has said it doesn’t use it for Search. It’s still a cheap, low-risk file: coding assistants and AI agents already use it, and it gives you a clean summary of your site in one place.</p>
+        <p class="muted">Upload the finished file to the root of your site so it loads at <code>yoursite.com/llms.txt</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span data-year></span> Misher Webmaster</p>
+  </footer>
+</main>
+
+<script src="/app.js?v=8"></script>
+<script src="/tools/tools.js"></script>
+<script>
+(function () {
+  var esc = MT.esc, checkEl = document.getElementById('check'), genEl = document.getElementById('gen');
+
+  function renderCheck(d) {
+    var l = d.llms, c = l.check, items = [];
+    var row = function (st, t, p) { items.push('<li class="check ' + st + '"><span class="mark">' + ({ pass: '✓', warn: '!', fail: '✕', info: 'i' })[st] + '</span><div><strong>' + t + '</strong>' + (p ? '<p>' + p + '</p>' : '') + '</div><span></span></li>'); };
+    if (!l.found) {
+      row('fail', 'No llms.txt on ' + esc(MT.host(d.finalUrl)), '<code>' + esc(l.url) + '</code> returned ' + (l.status || 'no answer') + '. Build one below.');
+    } else {
+      row('pass', 'llms.txt found', '<code>' + esc(l.url) + '</code> · ' + (l.bytes / 1024).toFixed(1) + ' KB · ' + c.lines + ' lines');
+      row(/text\/(plain|markdown)/i.test(l.contentType || '') ? 'pass' : 'warn', 'Served as ' + esc(l.contentType || 'unknown type'), /text\/(plain|markdown)/i.test(l.contentType || '') ? '' : 'It should be served as text/plain or text/markdown.');
+      row(c.h1 ? 'pass' : 'fail', c.h1 ? 'Starts with a title: “' + esc(c.title) + '”' : 'Doesn’t start with a # title', c.h1 ? '' : 'The first line should be <code># Your brand name</code>. It’s the only required part.');
+      row(c.summary ? 'pass' : 'warn', c.summary ? 'Has a summary' : 'No > summary line', c.summary ? '' : 'Add a one-line blockquote such as <code>&gt; We help small businesses…</code> under the title.');
+      row(c.sections.length ? 'pass' : 'warn', c.sections.length + ' section' + (c.sections.length === 1 ? '' : 's'), c.sections.length ? c.sections.map(esc).join(' · ') : 'Group your links under ## headings.');
+      row(c.links ? 'pass' : 'warn', c.links + ' linked pages', c.links ? '' : 'List your key pages as markdown links.');
+      row(l.full.found ? 'pass' : 'info', l.full.found ? 'llms-full.txt also found' : 'No llms-full.txt', l.full.found ? '' : 'Optional: a single file with your full content in markdown.');
+    }
+    checkEl.innerHTML = '<section class="card" data-no-tilt><p class="eyebrow">Your current llms.txt</p><ul class="checks">' + items.join('') + '</ul>' +
+      (l.found ? '<p class="eyebrow" style="margin:22px 0 10px">Contents</p><pre class="code">' + esc(l.text) + '</pre>' : '') + '</section>';
+  }
+
+  // ---------- generator ----------
+  var state = null;
+  function cleanTitle(t, site) {
+    if (!t) return '';
+    var parts = t.split(/\s+[|—–·-]\s+/);
+    if (parts.length > 1) {
+      var lastPart = parts[parts.length - 1].toLowerCase();
+      if (site && (site.toLowerCase().indexOf(lastPart) > -1 || lastPart.indexOf(site.toLowerCase()) > -1)) parts.pop();
+      else if (parts[parts.length - 1].length < 30) parts.pop();
+    }
+    return parts.join(' — ').trim();
+  }
+  function sectionName(u) {
+    var seg = new URL(u).pathname.split('/').filter(Boolean);
+    if (seg.length <= 1) return 'Main pages';
+    return seg[0].replace(/[-_]+/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+  }
+  function build() {
+    var lines = ['# ' + (state.name || 'Your site'), ''];
+    if (state.summary) lines.push('> ' + state.summary.replace(/\s+/g, ' '), '');
+    if (state.notes) lines.push(state.notes.trim(), '');
+    var groups = {}, order = [];
+    state.pages.forEach(function (p) {
+      if (!p.on) return;
+      if (!groups[p.section]) { groups[p.section] = []; order.push(p.section); }
+      groups[p.section].push(p);
+    });
+    order.forEach(function (s) {
+      lines.push('## ' + s, '');
+      groups[s].forEach(function (p) { lines.push('- [' + (p.title || p.url) + '](' + p.url + ')' + (p.desc ? ': ' + p.desc.replace(/\s+/g, ' ') : '')); });
+      lines.push('');
+    });
+    return lines.join('\n').replace(/\n+$/, '\n');
+  }
+  function renderGen(d) {
+    var site = (d.site.title || MT.host(d.finalUrl)).split(/\s+[|—–-]\s+/)[0];
+    state = {
+      name: site, summary: d.site.description || '', notes: '',
+      pages: d.pages.map(function (p) {
+        var sec = sectionName(p.url);
+        return { url: p.url, title: cleanTitle(p.title, site) || p.url, desc: p.description || '', section: sec, on: true };
+      })
+    };
+    // Keep it focused: if a section is huge, keep the first 12 switched on.
+    var counts = {};
+    state.pages.forEach(function (p) { counts[p.section] = (counts[p.section] || 0) + 1; if (counts[p.section] > 12) p.on = false; });
+
+    var list = state.pages.map(function (p, i) {
+      return '<label style="flex-direction:row;align-items:flex-start;gap:10px;font-weight:500"><input type="checkbox" data-i="' + i + '"' + (p.on ? ' checked' : '') + ' style="margin-top:4px;width:auto;padding:0"><span><strong style="font-weight:700">' + esc(p.title) + '</strong> <span class="use-tag">' + esc(p.section) + '</span><br><span class="muted" style="font-size:13px">' + esc(p.url) + '</span></span></label>';
+    }).join('');
+
+    genEl.innerHTML = '<section class="card" data-no-tilt><p class="eyebrow">Build your llms.txt</p>' +
+      '<p class="muted" style="margin-top:-6px">We read ' + d.pages.length + ' of ' + d.pagesTotal + ' pages from ' + (d.sitemap && d.sitemap.found ? 'your sitemap' : 'your homepage links') + '. Untick anything that isn’t useful to an AI reader, then copy or download the file.</p>' +
+      '<div class="grid-2" style="margin-top:18px"><div style="display:flex;flex-direction:column;gap:14px">' +
+        '<label>Site or brand name<input id="g-name" value="' + esc(state.name) + '"></label>' +
+        '<label>One-line summary <span class="hint">What you do and who for</span><textarea id="g-sum" style="min-height:80px">' + esc(state.summary) + '</textarea></label>' +
+        '<label>Notes for AI readers <span class="hint">Optional: services, locations, how to cite you</span><textarea id="g-notes" style="min-height:80px" placeholder="We serve clients in Pakistan, the UK and the US…"></textarea></label>' +
+        '<div><p class="eyebrow" style="margin:6px 0 10px">Pages (' + state.pages.length + ')</p><div class="rows" id="g-pages" style="max-height:420px;overflow:auto;padding-right:6px">' + list + '</div></div>' +
+      '</div><div><div class="copy-row"><p class="eyebrow" style="margin:0">llms.txt</p><div class="btn-row"><button class="chip copy" type="button" id="g-copy">Copy</button><button class="chip copy" type="button" id="g-dl">Download</button></div></div>' +
+        '<textarea class="code" id="g-out" spellcheck="false" aria-label="Generated llms.txt"></textarea><p class="muted" style="font-size:13px;margin-top:8px">You can edit the file directly. Changing the fields on the left rebuilds it.</p></div></div></section>' +
+      '<section class="card cta-card" data-no-tilt><h2>llms.txt is the easy part</h2><p style="color:#E9D6E2">See whether AI bots can actually reach and read your pages.</p><div class="btn-row"><a class="btn" href="/tools/ai-readiness-checker/?url=' + encodeURIComponent(d.finalUrl) + '">Check AI readiness</a><a class="btn ghost" href="/seo-services/strategy-research/seo-audit/">Book an audit</a></div></section>';
+
+    var outTa = document.getElementById('g-out');
+    var refresh = function () { outTa.value = build(); };
+    document.getElementById('g-name').addEventListener('input', function (e) { state.name = e.target.value; refresh(); });
+    document.getElementById('g-sum').addEventListener('input', function (e) { state.summary = e.target.value; refresh(); });
+    document.getElementById('g-notes').addEventListener('input', function (e) { state.notes = e.target.value; refresh(); });
+    document.getElementById('g-pages').addEventListener('change', function (e) { var i = e.target.dataset.i; if (i != null) { state.pages[i].on = e.target.checked; refresh(); } });
+    document.getElementById('g-copy').addEventListener('click', function (e) { MT.copy(outTa.value, e.currentTarget); });
+    document.getElementById('g-dl').addEventListener('click', function () { MT.download('llms.txt', outTa.value, 'text/plain'); });
+    refresh();
+  }
+
+  MT.urlForm(document.getElementById('f'), function (url, fail) {
+    MT.loading(checkEl, 'Looking for an existing llms.txt…');
+    genEl.innerHTML = '';
+    var gen = MT.scan(url, ['pages']);
+    MT.scan(url, ['llms']).then(function (d) {
+      renderCheck(d);
+      MT.loading(genEl, 'Reading your sitemap and page titles to draft a new file…');
+      return gen.then(renderGen);
+    }).catch(function (e) { checkEl.innerHTML = ''; genEl.innerHTML = ''; fail(e.message); });
+  });
+})();
+</script>
+</body>
+</html>

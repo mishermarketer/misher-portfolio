@@ -157,7 +157,7 @@ def page(slug, *, title, desc, eyebrow, h1, intro, facts, tags, cover, cover_alt
   </footer>
 </main>
 
-<script src="app.js?v=7"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>
 ''')

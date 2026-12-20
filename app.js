@@ -86,9 +86,10 @@
       (current ? ' aria-current="page"' : "") + ">" + iconSVG(n[0]) + "</a>"
     );
   }).join("");
-  // Spider mark at the start of the nav: a teaser for something not built yet, so it links nowhere
+  // Spider mark at the start of the nav: the free SEO tools
   nav.insertAdjacentHTML("afterbegin",
-    '<a class="nav-brand" tabindex="0" role="link" aria-disabled="true" data-label="Coming soon" aria-label="Spider, coming soon">' +
+    '<a class="nav-brand" href="/tools/" data-label="Free tools" aria-label="Free SEO tools"' +
+    (page === "tools" ? ' aria-current="page"' : "") + '>' +
     '<img src="/assets/logo-spider.svg" alt="" width="32" height="32"></a>');
   if (!nav.parentNode) document.body.insertBefore(nav, document.body.firstChild);
 

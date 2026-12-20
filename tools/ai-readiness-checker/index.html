@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W7FC65R2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google tag -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zuqv2eaqau");
+</script>
+<!-- End Microsoft Clarity -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Readiness Checker: Is Your Site Ready for AI Search? — Misher Webmaster</title>
+<meta name="description" content="Free AI readiness checker. Score any page out of 100 on what ChatGPT, Perplexity, Claude and Google AI Overviews need: crawler access, readable content, schema and llms.txt.">
+<link rel="canonical" href="https://www.misherwebmaster.com/tools/ai-readiness-checker/">
+<link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
+<meta property="og:title" content="AI Readiness Checker — Misher Webmaster">
+<meta property="og:description" content="Score any page out of 100 on what AI search engines need to find, read and cite it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"AI Readiness Checker","url":"https://www.misherwebmaster.com/tools/ai-readiness-checker/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
+</head>
+<body data-page="tools">
+<nav class="nav" aria-label="Main" data-static><a href="/tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+
+<main class="wrap wide">
+  <header class="card title" data-no-tilt>
+    <div class="tool-head">
+      <div>
+        <p class="eyebrow" style="margin-bottom: 10px"><a href="/tools/" style="color: inherit">Free SEO tools</a> · <span class="free-badge">Free</span></p>
+        <h1>AI Readiness Checker</h1>
+        <p class="tool-lede muted">Is your page ready to be found, read and cited by ChatGPT, Perplexity, Claude and Google’s AI Overviews? Get a score out of 100 and a list of fixes.</p>
+      </div>
+      <span class="ico lg" data-icon="target"></span>
+    </div>
+  </header>
+
+  <section class="card" data-no-tilt>
+    <form class="url-form" id="f" novalidate>
+      <input type="text" inputmode="url" autocomplete="url" placeholder="example.com/your-page" aria-label="Page address" required>
+      <button class="btn" type="submit">Check my page</button>
+    </form>
+    <p class="form-error" aria-live="polite"></p>
+  </section>
+
+  <div id="out" aria-live="polite"></div>
+
+  <section class="card" data-no-tilt id="about">
+    <p class="eyebrow">What the score checks</p>
+    <div class="grid-2">
+      <div>
+        <p><strong>AI crawler access (30).</strong> Whether the bots behind ChatGPT search, Claude, Perplexity, Google and Bing may crawl the page under your robots.txt, and whether your server or firewall turns them away.</p>
+        <p><strong>Content AI can read (20).</strong> AI crawlers mostly don’t run JavaScript. We check how much text is in the raw HTML.</p>
+        <p><strong>Indexability (15).</strong> Status code, noindex and canonical.</p>
+      </div>
+      <div>
+        <p><strong>Structured data (15).</strong> JSON-LD that tells machines who you are and what the page is.</p>
+        <p><strong>Clear page signals (10).</strong> Title, description, one H1, headings and language.</p>
+        <p><strong>AI discovery files (10).</strong> An llms.txt file and an XML sitemap.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span data-year></span> Misher Webmaster</p>
+  </footer>
+</main>
+
+<script src="/app.js?v=8"></script>
+<script src="/tools/tools.js"></script>
+<script>
+(function () {
+  var esc = MT.esc, out = document.getElementById('out');
+  var SEARCH_BOTS = ['OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'PerplexityBot', 'Googlebot', 'Bingbot'];
+  var CATS = [
+    { id: 'access', name: 'AI crawler access', max: 30 },
+    { id: 'content', name: 'Content AI can read', max: 20 },
+    { id: 'index', name: 'Indexability', max: 15 },
+    { id: 'schema', name: 'Structured data', max: 15 },
+    { id: 'signals', name: 'Clear page signals', max: 10 },
+    { id: 'files', name: 'AI discovery files', max: 10 }
+  ];
+
+  function score(d) {
+    var c = [], p = d.page || {};
+    var add = function (cat, got, max, title, detail) {
+      var status = max === 0 ? 'info' : got >= max ? 'pass' : got > 0 ? 'warn' : 'fail';
+      c.push({ cat: cat, got: got, max: max, status: status, title: title, detail: detail });
+    };
+
+    // Access
+    var bots = d.bots || [];
+    var search = bots.filter(function (b) { return SEARCH_BOTS.indexOf(b.token) > -1; });
+    var blocked = search.filter(function (b) { return !b.robots.page.allowed; });
+    add('access', Math.round(20 * (search.length - blocked.length) / search.length), 20,
+      blocked.length ? blocked.length + ' AI search bot' + (blocked.length > 1 ? 's are' : ' is') + ' blocked in robots.txt' : 'robots.txt lets AI search bots in',
+      blocked.length ? 'Blocked: ' + blocked.map(function (b) { return '<code>' + esc(b.token) + '</code> (' + esc(b.robots.page.rule || '') + ')'; }).join(', ') + '. These bots decide whether you appear in ChatGPT search, Claude, Perplexity, Google and Bing answers.'
+        : (d.robots && d.robots.found ? 'Checked ' + search.length + ' bots that power AI answers and search.' : 'No robots.txt found, so every bot is allowed by default.'));
+    var firewall = search.filter(function (b) { return b.serverStatus && (b.serverStatus === 403 || b.serverStatus === 429 || b.serverStatus >= 500) && b.serverStatus !== d.browserStatus; });
+    add('access', Math.round(10 * (search.length - firewall.length) / search.length), 10,
+      firewall.length ? 'Your server turns away ' + firewall.length + ' AI bot' + (firewall.length > 1 ? 's' : '') : 'Your server answers AI bots normally',
+      firewall.length ? firewall.map(function (b) { return '<code>' + esc(b.token) + '</code> got ' + b.serverStatus; }).join(', ') + ' while a normal browser got ' + d.browserStatus + '. This is usually a firewall or bot-protection setting (Cloudflare, Wordfence and similar), and robots.txt can’t fix it.'
+        : 'We visited the page as each AI bot and got the same answer a browser gets.');
+    var training = bots.filter(function (b) { return b.use === 'training'; });
+    var trainBlocked = training.filter(function (b) { return !b.robots.page.allowed; }).length;
+    add('access', 0, 0, trainBlocked + ' of ' + training.length + ' AI training bots are blocked',
+      'This is a business choice, not a score. Blocking training bots (GPTBot, ClaudeBot, Google-Extended…) keeps your content out of future models but doesn’t remove you from AI search answers.');
+
+    // Content
+    var w = p.words || 0;
+    add('content', w >= 300 ? 10 : w >= 100 ? 5 : 0, 10,
+      w >= 300 ? w.toLocaleString() + ' words of text in the HTML' : 'Only ' + w + ' words of text in the HTML',
+      w >= 300 ? 'AI crawlers can read your content without running JavaScript.' : 'AI crawlers read the raw HTML and most don’t run JavaScript. If your content loads with JavaScript, they see a near-empty page. Server-side rendering or prerendering fixes this.');
+    add('content', p.appShell && w < 150 ? 0 : 5, 5,
+      p.appShell && w < 150 ? 'Looks like a JavaScript app shell' : 'Content is in the page, not built by JavaScript',
+      p.appShell && w < 150 ? 'The page ships an empty app container (like <code>&lt;div id="root"&gt;</code>) and fills it with JavaScript.' : 'The main text arrives with the HTML.');
+    var tr = p.textRatio || 0;
+    add('content', tr >= 10 ? 5 : tr >= 5 ? 3 : 0, 5, 'Text is ' + tr + '% of the HTML',
+      tr >= 10 ? 'A healthy amount of readable text compared with code.' : 'Most of the page is code. Heavy inline scripts and styles make the useful text harder to find.');
+
+    // Index
+    add('index', d.status === 200 ? 5 : 0, 5, 'Page returns ' + d.status, d.status === 200 ? (d.redirects.length ? 'After ' + d.redirects.length + ' redirect' + (d.redirects.length > 1 ? 's' : '') + '.' : 'No redirects.') : 'AI crawlers and search engines need a 200 response to use the page.');
+    var noindex = /noindex/i.test((p.robotsMeta || '') + ' ' + (d.xRobotsTag || ''));
+    add('index', noindex ? 0 : 7, 7, noindex ? 'The page is set to noindex' : 'The page can be indexed',
+      noindex ? 'Found <code>' + esc(p.robotsMeta || d.xRobotsTag) + '</code>. Search engines drop noindex pages, so AI Overviews and Bing-powered answers won’t use them.' : 'No noindex in the meta robots tag or X-Robots-Tag header.');
+    var canon = p.canonical, selfCanon = false;
+    try { selfCanon = canon && new URL(canon, d.finalUrl).href.replace(/\/$/, '') === d.finalUrl.replace(/\/$/, ''); } catch (e) {}
+    add('index', canon ? (selfCanon ? 3 : 2) : 0, 3, canon ? (selfCanon ? 'Canonical points to this page' : 'Canonical points to another URL') : 'No canonical tag',
+      canon ? '<code>' + esc(canon) + '</code>' + (selfCanon ? '' : '. Fine if intended, but this page won’t be the one that gets cited.') : 'A canonical tag tells engines which URL is the main version.');
+
+    // Schema
+    var types = p.schemaTypes || [];
+    add('schema', p.jsonldBlocks ? 7 : p.microdata ? 4 : 0, 7, p.jsonldBlocks ? p.jsonldBlocks + ' JSON-LD block' + (p.jsonldBlocks > 1 ? 's' : '') + ' found' : 'No JSON-LD structured data',
+      p.jsonldBlocks ? 'Types: ' + (types.length ? types.map(function (t) { return '<code>' + esc(t) + '</code>'; }).join(' ') : 'none named') + (p.jsonldErrors ? '. ' + p.jsonldErrors + ' block(s) have broken JSON.' : '') : 'Structured data helps AI systems tell who you are and what the page is about. <a href="/tools/schema-generator/">Make some with the schema generator</a>.');
+    var entity = types.some(function (t) { return /^(Organization|LocalBusiness|Person|WebSite|Corporation|ProfessionalService|.*Store|Restaurant)$/i.test(t); });
+    add('schema', entity ? 4 : 0, 4, entity ? 'Says who is behind the site' : 'No Organization, Person or WebSite schema', entity ? 'Entity schema helps engines connect your site to your brand.' : 'Add Organization (or Person) schema so AI can tie the page to a known entity.');
+    var content = types.some(function (t) { return /^(Article|BlogPosting|NewsArticle|FAQPage|Product|HowTo|Service|BreadcrumbList|Recipe|Event|Course|SoftwareApplication|WebApplication|VideoObject|Review|QAPage)$/i.test(t); });
+    add('schema', content ? 4 : 0, 4, content ? 'Describes what the page is' : 'No schema for the page’s content', content ? 'Content schema (Article, FAQPage, Product…) found.' : 'Add Article, FAQPage, Product or Service schema to say what this page offers.');
+
+    // Signals
+    var tl = (p.title || '').length;
+    add('signals', tl >= 15 && tl <= 65 ? 3 : tl ? 1 : 0, 3, p.title ? 'Title: ' + tl + ' characters' : 'No title tag', p.title ? '“' + esc(p.title) + '”' : 'Every page needs a title.');
+    var dl = (p.description || '').length;
+    add('signals', dl >= 70 && dl <= 170 ? 3 : dl ? 1 : 0, 3, p.description ? 'Meta description: ' + dl + ' characters' : 'No meta description', p.description ? '“' + esc(p.description) + '”' : 'A clear summary gives AI and search engines a ready-made description.');
+    var h1 = (p.h1s || []).length;
+    add('signals', h1 === 1 ? 2 : h1 ? 1 : 0, 2, h1 === 1 ? 'One H1 heading' : h1 ? h1 + ' H1 headings' : 'No H1 heading', h1 ? (p.h1s || []).slice(0, 3).map(function (h) { return '“' + esc(h) + '”'; }).join(', ') : 'An H1 names the page’s main topic.');
+    add('signals', (p.h2Count || 0) >= 2 ? 1 : 0, 1, (p.h2Count || 0) + ' H2 subheadings', 'Clear sections make it easier for AI to lift a passage as an answer.');
+    add('signals', p.lang ? 1 : 0, 1, p.lang ? 'Language set to “' + esc(p.lang) + '”' : 'No language set', p.lang ? 'Set on the html tag.' : 'Add <code>lang="en"</code> (or your language) to the html tag.');
+
+    // Files
+    var l = d.llms || {};
+    var good = l.check && l.check.h1 && l.check.links > 0;
+    add('files', l.found ? (good ? 7 : 5) : 0, 7, l.found ? 'llms.txt found' + (good ? '' : ', but it needs work') : 'No llms.txt file',
+      l.found ? (good ? 'It has a title and ' + l.check.links + ' links.' : 'It should start with a # title and list your key pages as links.') + ' <a href="/tools/llms-txt-generator/?url=' + encodeURIComponent(d.finalUrl) + '">Check it in detail</a>.' : 'llms.txt is a short markdown guide to your site for AI tools. <a href="/tools/llms-txt-generator/?url=' + encodeURIComponent(d.finalUrl) + '">Generate one free</a>.');
+    var s = d.sitemap || {};
+    add('files', s.found ? 3 : 0, 3, s.found ? 'XML sitemap found (' + s.count + ' URLs)' : 'No XML sitemap found', s.found ? '<code>' + esc(s.url) + '</code>' : 'A sitemap helps Bing (which feeds ChatGPT search and Copilot) and Google find every page.');
+
+    var total = c.reduce(function (a, x) { return a + x.got; }, 0);
+    return { checks: c, total: total };
+  }
+
+  function ring(total) {
+    var r = 78, circ = 2 * Math.PI * r, off = circ * (1 - total / 100);
+    var col = total >= 85 ? '#7FD8A4' : total >= 70 ? '#F2C766' : total >= 50 ? '#FF8552' : '#FF7A6B';
+    return '<div class="ring"><svg viewBox="0 0 180 180"><circle cx="90" cy="90" r="' + r + '" fill="none" stroke="#252128" stroke-width="14"/><circle cx="90" cy="90" r="' + r + '" fill="none" stroke="' + col + '" stroke-width="14" stroke-linecap="round" stroke-dasharray="' + circ + '" stroke-dashoffset="' + off + '"/></svg><div class="val"><div><b>' + total + '</b><span>out of 100</span></div></div></div>';
+  }
+
+  function blocked(d) {
+    var s = score(d);
+    var row = function (x) {
+      return '<li class="check ' + x.status + '"><span class="mark">' + ({ pass: '✓', warn: '!', fail: '✕', info: 'i' })[x.status] + '</span><div><strong>' + esc(x.title) + '</strong><p>' + x.detail + '</p></div><span></span></li>';
+    };
+    out.innerHTML = '<section class="card" data-no-tilt><p class="eyebrow">' + esc(MT.host(d.finalUrl)) + '</p><p class="grade">We couldn’t read this page</p>' +
+      '<p class="muted">The site answered our checker with a <strong>' + d.status + '</strong> instead of the page. That usually means bot protection (Cloudflare, Akamai, DataDome and similar) is turning automated visitors away, so we can’t score the content, schema or headings.</p>' +
+      '<p class="muted">If this is your site, AI crawlers may be getting the same block. Here’s what we could still check:</p>' +
+      '<ul class="checks">' + s.checks.filter(function (x) { return x.cat === 'access' || x.cat === 'files'; }).map(row).join('') + '</ul></section>' +
+      '<section class="card cta-card" data-no-tilt><h2>Blocked by your own firewall?</h2><p style="color:#E9D6E2">See exactly which AI bots get through, bot by bot.</p><div class="btn-row"><a class="btn" href="/tools/ai-crawler-checker/?url=' + encodeURIComponent(d.finalUrl) + '">Check every AI bot</a><a class="btn ghost" href="/seo-services/strategy-research/seo-audit/">Book an audit</a></div></section>';
+  }
+
+  function render(d) {
+    if (d.status >= 400 || !d.page) return blocked(d);
+    var s = score(d), t = s.total;
+    var grade = t >= 85 ? 'AI-ready' : t >= 70 ? 'Nearly there' : t >= 50 ? 'Needs work' : 'Hard for AI to use';
+    var line = t >= 85 ? 'AI search engines can find, read and understand this page. Keep it that way as the site changes.'
+      : t >= 70 ? 'A few fixes would make this page much easier for AI tools to cite.'
+      : t >= 50 ? 'AI tools can reach this page, but several gaps make it less likely to be cited.'
+      : 'Important problems are keeping AI search engines from using this page.';
+    var bars = CATS.map(function (cat) {
+      var got = s.checks.filter(function (x) { return x.cat === cat.id; }).reduce(function (a, x) { return a + x.got; }, 0);
+      return '<div class="cat-bar"><span>' + cat.name + '</span><div class="track"><div class="fill" style="width:' + (got / cat.max * 100) + '%"></div></div><em>' + got + '/' + cat.max + '</em></div>';
+    }).join('');
+    var fixes = s.checks.filter(function (x) { return x.max && x.got < x.max; }).sort(function (a, b) { return (b.max - b.got) - (a.max - a.got); });
+    var row = function (x) {
+      return '<li class="check ' + x.status + '"><span class="mark">' + ({ pass: '✓', warn: '!', fail: '✕', info: 'i' })[x.status] + '</span><div><strong>' + esc(x.title) + '</strong><p>' + x.detail + '</p></div><span class="pts">' + (x.max ? x.got + '/' + x.max : '') + '</span></li>';
+    };
+    var groups = CATS.map(function (cat) {
+      return '<p class="eyebrow" style="margin: 22px 0 10px">' + cat.name + '</p><ul class="checks">' + s.checks.filter(function (x) { return x.cat === cat.id; }).map(row).join('') + '</ul>';
+    }).join('');
+
+    out.innerHTML =
+      '<section class="card" data-no-tilt><div class="score-wrap">' + ring(t) + '<div><p class="eyebrow" style="margin-bottom:8px">' + esc(MT.host(d.finalUrl)) + '</p><p class="grade">' + grade + '</p><p class="muted">' + line + '</p><div class="cat-bars">' + bars + '</div></div></div></section>' +
+      (fixes.length ? '<section class="card" data-no-tilt><p class="eyebrow">Fix these first</p><ul class="checks">' + fixes.slice(0, 3).map(row).join('') + '</ul></section>' : '') +
+      '<section class="card cta-card" data-no-tilt><h2>Want these fixed for you?</h2><p class="muted" style="color:#E9D6E2">I’ll audit the whole site for AI search, not just this page, and hand you a prioritised plan.</p><div class="btn-row"><a class="btn" href="/seo-services/strategy-research/seo-audit/">Book an SEO audit</a><a class="btn ghost" href="/tools/ai-crawler-checker/?url=' + encodeURIComponent(d.finalUrl) + '">See every AI bot</a></div></section>' +
+      '<section class="card" data-no-tilt><p class="eyebrow" style="margin-bottom:0">Every check</p>' + groups + '<p class="muted" style="margin-top:18px;font-size:13px">Checked ' + esc(d.finalUrl) + ' on ' + new Date(d.checkedAt).toLocaleString() + '.</p></section>';
+  }
+
+  MT.urlForm(document.getElementById('f'), function (url, fail) {
+    MT.loading(out, 'Visiting the page as 16 different AI and search bots…');
+    MT.scan(url).then(render).catch(function (e) { out.innerHTML = ''; fail(e.message); });
+  });
+})();
+</script>
+</body>
+</html>

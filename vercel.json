@@ -298,6 +298,11 @@
       "permanent": true
     },
     {
+      "source": "/tools.html",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
       "source": "/what-are-backlinks.html",
       "destination": "/resources/what-are-backlinks/",
       "permanent": true
