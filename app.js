@@ -88,7 +88,7 @@
   }).join("");
   // Spider mark at the start of the nav: the free SEO tools
   nav.insertAdjacentHTML("afterbegin",
-    '<a class="nav-brand" href="/tools/" data-label="Free tools" aria-label="Free SEO tools"' +
+    '<a class="nav-brand" href="/seo-tools/" data-label="Free SEO tools" aria-label="Free SEO tools"' +
     (page === "tools" ? ' aria-current="page"' : "") + '>' +
     '<img src="/assets/logo-spider.svg" alt="" width="32" height="32"></a>');
   if (!nav.parentNode) document.body.insertBefore(nav, document.body.firstChild);

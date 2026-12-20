@@ -22,7 +22,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Crawler Checker: Can GPTBot, ClaudeBot &amp; PerplexityBot Reach Your Site? — Misher Webmaster</title>
 <meta name="description" content="Free AI crawler checker. See whether GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and 13 more bots can crawl your site, in robots.txt and at your firewall.">
-<link rel="canonical" href="https://www.misherwebmaster.com/tools/ai-crawler-checker/">
+<link rel="canonical" href="https://www.misherwebmaster.com/seo-tools/ai-crawler-checker/">
 <link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
 <meta property="og:title" content="AI Crawler Checker — Misher Webmaster">
 <meta property="og:description" content="See which AI bots can crawl your site, in robots.txt and at your firewall.">
@@ -31,17 +31,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/styles.css">
-<link rel="stylesheet" href="/tools/tools.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"AI Crawler Checker","url":"https://www.misherwebmaster.com/tools/ai-crawler-checker/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
+<link rel="stylesheet" href="/seo-tools/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"AI Crawler Checker","url":"https://www.misherwebmaster.com/seo-tools/ai-crawler-checker/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
 </head>
 <body data-page="tools">
-<nav class="nav" aria-label="Main" data-static><a href="/tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+<nav class="nav" aria-label="Main" data-static><a href="/seo-tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
 
 <main class="wrap wide">
   <header class="card title" data-no-tilt>
     <div class="tool-head">
       <div>
-        <p class="eyebrow" style="margin-bottom: 10px"><a href="/tools/" style="color: inherit">Free SEO tools</a> · <span class="free-badge">Free</span></p>
+        <p class="eyebrow" style="margin-bottom: 10px"><a href="/seo-tools/" style="color: inherit">Free SEO tools</a> · <span class="free-badge">Free</span></p>
         <h1>AI Crawler Checker</h1>
         <p class="tool-lede muted">See which AI bots can crawl your site. We read your robots.txt the way Google does, then visit the page as each bot to catch firewalls that block them silently.</p>
       </div>
@@ -72,8 +72,8 @@
   </footer>
 </main>
 
-<script src="/app.js?v=8"></script>
-<script src="/tools/tools.js?v=2"></script>
+<script src="/app.js?v=9"></script>
+<script src="/seo-tools/tools.js?v=2"></script>
 <script>
 (function () {
   var esc = MT.esc, out = document.getElementById('out'), last = null;
@@ -133,7 +133,7 @@
         (rb.found ? '<pre class="code">' + esc(rb.text) + '</pre>' : '<p class="muted">No robots.txt at <code>' + esc(rb.url) + '</code> (status ' + rb.status + '). Without one, every bot may crawl everything.</p>') + '</section>' +
       '<section class="card" data-no-tilt><div class="copy-row"><p class="eyebrow" style="margin:0">Starter rules</p><div class="seg" role="group" aria-label="Rule preset"><button type="button" data-k="search" aria-pressed="true">AI search only</button><button type="button" data-k="open" aria-pressed="false">Allow all</button><button type="button" data-k="block" aria-pressed="false">Block AI</button></div></div>' +
         '<p class="muted">Add these lines to your robots.txt. Keep any rules you already have for other bots.</p><pre class="code" id="snip"></pre><div class="btn-row" style="margin-top:12px"><button class="btn ghost" type="button" id="cp">Copy rules</button></div></section>' +
-      '<section class="card cta-card" data-no-tilt><h2>Get the full AI-readiness picture</h2><p style="color:#E9D6E2">Bot access is one part. Score this page on content, schema and llms.txt too.</p><div class="btn-row"><a class="btn" href="/tools/ai-readiness-checker/?url=' + encodeURIComponent(d.finalUrl) + '">Check AI readiness</a><a class="btn ghost" href="/seo-services/strategy-research/seo-audit/">Book an audit</a></div></section>';
+      '<section class="card cta-card" data-no-tilt><h2>Get the full AI-readiness picture</h2><p style="color:#E9D6E2">Bot access is one part. Score this page on content, schema and llms.txt too.</p><div class="btn-row"><a class="btn" href="/seo-tools/ai-readiness-checker/?url=' + encodeURIComponent(d.finalUrl) + '">Check AI readiness</a><a class="btn ghost" href="/seo-services/strategy-research/seo-audit/">Book an audit</a></div></section>';
 
     var snip = document.getElementById('snip');
     var set = function (k) {

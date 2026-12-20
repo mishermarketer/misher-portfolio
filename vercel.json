@@ -288,6 +288,11 @@
       "permanent": true
     },
     {
+      "source": "/seo-tools.html",
+      "destination": "/seo-tools/",
+      "permanent": true
+    },
+    {
       "source": "/seo-zombie.html",
       "destination": "/resources/seo-zombie/",
       "permanent": true
@@ -295,11 +300,6 @@
     {
       "source": "/technical-seo-vs-on-page-seo.html",
       "destination": "/resources/technical-seo-vs-on-page-seo/",
-      "permanent": true
-    },
-    {
-      "source": "/tools.html",
-      "destination": "/tools/",
       "permanent": true
     },
     {
@@ -345,6 +345,36 @@
     {
       "source": "/resources/seo-is-dead/",
       "destination": "/resources/seo-zombie/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/",
+      "destination": "/seo-tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/ai-readiness-checker/",
+      "destination": "/seo-tools/ai-readiness-checker/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/ai-crawler-checker/",
+      "destination": "/seo-tools/ai-crawler-checker/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/llms-txt-generator/",
+      "destination": "/seo-tools/llms-txt-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/schema-generator/",
+      "destination": "/seo-tools/schema-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/serp-preview/",
+      "destination": "/seo-tools/serp-preview/",
       "permanent": true
     },
     {

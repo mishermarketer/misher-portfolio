@@ -22,7 +22,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Readiness Checker: Is Your Site Ready for AI Search? — Misher Webmaster</title>
 <meta name="description" content="Free AI readiness checker. Score any page out of 100 on what ChatGPT, Perplexity, Claude and Google AI Overviews need: crawler access, readable content, schema and llms.txt.">
-<link rel="canonical" href="https://www.misherwebmaster.com/tools/ai-readiness-checker/">
+<link rel="canonical" href="https://www.misherwebmaster.com/seo-tools/ai-readiness-checker/">
 <link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
 <meta property="og:title" content="AI Readiness Checker — Misher Webmaster">
 <meta property="og:description" content="Score any page out of 100 on what AI search engines need to find, read and cite it.">
@@ -31,17 +31,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/styles.css">
-<link rel="stylesheet" href="/tools/tools.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"AI Readiness Checker","url":"https://www.misherwebmaster.com/tools/ai-readiness-checker/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
+<link rel="stylesheet" href="/seo-tools/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"AI Readiness Checker","url":"https://www.misherwebmaster.com/seo-tools/ai-readiness-checker/","applicationCategory":"SEO tool","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Misher Webmaster","url":"https://www.misherwebmaster.com/"}}</script>
 </head>
 <body data-page="tools">
-<nav class="nav" aria-label="Main" data-static><a href="/tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+<nav class="nav" aria-label="Main" data-static><a href="/seo-tools/" aria-label="Free SEO tools" aria-current="page"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
 
 <main class="wrap wide">
   <header class="card title" data-no-tilt>
     <div class="tool-head">
       <div>
-        <p class="eyebrow" style="margin-bottom: 10px"><a href="/tools/" style="color: inherit">Free SEO tools</a> · <span class="free-badge">Free</span></p>
+        <p class="eyebrow" style="margin-bottom: 10px"><a href="/seo-tools/" style="color: inherit">Free SEO tools</a> · <span class="free-badge">Free</span></p>
         <h1>AI Readiness Checker</h1>
         <p class="tool-lede muted">Is your page ready to be found, read and cited by ChatGPT, Perplexity, Claude and Google’s AI Overviews? Get a score out of 100 and a list of fixes.</p>
       </div>
@@ -80,8 +80,8 @@
   </footer>
 </main>
 
-<script src="/app.js?v=8"></script>
-<script src="/tools/tools.js?v=2"></script>
+<script src="/app.js?v=9"></script>
+<script src="/seo-tools/tools.js?v=2"></script>
 <script>
 (function () {
   var esc = MT.esc, out = document.getElementById('out');
@@ -145,7 +145,7 @@
     // Schema
     var types = p.schemaTypes || [];
     add('schema', p.jsonldBlocks ? 7 : p.microdata ? 4 : 0, 7, p.jsonldBlocks ? p.jsonldBlocks + ' JSON-LD block' + (p.jsonldBlocks > 1 ? 's' : '') + ' found' : 'No JSON-LD structured data',
-      p.jsonldBlocks ? 'Types: ' + (types.length ? types.map(function (t) { return '<code>' + esc(t) + '</code>'; }).join(' ') : 'none named') + (p.jsonldErrors ? '. ' + p.jsonldErrors + ' block(s) have broken JSON.' : '') : 'Structured data helps AI systems tell who you are and what the page is about. <a href="/tools/schema-generator/">Make some with the schema generator</a>.');
+      p.jsonldBlocks ? 'Types: ' + (types.length ? types.map(function (t) { return '<code>' + esc(t) + '</code>'; }).join(' ') : 'none named') + (p.jsonldErrors ? '. ' + p.jsonldErrors + ' block(s) have broken JSON.' : '') : 'Structured data helps AI systems tell who you are and what the page is about. <a href="/seo-tools/schema-generator/">Make some with the schema generator</a>.');
     var entity = types.some(function (t) { return /^(Organization|LocalBusiness|Person|WebSite|Corporation|ProfessionalService|.*Store|Restaurant)$/i.test(t); });
     add('schema', entity ? 4 : 0, 4, entity ? 'Says who is behind the site' : 'No Organization, Person or WebSite schema', entity ? 'Entity schema helps engines connect your site to your brand.' : 'Add Organization (or Person) schema so AI can tie the page to a known entity.');
     var content = types.some(function (t) { return /^(Article|BlogPosting|NewsArticle|FAQPage|Product|HowTo|Service|BreadcrumbList|Recipe|Event|Course|SoftwareApplication|WebApplication|VideoObject|Review|QAPage)$/i.test(t); });
@@ -165,7 +165,7 @@
     var l = d.llms || {};
     var good = l.check && l.check.h1 && l.check.links > 0;
     add('files', l.found ? (good ? 7 : 5) : 0, 7, l.found ? 'llms.txt found' + (good ? '' : ', but it needs work') : 'No llms.txt file',
-      l.found ? (good ? 'It has a title and ' + l.check.links + ' links.' : 'It should start with a # title and list your key pages as links.') + ' <a href="/tools/llms-txt-generator/?url=' + encodeURIComponent(d.finalUrl) + '">Check it in detail</a>.' : 'llms.txt is a short markdown guide to your site for AI tools. <a href="/tools/llms-txt-generator/?url=' + encodeURIComponent(d.finalUrl) + '">Generate one free</a>.');
+      l.found ? (good ? 'It has a title and ' + l.check.links + ' links.' : 'It should start with a # title and list your key pages as links.') + ' <a href="/seo-tools/llms-txt-generator/?url=' + encodeURIComponent(d.finalUrl) + '">Check it in detail</a>.' : 'llms.txt is a short markdown guide to your site for AI tools. <a href="/seo-tools/llms-txt-generator/?url=' + encodeURIComponent(d.finalUrl) + '">Generate one free</a>.');
     var s = d.sitemap || {};
     add('files', s.found ? 3 : 0, 3, s.found ? 'XML sitemap found (' + s.count + ' URLs)' : 'No XML sitemap found', s.found ? '<code>' + esc(s.url) + '</code>' : 'A sitemap helps Bing (which feeds ChatGPT search and Copilot) and Google find every page.');
 
@@ -188,7 +188,7 @@
       '<p class="muted">The site answered our checker with a <strong>' + d.status + '</strong> instead of the page. That usually means bot protection (Cloudflare, Akamai, DataDome and similar) is turning automated visitors away, so we can’t score the content, schema or headings.</p>' +
       '<p class="muted">If this is your site, AI crawlers may be getting the same block. Here’s what we could still check:</p>' +
       '<ul class="checks">' + s.checks.filter(function (x) { return x.cat === 'access' || x.cat === 'files'; }).map(row).join('') + '</ul></section>' +
-      '<section class="card cta-card" data-no-tilt><h2>Blocked by your own firewall?</h2><p style="color:#E9D6E2">See exactly which AI bots get through, bot by bot.</p><div class="btn-row"><a class="btn" href="/tools/ai-crawler-checker/?url=' + encodeURIComponent(d.finalUrl) + '">Check every AI bot</a><a class="btn ghost" href="/seo-services/strategy-research/seo-audit/">Book an audit</a></div></section>';
+      '<section class="card cta-card" data-no-tilt><h2>Blocked by your own firewall?</h2><p style="color:#E9D6E2">See exactly which AI bots get through, bot by bot.</p><div class="btn-row"><a class="btn" href="/seo-tools/ai-crawler-checker/?url=' + encodeURIComponent(d.finalUrl) + '">Check every AI bot</a><a class="btn ghost" href="/seo-services/strategy-research/seo-audit/">Book an audit</a></div></section>';
   }
 
   function render(d) {
@@ -214,7 +214,7 @@
     out.innerHTML =
       '<section class="card" data-no-tilt><div class="score-wrap">' + ring(t) + '<div><p class="eyebrow" style="margin-bottom:8px">' + esc(MT.host(d.finalUrl)) + '</p><p class="grade">' + grade + '</p><p class="muted">' + line + '</p><div class="cat-bars">' + bars + '</div></div></div></section>' +
       (fixes.length ? '<section class="card" data-no-tilt><p class="eyebrow">Fix these first</p><ul class="checks">' + fixes.slice(0, 3).map(row).join('') + '</ul></section>' : '') +
-      '<section class="card cta-card" data-no-tilt><h2>Want these fixed for you?</h2><p class="muted" style="color:#E9D6E2">I’ll audit the whole site for AI search, not just this page, and hand you a prioritised plan.</p><div class="btn-row"><a class="btn" href="/seo-services/strategy-research/seo-audit/">Book an SEO audit</a><a class="btn ghost" href="/tools/ai-crawler-checker/?url=' + encodeURIComponent(d.finalUrl) + '">See every AI bot</a></div></section>' +
+      '<section class="card cta-card" data-no-tilt><h2>Want these fixed for you?</h2><p class="muted" style="color:#E9D6E2">I’ll audit the whole site for AI search, not just this page, and hand you a prioritised plan.</p><div class="btn-row"><a class="btn" href="/seo-services/strategy-research/seo-audit/">Book an SEO audit</a><a class="btn ghost" href="/seo-tools/ai-crawler-checker/?url=' + encodeURIComponent(d.finalUrl) + '">See every AI bot</a></div></section>' +
       '<section class="card" data-no-tilt><p class="eyebrow" style="margin-bottom:0">Every check</p>' + groups + '<p class="muted" style="margin-top:18px;font-size:13px">Checked ' + esc(d.finalUrl) + ' on ' + new Date(d.checkedAt).toLocaleString() + '.</p></section>';
   }
 

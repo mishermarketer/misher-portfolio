@@ -1,5 +1,5 @@
 // Local preview of the site with the free-tools API, the way Vercel serves it.
-//   node scripts/tools-dev-server.mjs   ->  http://localhost:4190/tools/
+//   node scripts/tools-dev-server.mjs   ->  http://localhost:4190/seo-tools/
 import http from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
