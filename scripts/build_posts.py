@@ -831,7 +831,7 @@ def write_resources(P):
       <div><h2>The Search Notes newsletter</h2><p class="muted">One practical SEO tip every other Tuesday. No spam, unsubscribe anytime.</p></div>
     </div>
     <div>
-      <form class="newsletter" data-newsletter data-to="zahidamisher1@gmail.com">
+      <form class="newsletter" data-newsletter data-to="info@misherwebmaster.com">
         <label style="flex: 1 1 220px"><span class="sr">Email address</span><input type="email" name="email" placeholder="you@email.com" autocomplete="email" required></label>
         <button class="btn" type="submit">Subscribe</button>
       </form>
@@ -1136,7 +1136,7 @@ def write_news(P):
       <div><h2>The SEO Zombie dispatch</h2><p class="muted">The search news that matters and what to do about it. No spam, unsubscribe anytime.</p></div>
     </div>
     <div>
-      <form class="newsletter" data-newsletter data-to="zahidamisher1@gmail.com">
+      <form class="newsletter" data-newsletter data-to="info@misherwebmaster.com">
         <label style="flex: 1 1 220px"><span class="sr">Email address</span><input type="email" name="email" placeholder="you@email.com" autocomplete="email" required></label>
         <button class="btn" type="submit">Subscribe</button>
       </form>
