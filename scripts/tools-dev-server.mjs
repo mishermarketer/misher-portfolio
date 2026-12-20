@@ -12,7 +12,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
 
 http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://localhost:${PORT}`);
-  if (url.pathname === '/api/site-scan') {
+  if (url.pathname === '/api/site-scan' || url.pathname === '/api/site-scan/') {
     req.query = Object.fromEntries(url.searchParams);
     return siteScan(req, res);
   }
