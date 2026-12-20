@@ -43,6 +43,8 @@ PUBLISH_DATES = {
     "hreflang-and-canonical": "2026-12-18",
     "blog-post-template": "2026-12-19", "semrush-alternatives": "2026-12-19",
     "dofollow-vs-nofollow": "2026-12-19",
+    "ahrefs-bot": "2026-12-20", "content-brief-template": "2026-12-20",
+    "content-strategy-template": "2026-12-20",
 }
 
 # Published posts, in calendar order (the first 26 of the content plan).
@@ -65,6 +67,8 @@ POSTS = [
     "content-pillars", "best-seo-tools-for-small-businesses", "hreflang-and-canonical",
     # 19 Dec 2026 batch.
     "blog-post-template", "semrush-alternatives", "dofollow-vs-nofollow",
+    # 20 Dec 2026 batch.
+    "ahrefs-bot", "content-brief-template", "content-strategy-template",
     # SEO Zombie news, newest last.
     "google-serpapi-lawsuit", "chatgpt-business-hub-auto-publish", "google-december-2026-core-update",
     "google-search-sign-in-wall", "google-january-2027-core-update",
@@ -172,6 +176,9 @@ WORK_WITH = {
     "blog-post-template": ([("copy", "SEO content writing")], "writing"),
     "semrush-alternatives": ([("adv", "an SEO tool plan")], "seo-teardowns"),
     "dofollow-vs-nofollow": ([("links", "link building"), ("bla", "backlink audits")], "seo-teardowns"),
+    "ahrefs-bot": ([("vis", "technical SEO services"), ("adv", "SEO tool advice")], "seo-teardowns"),
+    "content-brief-template": ([("copy", "SEO content writing"), ("content", "content strategy services")], "vios"),
+    "content-strategy-template": ([("content", "content strategy services")], "vios"),
     # SEO Zombie news.
     "google-serpapi-lawsuit": ([("pct", "rank and AI citation tracking")], None,
                                ["ahrefs-vs-semrush", "semrush-alternatives"]),
@@ -263,6 +270,9 @@ CONTACT_CTA = {
     "blog-post-template": "Get my blog posts written",
     "semrush-alternatives": "Find my Semrush alternative",
     "dofollow-vs-nofollow": "Get my backlinks audited",
+    "ahrefs-bot": "Get a technical SEO audit",
+    "content-brief-template": "Get content briefs written",
+    "content-strategy-template": "Get my strategy reviewed",
     # SEO Zombie news.
     "google-serpapi-lawsuit": "Set up my rank tracking",
     "chatgpt-business-hub-auto-publish": "Get cited by ChatGPT",
