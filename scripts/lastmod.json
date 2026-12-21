@@ -8,52 +8,60 @@
   "date": "2026-12-19"
  },
  "/authors/": {
-  "fp": "3264c181783c9807",
-  "date": "2026-12-20"
+  "fp": "1bfba1d8c54a397a",
+  "date": "2026-12-21"
  },
  "/contact/": {
   "fp": "390eb2861271eb57",
   "date": "2026-12-19"
  },
  "/privacy/": {
-  "fp": "48ee9a77e99c43cc",
-  "date": "2026-12-20"
+  "fp": "1a4a904b21c872b3",
+  "date": "2026-12-21"
  },
  "/resources/": {
-  "fp": "c431fd0d9350f2bc",
-  "date": "2026-12-20"
+  "fp": "7609bbea2ce5a784",
+  "date": "2026-12-21"
  },
  "/resources/page/2/": {
-  "fp": "606d8463f7ae3e24",
-  "date": "2026-12-20"
+  "fp": "85025e51af829773",
+  "date": "2026-12-21"
  },
  "/resources/page/3/": {
-  "fp": "15fb1cc7e5f5476b",
-  "date": "2026-12-20"
+  "fp": "d66b39b19a93bcca",
+  "date": "2026-12-21"
  },
  "/resources/page/4/": {
-  "fp": "c0c83fc37f4a4321",
-  "date": "2026-12-20"
+  "fp": "5e2ac1dab1d3f8d5",
+  "date": "2026-12-21"
  },
  "/resources/page/5/": {
-  "fp": "a24a7910b6ce51cd",
-  "date": "2026-12-20"
+  "fp": "d92ee2efa1a59a2c",
+  "date": "2026-12-21"
  },
  "/resources/page/6/": {
-  "fp": "d808edcd1329df0c",
-  "date": "2026-12-20"
+  "fp": "1b54bf7c6af6c92c",
+  "date": "2026-12-21"
  },
  "/resources/page/7/": {
-  "fp": "e2e58464860f6287",
-  "date": "2026-12-20"
+  "fp": "d30cf10483e5ace8",
+  "date": "2026-12-21"
+ },
+ "/resources/page/8/": {
+  "fp": "f7852aca31890ad4",
+  "date": "2026-12-21"
  },
  "/resources/seo-zombie/": {
-  "fp": "0aacd95fe2b0fa4b",
-  "date": "2026-12-20"
+  "fp": "7d9e69142fa4cde7",
+  "date": "2026-12-21"
  },
  "/resources/seo-zombie/page/2/": {
-  "fp": "9c86b82e615faed4",
-  "date": "2026-12-20"
+  "fp": "e91e5e81670b082c",
+  "date": "2026-12-21"
+ },
+ "/resources/seo-zombie/page/3/": {
+  "fp": "9cda2abf392a81c5",
+  "date": "2026-12-21"
  },
  "/seo-services/": {
   "fp": "d12d5de89afcd129",
@@ -144,8 +152,8 @@
   "date": "2026-12-20"
  },
  "/terms/": {
-  "fp": "3677053881bf84d4",
-  "date": "2026-12-20"
+  "fp": "3ecf65df33d4ad61",
+  "date": "2026-12-21"
  },
  "/work/": {
   "fp": "e9f654f3ce628dd9",

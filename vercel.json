@@ -53,6 +53,11 @@
       "permanent": true
     },
     {
+      "source": "/best-geo-tools.html",
+      "destination": "/resources/best-geo-tools/",
+      "permanent": true
+    },
+    {
       "source": "/best-seo-tools-for-small-businesses.html",
       "destination": "/resources/best-seo-tools-for-small-businesses/",
       "permanent": true
@@ -113,6 +118,11 @@
       "permanent": true
     },
     {
+      "source": "/chatgpt-for-marketing.html",
+      "destination": "/resources/seo-zombie/chatgpt-for-marketing/",
+      "permanent": true
+    },
+    {
       "source": "/check-internal-links.html",
       "destination": "/resources/check-internal-links/",
       "permanent": true
@@ -165,6 +175,11 @@
     {
       "source": "/google-algorithmic-deindexing.html",
       "destination": "/resources/seo-zombie/google-algorithmic-deindexing/",
+      "permanent": true
+    },
+    {
+      "source": "/google-cloud-post-fewer-clicks.html",
+      "destination": "/resources/seo-zombie/google-cloud-post-fewer-clicks/",
       "permanent": true
     },
     {
@@ -293,6 +308,11 @@
       "permanent": true
     },
     {
+      "source": "/search-console-generative-ai-report.html",
+      "destination": "/resources/seo-zombie/search-console-generative-ai-report/",
+      "permanent": true
+    },
+    {
       "source": "/semrush-alternatives.html",
       "destination": "/resources/semrush-alternatives/",
       "permanent": true
@@ -310,6 +330,11 @@
     {
       "source": "/seo-for-small-business.html",
       "destination": "/resources/seo-for-small-business/",
+      "permanent": true
+    },
+    {
+      "source": "/seo-report-dashboard.html",
+      "destination": "/resources/seo-report-dashboard/",
       "permanent": true
     },
     {
@@ -340,6 +365,11 @@
     {
       "source": "/terms.html",
       "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/types-of-backlinks.html",
+      "destination": "/resources/types-of-backlinks/",
       "permanent": true
     },
     {
@@ -423,6 +453,11 @@
       "permanent": true
     },
     {
+      "source": "/resources/chatgpt-for-marketing/",
+      "destination": "/resources/seo-zombie/chatgpt-for-marketing/",
+      "permanent": true
+    },
+    {
       "source": "/resources/gemini-helium-ai-mode/",
       "destination": "/resources/seo-zombie/gemini-helium-ai-mode/",
       "permanent": true
@@ -430,6 +465,11 @@
     {
       "source": "/resources/google-algorithmic-deindexing/",
       "destination": "/resources/seo-zombie/google-algorithmic-deindexing/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-cloud-post-fewer-clicks/",
+      "destination": "/resources/seo-zombie/google-cloud-post-fewer-clicks/",
       "permanent": true
     },
     {
@@ -480,6 +520,11 @@
     {
       "source": "/resources/newsweek-openai-lawsuit/",
       "destination": "/resources/seo-zombie/newsweek-openai-lawsuit/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/search-console-generative-ai-report/",
+      "destination": "/resources/seo-zombie/search-console-generative-ai-report/",
       "permanent": true
     },
     {

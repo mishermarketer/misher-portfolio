@@ -5,8 +5,41 @@
     <link>https://www.misherwebmaster.com/resources/seo-zombie/</link>
     <description>What really died in SEO, what is still walking and what works now: algorithm updates, AI search and SEO tool news, with what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0500</lastBuildDate>
     <atom:link href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI launches ChatGPT for Marketing, a plugin that plugs ChatGPT into Ahrefs, HubSpot and Canva</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-for-marketing/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-for-marketing/</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>OpenAI has launched ChatGPT for Marketing, a plugin that connects ChatGPT to the research, design, email and analytics tools marketing teams already use, including Ahrefs, HubSpot, Canva and Figma. It is OpenAI&#x27;s clearest move yet into the marketing department, and it puts SEO data inside the same chat window many people now search in.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google Cloud post said AI answers mean &quot;far fewer&quot; clicks. Then Google deleted it</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-cloud-post-fewer-clicks/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-cloud-post-fewer-clicks/</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>A post on Google&#x27;s own Cloud blog stated that AI answer engines mean &quot;far fewer people click through to see the source&quot;, a point Google Search has disputed for more than a year. Google removed the post on December 20, hours after it was reported, and has not explained why. The post, titled &quot;Is your website AI-crawler ready? How to optimize content so bots can read it&quot;, was written by Vinod Muralidhar, a group product manager for Cloud CDN, and Mike Hansen, an enterprise customer engineer, according to Search Engine Roundtable and PPC Land. PPC Land dates it December 15.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google now shows AI Overview and AI Mode clicks in Search Console and GA4: how to read them</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/search-console-generative-ai-report/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/search-console-generative-ai-report/</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>Site owners can now see how many clicks they get from Google&#x27;s AI Overviews and AI Mode, in both Search Console and Google Analytics. The reports answer the question SEOs have asked since AI Overviews launched, with limits that matter: no query-level data, and no split between the two AI features. Google added clicks and click-through rate to Search Console&#x27;s generative AI reporting on December 1, in a Search Central blog post by Moshe Samet and Hillel Maoz. &quot;Starting today, we are adding clicks and average CTR to both reports,&quot; they wrote. On December 10, Google Analytics followed with its own Generative AI report.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" length="110480" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>
+    </item>
     <item>
       <title>Google tells publishers losing Discover traffic to AI formats: adapt</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/google-discover-traffic-adapt/</link>
