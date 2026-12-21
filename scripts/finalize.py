@@ -119,7 +119,7 @@ def lastmod(url, path, db):
 
 # Google tag (GTM container), placed right after <head> on every page, as Google asks.
 GOOGLE_TAG = """<!-- Google tag -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W7FC65R2"></script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PTXSNM7Q"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
