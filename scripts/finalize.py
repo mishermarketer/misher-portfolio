@@ -51,6 +51,8 @@ NAV = [("tools", "/seo-tools/", "Free SEO tools"), ("home", "/", "Home"), ("work
        ("services", "/seo-services/", "SEO services"), ("resources", "/resources/", "Resources"), ("contact", "/contact/", "Contact")]
 # Pages that were live at a folder URL and then moved: old path -> new path.
 MOVED = {"/resources/seo-is-dead/": "/resources/seo-zombie/"}
+# The first ad landing page, renamed before its ads ran.
+MOVED["/lp/aeo-geo/"] = "/lp/aeo-geo-services-in-pakistan/"
 # The free tools launched at /tools/ and moved to /seo-tools/ the same week.
 MOVED.update({f"/tools/{t}": f"/seo-tools/{t}" for t in (
     "", "ai-readiness-checker/", "ai-crawler-checker/", "llms-txt-generator/", "schema-generator/", "serp-preview/")})
