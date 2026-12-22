@@ -26,7 +26,7 @@
 <link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Fonts --><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript><!-- End fonts -->
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "What the Ahrefs bot does and how to block it", "description": "What the Ahrefs bot does on your site, whether you should block it, and exact robots.txt, Cloudflare and Apache rules to block, slow or verify AhrefsBot.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "image": "https://www.misherwebmaster.com/assets/covers/ahrefs-bot.jpg", "author": {"@type": "Person", "name": "Nauman Chaudhry", "url": "https://www.misherwebmaster.com/authors/#nauman-chaudhry", "sameAs": ["https://www.naumanchaudhry.me/about"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.misherwebmaster.com/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.misherwebmaster.com/resources/"}, {"@type": "ListItem", "position": 3, "name": "What the Ahrefs bot does and how to block it"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does blocking AhrefsBot hurt SEO?", "acceptedAnswer": {"@type": "Answer", "text": "No. AhrefsBot is not a Google crawler, and blocking it has no effect on Google rankings. It does remove your pages from Ahrefs' own crawl and from the Yep search engine. Your backlinks will still show in Ahrefs, because those links are found on other sites, not yours."}}, {"@type": "Question", "name": "Is AhrefsBot a bad bot?", "acceptedAnswer": {"@type": "Answer", "text": "No. Ahrefs says it follows robots.txt allow and disallow rules and crawl-delay for HTML pages, and Cloudflare lists it as a verified bot. It can still create heavy load on small servers, which is the usual reason people slow or block it."}}, {"@type": "Question", "name": "How do I block AhrefsBot on a WordPress site?", "acceptedAnswer": {"@type": "Answer", "text": "Edit the robots.txt file at your site root (some SEO plugins include an editor for it) and add User-agent: AhrefsBot followed by Disallow: /. If your host uses Cloudflare, a custom rule matching the AhrefsBot user agent also works and doesn't depend on the bot obeying robots.txt."}}, {"@type": "Question", "name": "What is AhrefsSiteAudit?", "acceptedAnswer": {"@type": "Answer", "text": "AhrefsSiteAudit is a separate Ahrefs crawler that only visits a site when an Ahrefs user runs a Site Audit project on it. It obeys robots.txt by default and is capped at 30 URLs per minute unless a verified owner raises the limit. Its robots.txt token is AhrefsSiteAudit."}}, {"@type": "Question", "name": "Will AhrefsBot show in my analytics?", "acceptedAnswer": {"@type": "Answer", "text": "Ahrefs says AhrefsBot doesn't add numbers to Google Analytics traffic. Your server logs and CDN analytics will still record its requests, which is where most site owners first notice it. To see all bot activity in one place, check your hosting or Cloudflare analytics."}}]}]}</script>
@@ -42,13 +42,13 @@
       <p class="dek">What the Ahrefs bot does on your site, whether you should block it, and exact robots.txt, Cloudflare and Apache rules to block, slow or verify AhrefsBot.</p>
       <a class="btn hero-cta-btn" href="/contact/"><span>Get a technical SEO audit</span><span class="arrow" aria-hidden="true">→</span></a>
       <div class="byline">
-        <img src="/assets/authors/nauman-chaudhry.jpg" alt="">
+        <img src="/assets/authors/nauman-chaudhry.jpg" alt="" srcset="/assets/authors/nauman-chaudhry-256w.webp 256w, /assets/authors/nauman-chaudhry-640w.webp 640w" sizes="72px">
         <span><strong><a href="/authors/#nauman-chaudhry">Nauman Chaudhry</a></strong></span>
         <span class="dot">·</span><span><time datetime="2026-12-20">20 Dec 2026</time></span>
         <span class="dot">·</span><span>7 min read</span>
       </div>
     </div>
-    <div class="post-hero-art thumb"><img class="art" src="/assets/covers/ahrefs-bot.jpg" alt=""></div>
+    <div class="post-hero-art thumb"><img class="art" src="/assets/covers/ahrefs-bot.jpg" alt="" srcset="/assets/covers/ahrefs-bot-400w.webp 400w, /assets/covers/ahrefs-bot-640w.webp 640w, /assets/covers/ahrefs-bot-960w.webp 960w, /assets/covers/ahrefs-bot-1376w.webp 1376w" sizes="(max-width: 900px) 82vw, 640px" fetchpriority="high"></div>
   </header>
 
   <div class="post-layout">
@@ -182,7 +182,7 @@ Disallow: /
         <a class="btn post-cta-btn" href="/contact/"><span>Get a technical SEO audit</span><span class="arrow" aria-hidden="true">→</span></a>
       </aside>
       <div class="author-card">
-        <img src="/assets/authors/nauman-chaudhry.jpg" alt="">
+        <img src="/assets/authors/nauman-chaudhry.jpg" alt="" srcset="/assets/authors/nauman-chaudhry-256w.webp 256w, /assets/authors/nauman-chaudhry-640w.webp 640w" sizes="72px">
         <div>
           <p class="eyebrow" style="margin-bottom: 6px">Written by</p>
           <h3>Nauman Chaudhry</h3>
@@ -215,10 +215,10 @@ Disallow: /
   <section class="card recent reveal" data-no-tilt>
     <div class="recent-head"><h2>More from Search Notes</h2><a class="btn ghost" href="/resources/"><span data-icon="back"></span><span>All resources</span></a></div>
     <div class="recent-grid">
-      <a class="img-story top" href="/resources/ahrefs-vs-semrush/"><div class="thumb"><img class="art" src="/assets/covers/ahrefs-vs-semrush.jpg" alt=""></div><div class="meta"><span class="cat">Tool</span><span>9 min read</span></div><h3>Ahrefs vs Semrush: which one should you pay for?</h3></a>
-      <a class="img-story top" href="/resources/ahrefs-pricing/"><div class="thumb"><img class="art" src="/assets/covers/ahrefs-pricing.jpg" alt=""></div><div class="meta"><span class="cat">Tool</span><span>7 min read</span></div><h3>Ahrefs pricing explained: plans, limits and what you really pay</h3></a>
-      <a class="img-story top" href="/resources/ahrefs-alternatives/"><div class="thumb"><img class="art" src="/assets/covers/ahrefs-alternatives.jpg" alt=""></div><div class="meta"><span class="cat">Tool</span><span>8 min read</span></div><h3>Ahrefs alternatives that cost less (and when they don&#x27;t)</h3></a>
-      <a class="img-story top" href="/resources/ahrefs-vs-semrush-vs-moz/"><div class="thumb"><img class="art" src="/assets/covers/ahrefs-vs-semrush-vs-moz.jpg" alt=""></div><div class="meta"><span class="cat">Tool</span><span>8 min read</span></div><h3>Semrush vs Ahrefs vs Moz: which SEO tool fits you?</h3></a>
+      <a class="img-story top" href="/resources/ahrefs-vs-semrush/"><div class="thumb"><img class="art" src="/assets/covers/ahrefs-vs-semrush.jpg" alt="" srcset="/assets/covers/ahrefs-vs-semrush-400w.webp 400w, /assets/covers/ahrefs-vs-semrush-640w.webp 640w, /assets/covers/ahrefs-vs-semrush-960w.webp 960w, /assets/covers/ahrefs-vs-semrush-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Tool</span><span>9 min read</span></div><h3>Ahrefs vs Semrush: which one should you pay for?</h3></a>
+      <a class="img-story top" href="/resources/ahrefs-pricing/"><div class="thumb"><img class="art" src="/assets/covers/ahrefs-pricing.jpg" alt="" srcset="/assets/covers/ahrefs-pricing-400w.webp 400w, /assets/covers/ahrefs-pricing-640w.webp 640w, /assets/covers/ahrefs-pricing-960w.webp 960w, /assets/covers/ahrefs-pricing-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Tool</span><span>7 min read</span></div><h3>Ahrefs pricing explained: plans, limits and what you really pay</h3></a>
+      <a class="img-story top" href="/resources/ahrefs-alternatives/"><div class="thumb"><img class="art" src="/assets/covers/ahrefs-alternatives.jpg" alt="" srcset="/assets/covers/ahrefs-alternatives-400w.webp 400w, /assets/covers/ahrefs-alternatives-640w.webp 640w, /assets/covers/ahrefs-alternatives-960w.webp 960w, /assets/covers/ahrefs-alternatives-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Tool</span><span>8 min read</span></div><h3>Ahrefs alternatives that cost less (and when they don&#x27;t)</h3></a>
+      <a class="img-story top" href="/resources/ahrefs-vs-semrush-vs-moz/"><div class="thumb"><img class="art" src="/assets/covers/ahrefs-vs-semrush-vs-moz.jpg" alt="" loading="lazy" srcset="/assets/covers/ahrefs-vs-semrush-vs-moz-400w.webp 400w, /assets/covers/ahrefs-vs-semrush-vs-moz-640w.webp 640w, /assets/covers/ahrefs-vs-semrush-vs-moz-960w.webp 960w, /assets/covers/ahrefs-vs-semrush-vs-moz-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Tool</span><span>8 min read</span></div><h3>Semrush vs Ahrefs vs Moz: which SEO tool fits you?</h3></a>
     </div>
   </section>
 

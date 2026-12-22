@@ -397,6 +397,17 @@ def site_href(url, live):
     return url
 
 
+# Meta titles shortened to 60 characters or fewer, so Google doesn't cut them off.
+SHORT_TITLES = {
+    'chatgpt-business-hub-auto-publish': 'ChatGPT Business Hub now auto-publishes business agents',
+    'chatgpt-for-marketing': 'ChatGPT for Marketing: what launched and what it means',
+    'google-algorithmic-deindexing': 'Google cut a 20-year-old site to one page: what happened',
+    'google-december-2026-core-update': 'Google December 2026 core update: rolling out since Dec 2',
+    'search-console-generative-ai-report': 'Search Console and GA4 AI reports: how to use them',
+    'youtube-ai-overviews-citations': 'YouTube cited in 30% of AI Overviews, Scrunch study finds',
+}
+
+
 def load(slug):
     raw = (SRC / slug / "post.md").read_text()
     seo = raw.split("<!-- block: seo -->")[1].split("<!-- block: article -->")[0]
@@ -413,7 +424,7 @@ def load(slug):
     cat = category(brief["format"])
     post = {
         "slug": slug, "h1": h1, "md": art, "words": words, "mins": max(3, round(words / 230)),
-        "title": field("Meta title"), "desc": field("Meta description"),
+        "title": SHORT_TITLES.get(slug, field("Meta title")), "desc": field("Meta description"),
         "cluster": brief["cluster"][0], "cat": cat,
         "art": f"covers/{slug}.jpg",
         "published": PUBLISHED[0], "modified": PUBLISHED[0], "date_label": PUBLISHED[1],

@@ -83,7 +83,7 @@ tree("writing-map.svg",
 
 # ------------------------------------------------------------------ ImagineArt growth
 page("case-imagineart", **nav("case-imagineart"),
-     title="ImagineArt: 270K to 1.55M organic visits a month — Case study",
+     title="ImagineArt: 270K to 1.55M monthly visits — Case study",
      desc="How content systems, model pages and a weekly audit rhythm helped grow imagine.art from about 270K to 1.55M organic visits a month in a year, with 5.25M clicks from Google.",
      eyebrow="Case study · AI creative platform · In-house",
      h1="ImagineArt",
@@ -183,7 +183,7 @@ page("case-imagineart", **nav("case-imagineart"),
 
 # ------------------------------------------------------------------ Recovery
 page("case-imagineart-recovery", **nav("case-imagineart-recovery"),
-     title="ImagineArt: recovering from a Google manual action — Case study",
+     title="ImagineArt: Google manual action recovery — Case study",
      desc="How I’m leading the content side of imagine.art’s recovery from a Google manual action for thin content and cloaking: page-by-page rewrites, a model-live check and a publishing pause.",
      eyebrow="Case study · Recovery · In progress",
      h1="Manual action recovery",
@@ -264,7 +264,7 @@ page("case-imagineart-recovery", **nav("case-imagineart-recovery"),
 
 # ------------------------------------------------------------------ Programmatic SEO
 page("case-imagineart-programmatic", **nav("case-imagineart-programmatic"),
-     title="ImagineArt Image Studio: programmatic SEO for 134 tool pages — Case study",
+     title="Programmatic SEO for 134 ImagineArt pages — Case study",
      desc="How a template, a 30-rule writing checklist and a KD-first keyword plan put 31 of 134 ImagineArt Image Studio tool pages in Google’s top three.",
      eyebrow="Case study · Programmatic SEO · ImagineArt",
      h1="Programmatic SEO for Image Studio",
@@ -363,7 +363,7 @@ page("case-imagineart-programmatic", **nav("case-imagineart-programmatic"),
 
 # ------------------------------------------------------------------ ViOS
 page("case-vios", **nav("case-vios"),
-     title="ViOS Coworking Athens: audit, roadmap and a 16-article content program — Case study",
+     title="ViOS Coworking Athens: SEO audit and content — Case study",
      desc="How an audit, a four-week roadmap and 16 articles across four pillars gave ViOS Coworking its best organic month of 2026, up 39% month on month.",
      eyebrow="Case study · Coworking · Athens, Greece",
      h1="ViOS Coworking",
@@ -635,7 +635,7 @@ srows = "\n".join(
     f'            <tr><td>{cat}</td><td>{client}</td><td><a href="{url}"{"" if url.startswith("assets") else " target=\"_blank\" rel=\"noopener\""}>{t}</a></td><td>{d}</td></tr>'
     for cat, client, t, d, url in SAMPLES)
 page("case-writing", **nav("case-writing"),
-     title="Selected writing: SEO content across AI, logistics, finance and more",
+     title="Selected writing: SEO content for AI, finance and more",
      desc="Published articles by Misher Webmaster for ImagineArt, Khaleej Times, GPX.co, Logistimatics, Habib University, Pocket Risk and Qordata.",
      eyebrow="Writing samples · 2022 – 2026",
      h1="Selected writing",
