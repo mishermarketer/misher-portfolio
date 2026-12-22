@@ -438,6 +438,11 @@
       "permanent": true
     },
     {
+      "source": "/lp/aeo-geo/",
+      "destination": "/lp/aeo-geo-services-in-pakistan/",
+      "permanent": true
+    },
+    {
       "source": "/resources/seo-is-dead/",
       "destination": "/resources/seo-zombie/",
       "permanent": true
