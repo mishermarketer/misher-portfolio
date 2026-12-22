@@ -32,7 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Fonts --><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript><!-- End fonts -->
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">
@@ -553,7 +553,7 @@
     var a = document.createElement("a");
     a.className = "sv-card"; a.href = href(s); a.draggable = false;
     a.setAttribute("aria-label", s.name + " (" + (i + 1) + " of " + N + ")");
-    a.innerHTML = '<img src="/assets/services/' + s.slug + '.jpg" alt="' + s.alt + '" width="896" height="1200" draggable="false">' +
+    a.innerHTML = '<img src="/assets/services/' + s.slug + '.jpg" srcset="/assets/services/' + s.slug + '-480w.webp 480w, /assets/services/' + s.slug + '-746w.webp 746w" sizes="320px" alt="' + s.alt + '" width="896" height="1200" draggable="false">' +
       '<span class="sv-pill"><span><b>' + pad(i + 1) + '</b> &nbsp;' + esc(s.name) + '</span><i>Explore</i></span>';
     stage.insertBefore(a, controls);
     return a;

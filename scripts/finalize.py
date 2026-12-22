@@ -11,6 +11,11 @@ It is safe to re-run. It:
   - rewrites relative links and asset paths to root-relative ones
   - adds the Google tag, Microsoft Clarity, a self-referencing canonical tag and a
     plain HTML main nav to every page
+  - makes small WebP copies of images and points srcset at them (the .jpg stays as
+    src, for feeds, social cards and image search); lazy-loads images below the fold
+  - loads Google Fonts without blocking the first paint
+  - adds JSON-LD to pages that have none (case studies, lists, contact, legal)
+  - warns about any <title> Google is likely to cut off (over 60 characters)
   - writes sitemap.xml, robots.txt and vercel.json (301s from the old .html URLs)
   - writes /resources/seo-zombie/feed.xml (RSS, newest 50 SEO Zombie posts) and
     links it from every page's <head> so feed readers and Flipboard find it
@@ -30,6 +35,8 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+
+from PIL import Image
 
 SITE_URL = os.environ.get("SITE_URL", "https://www.misherwebmaster.com").rstrip("/")
 # Hosts the site used to live on. Absolute links to them are rewritten to SITE_URL,
@@ -357,6 +364,131 @@ def write_llms(pages):
     (ROOT / "llms.txt").write_text("\n".join(out))
 
 
+# Responsive images. Widths to make per assets/ folder; the full width is always added.
+IMG_WIDTHS = {"covers": (400, 640, 960), "authors": (256,), "services": (160, 480)}
+IMG_DEFAULT_WIDTHS = (640, 960)
+_IMG = re.compile(r'<img\b[^>]*\bsrc="(/assets/[^"\x27\s]+\.(?:jpe?g|png))"[^>]*>')
+_ART = re.compile(r'<img class="art"[^>]*>')
+
+
+def webp_variants(src):
+    """[(url, width)] of WebP copies of an image, making the missing or outdated ones."""
+    path = ROOT / src.lstrip("/")
+    with Image.open(path) as im:
+        full = im.width
+        folder = path.parent.name
+        out = []
+        for w in [w for w in IMG_WIDTHS.get(folder, IMG_DEFAULT_WIDTHS) if w < full] + [full]:
+            dest = path.with_name(f"{path.stem}-{w}w.webp")
+            if not dest.exists() or dest.stat().st_mtime < path.stat().st_mtime:
+                small = im.convert("RGBA" if im.mode in ("RGBA", "P") else "RGB")
+                small = small.resize((w, round(im.height * w / full)), Image.LANCZOS)
+                small.save(dest, "WEBP", quality=78, method=6)
+            out.append(("/" + dest.relative_to(ROOT).as_posix(), w))
+    return out
+
+
+def img_sizes(tag, src, lead):
+    """The sizes attribute: how wide the image is drawn."""
+    width = re.search(r'\bwidth="(\d+)"', tag)
+    width = int(width.group(1)) if width else None
+    if "/authors/" in src:
+        return f"{width}px" if width and width < 200 else "(max-width: 700px) 90vw, 420px" if width else "72px"
+    if width and width < 200:
+        return f"{width}px"
+    if "/covers/" in src:
+        return "(max-width: 900px) 82vw, 640px" if lead else "(max-width: 700px) 82vw, 400px"
+    if re.fullmatch(r"/assets/hero-[a-z]+\.jpg", src):
+        return "96px"
+    return "(max-width: 900px) 92vw, 800px"
+
+
+def responsive_images(s, cache={}):
+    """srcset for every raster image; first art image high priority, art after the 4th lazy."""
+    # Drop what an earlier run added (not on tags written inside scripts).
+    s = re.sub(r'<img\b[^>\x27]*>', lambda m: re.sub(r' (?:srcset|sizes|fetchpriority)="[^"]*"', "", m[0]), s)
+    arts = [m.start() for m in _ART.finditer(s)]
+    order = {pos: i for i, pos in enumerate(arts)}
+
+    def fix(m):
+        tag, n = m.group(0), order.get(m.start())
+        src = _IMG.fullmatch(tag)
+        extra = ""
+        if n is not None and n >= 4 and "loading=" not in tag:
+            extra += ' loading="lazy"'
+        if src:
+            v = cache.setdefault(src.group(1), webp_variants(src.group(1)))
+            extra += f' srcset="{", ".join(f"{u} {w}w" for u, w in v)}" sizes="{img_sizes(tag, src.group(1), n == 0)}"'
+        if n == 0:
+            extra += ' fetchpriority="high"'
+        return re.sub(r"\s*/?>$", "", tag) + extra + ">" if extra else tag
+    return re.sub(r"<img\b[^>]*>", fix, s)
+
+
+# Google Fonts: fetched as a print stylesheet, switched on once loaded, so text shows
+# right away in the fallback font. The noscript copy covers visitors without JavaScript.
+_FONT = re.compile(r'<link href="(https://fonts\.googleapis\.com/css2[^"]+)" rel="stylesheet">')
+
+
+def async_fonts(s):
+    s = re.sub(r'<!-- Fonts -->.*?href="(https://fonts[^"]+)".*?<!-- End fonts -->',
+               r'<link href="\1" rel="stylesheet">', s, flags=re.S)
+    return _FONT.sub(lambda m: '<!-- Fonts --><link href="%s" rel="stylesheet" media="print" onload="this.media=\'all\'">'
+                     '<noscript><link href="%s" rel="stylesheet"></noscript><!-- End fonts -->' % (m[1], m[1]), s)
+
+
+# JSON-LD for pages whose builder doesn't write any.
+def auto_schema(s, url):
+    s = re.sub(r"\n?<!-- Page schema -->.*?<!-- End page schema -->", "", s, flags=re.S)
+    if "application/ld+json" in s:
+        return s
+    text = lambda h: " ".join(html_lib.unescape(re.sub(r"<[^>]+>", " ", h)).split())
+    abs_ = lambda u: SITE_URL + u
+    title = text(re.search(r"<title>(.*?)</title>", s, re.S)[1])
+    h1 = text(re.search(r"<h1\b[^>]*>(.*?)</h1>", s, re.S)[1])
+    desc = html_lib.unescape(re.search(r'<meta name="description" content="([^"]*)"', s)[1])
+    person = {"@type": "Person", "@id": abs_("/about/#person"), "name": NEWS_PUBLICATION, "url": abs_("/about/")}
+    site = {"@id": abs_("/#website")}
+    page = {"@type": "WebPage", "@id": abs_(url) + "#webpage", "url": abs_(url), "name": title,
+            "description": desc, "inLanguage": "en", "isPartOf": site}
+    crumbs = [("Home", "/")]
+    graph = [page]
+    parts = url.strip("/").split("/")
+    if parts[0] == "work" and len(parts) == 2:
+        crumbs.append(("Work", "/work/"))
+        if parts[1] == "writing":
+            page["@type"] = "CollectionPage"
+        else:
+            graph.append({"@type": "Article", "@id": abs_(url) + "#article", "headline": title, "description": desc,
+                          "inLanguage": "en", "author": person, "publisher": {"@id": person["@id"]},
+                          "mainEntityOfPage": {"@id": page["@id"]}})
+            art = re.search(r'<img class="art"[^>]*src="([^"]+)"', s)
+            if art:
+                graph[-1]["image"] = abs_(art[1])
+    elif parts[0] == "contact":
+        page["@type"] = "ContactPage"
+        page["about"] = person
+    elif parts[0] in ("work", "resources"):
+        page["@type"] = "CollectionPage"
+        items, body = {}, s[s.index("<main"):]
+        for m in re.finditer(r'<a\b[^>]*href="(/(?:work|resources)/[^"#]+/)"[^>]*>((?:(?!</a>).)*?<h[23][^>]*>(.*?)</h[23]>)', body, re.S):
+            if "/page/" not in m[1] and m[1] not in ("/resources/seo-zombie/",):
+                items.setdefault(m[1], text(m[3]))
+        page["mainEntity"] = {"@type": "ItemList", "itemListElement": [
+            {"@type": "ListItem", "position": i, "url": abs_(u), "name": n} for i, (u, n) in enumerate(items.items(), 1)]}
+        if parts[0] == "resources" and len(parts) > 1:
+            crumbs.append(("Resources", "/resources/"))
+            if parts[1] == "seo-zombie":
+                crumbs.append(("SEO Zombie", NEWS_DIR))
+    name = f"Page {parts[-1]}" if "page" in parts else h1 if len(parts) > 1 else title.split(" — ")[0]
+    graph.append({"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "item": abs_(u)}
+        for i, (n, u) in enumerate(crumbs + [(name, url)], 1)]})
+    data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
+    return s.replace("</head>", f'<!-- Page schema --><script type="application/ld+json">{data}</script>'
+                     "<!-- End page schema -->\n</head>", 1)
+
+
 def main():
     # 1. Move flat pages into folders, remembering old name -> new URL.
     old_to_new = {"index": "/"}
@@ -435,6 +567,10 @@ def main():
             for key, href, label in NAV)
         nav = f'<nav class="nav" aria-label="Main" data-static>{links}</nav>\n'
         s = re.sub(r"(<body[^>]*>\n?)", lambda m: m.group(1) + nav, s, count=1)
+        s = auto_schema(async_fonts(responsive_images(s)), url)
+        title = html_lib.unescape(re.search(r"<title>(.*?)</title>", s, re.S)[1].strip())
+        if len(title) > 60:
+            print(f"warning: {url} title is {len(title)} characters, keep it to 60: {title}")
         p.write_text(s)
 
     # 3. sitemap.xml, robots.txt, vercel.json

@@ -136,6 +136,7 @@
 
   // Reveal on scroll
   var revealEls = document.querySelectorAll(".reveal");
+  document.documentElement.classList.add("reveal-ready"); // turns off the CSS fallback
   if (reduce || !("IntersectionObserver" in window)) {
     revealEls.forEach(function (el) { el.classList.add("in"); });
   } else {
