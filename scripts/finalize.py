@@ -50,7 +50,8 @@ MOVED.update({f"/tools/{t}": f"/seo-tools/{t}" for t in (
 # News posts (SEO Zombie) live under this folder; blog posts sit directly under /resources/.
 # News posts first published at /resources/<slug>/ get a 301 to their SEO Zombie URL.
 NEWS_DIR = "/resources/seo-zombie/"
-SKIP_DIRS = {"news-desk", "scripts", "assets", "node_modules", ".git", ".claude"}
+# lp/ holds noindex ad landing pages: no canonical, sitemap or llms.txt entry.
+SKIP_DIRS = {"lp", "news-desk", "scripts", "assets", "node_modules", ".git", ".claude"}
 # Source folders under a served folder: the free tools pages are pages, Crawl Lens is not.
 SKIP_PATHS = {"tools/crawl-lens"}
 
