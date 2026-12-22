@@ -47,6 +47,8 @@ PUBLISH_DATES = {
     "content-strategy-template": "2026-12-20",
     "best-geo-tools": "2026-12-21", "seo-report-dashboard": "2026-12-21",
     "types-of-backlinks": "2026-12-21",
+    "content-marketing-ideas": "2026-12-22", "delete-google-business-profile": "2026-12-22",
+    "moz-vs-ahrefs": "2026-12-22",
 }
 
 # Published posts, in calendar order (the first 26 of the content plan).
@@ -73,6 +75,8 @@ POSTS = [
     "ahrefs-bot", "content-brief-template", "content-strategy-template",
     # 21 Dec 2026 batch.
     "best-geo-tools", "seo-report-dashboard", "types-of-backlinks",
+    # 22 Dec 2026 batch.
+    "content-marketing-ideas", "delete-google-business-profile", "moz-vs-ahrefs",
     # SEO Zombie news, newest last.
     "google-serpapi-lawsuit", "chatgpt-business-hub-auto-publish", "google-december-2026-core-update",
     "google-search-sign-in-wall", "google-january-2027-core-update",
@@ -84,6 +88,8 @@ POSTS = [
     "google-ftc-settlement-ai-search-opt-out", "google-discover-traffic-adapt", "google-rater-guidelines-multi-part-queries",
     # 21 Dec 2026 news.
     "google-cloud-post-fewer-clicks", "chatgpt-for-marketing", "search-console-generative-ai-report",
+    # 22 Dec 2026 news.
+    "google-ai-overviews-llms-not-great", "chatgpt-ads-policy-sensitive-topics",
 ]
 
 CAT_LABEL = {"guide": "Guide", "tool": "Tool", "note": "Note", "freebie": "Freebie", "news": "News"}
@@ -190,6 +196,9 @@ WORK_WITH = {
     "best-geo-tools": ([("aeo", "generative engine optimization services"), ("pct", "AI citation tracking")], "downtown-dental"),
     "seo-report-dashboard": ([("report", "SEO reporting setup"), ("audit", "SEO audits")], "seo-teardowns"),
     "types-of-backlinks": ([("links", "link building"), ("bla", "backlink audits")], "seo-teardowns"),
+    "content-marketing-ideas": ([("content", "content strategy services"), ("plan", "editorial planning")], "vios"),
+    "delete-google-business-profile": ([("local", "local SEO"), ("adv", "SEO advisory")], "downtown-dental"),
+    "moz-vs-ahrefs": ([("adv", "SEO tool advice"), ("bla", "backlink audits")], "seo-teardowns"),
     # SEO Zombie news.
     "google-serpapi-lawsuit": ([("pct", "rank and AI citation tracking")], None,
                                ["ahrefs-vs-semrush", "semrush-alternatives"]),
@@ -224,6 +233,10 @@ WORK_WITH = {
                               ["what-is-ai-seo", "content-marketing-tools"]),
     "search-console-generative-ai-report": ([("report", "SEO reporting setup"), ("pct", "AI citation tracking")], None,
                                             ["google-search-console-vs-google-analytics", "seo-report-dashboard"]),
+    "google-ai-overviews-llms-not-great": ([("aiva", "AI visibility audits"), ("pct", "AI citation tracking")], None,
+                                           ["what-is-ai-seo", "best-geo-tools"]),
+    "chatgpt-ads-policy-sensitive-topics": ([("aeo", "AI search optimization (AEO and GEO)"), ("pct", "ChatGPT citation tracking")], None,
+                                            ["what-is-ai-seo", "best-geo-tools"]),
 }
 # News posts not listed above get the service for their beat.
 BEAT_WORK = {
@@ -299,6 +312,9 @@ CONTACT_CTA = {
     "best-geo-tools": "Get cited by AI search",
     "seo-report-dashboard": "Set up my SEO reporting",
     "types-of-backlinks": "Get my backlinks audited",
+    "content-marketing-ideas": "Get a content plan built",
+    "delete-google-business-profile": "Fix my local listings",
+    "moz-vs-ahrefs": "Get help picking SEO tools",
     # SEO Zombie news.
     "google-serpapi-lawsuit": "Set up my rank tracking",
     "chatgpt-business-hub-auto-publish": "Get cited by ChatGPT",
@@ -317,6 +333,8 @@ CONTACT_CTA = {
     "google-cloud-post-fewer-clicks": "Measure my AI click loss",
     "chatgpt-for-marketing": "Get cited by ChatGPT",
     "search-console-generative-ai-report": "Set up my AI reporting",
+    "google-ai-overviews-llms-not-great": "Audit my AI visibility",
+    "chatgpt-ads-policy-sensitive-topics": "Get cited by ChatGPT",
 }
 
 
@@ -979,7 +997,7 @@ NEWS_PUBLISHER = {"@type": "Organization", "name": "Misher Webmaster", "url": "i
                   "logo": {"@type": "ImageObject", "url": "assets/logo-spider.svg"}}
 # Slugs of published news posts (from POSTS). The newest lead the page,
 # 8 to a page, newest first; older ones go to /resources/seo-zombie/page/<n>/.
-NEWS_POSTS = ["newsweek-openai-lawsuit", "google-algorithmic-deindexing", "google-uk-cma-indexing-appeal", "google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit", "martin-splitt-leaves-google", "gemini-helium-ai-mode", "youtube-ai-overviews-citations", "google-ftc-settlement-ai-search-opt-out", "google-discover-traffic-adapt", "google-rater-guidelines-multi-part-queries", "google-cloud-post-fewer-clicks", "chatgpt-for-marketing", "search-console-generative-ai-report"]
+NEWS_POSTS = ["newsweek-openai-lawsuit", "google-algorithmic-deindexing", "google-uk-cma-indexing-appeal", "google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit", "martin-splitt-leaves-google", "gemini-helium-ai-mode", "youtube-ai-overviews-citations", "google-ftc-settlement-ai-search-opt-out", "google-discover-traffic-adapt", "google-rater-guidelines-multi-part-queries", "google-cloud-post-fewer-clicks", "chatgpt-for-marketing", "search-console-generative-ai-report", "google-ai-overviews-llms-not-great", "chatgpt-ads-policy-sensitive-topics"]
 NEWS_BEATS = [("algorithm", "chart", "Algorithm weather",
                "Core and spam updates, ranking volatility and what Google actually confirmed."),
               ("ai", "search", "AI search",

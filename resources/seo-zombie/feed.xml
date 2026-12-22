@@ -5,8 +5,30 @@
     <link>https://www.misherwebmaster.com/resources/seo-zombie/</link>
     <description>What really died in SEO, what is still walking and what works now: algorithm updates, AI search and SEO tool news, with what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0500</lastBuildDate>
     <atom:link href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI bars ChatGPT ads beside sensitive health, legal and financial topics, even when the question is general</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-ads-policy-sensitive-topics/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-ads-policy-sensitive-topics/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>OpenAI has changed its advertising rules so that ads will not appear in ChatGPT next to conversations about sensitive health, legal or financial problems, whether or not the user is describing their own situation. The change narrows paid reach in three of the most valuable advertising categories. OpenAI&#x27;s ad policies page was updated on December 21. Its changelog lists version 1.8, dated December 2026, and says the company &quot;clarified how our ad placement safeguards apply to sensitive health, legal, and financial issues&quot;. Search Engine Roundtable&#x27;s Barry Schwartz reported the change the same day.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google says LLMs &quot;aren&#x27;t great&quot; at some questions after AI Overviews gave race-based answers</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-ai-overviews-llms-not-great/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-ai-overviews-llms-not-great/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>Google has said the large language models behind AI Overviews &quot;aren&#x27;t great&quot; at answering some open-ended questions, after screenshots showed the feature giving different answers about which groups &quot;built America&quot;. The company said a fix is rolling out, and again pointed to the web&#x27;s content as the source of the slant.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
     <item>
       <title>OpenAI launches ChatGPT for Marketing, a plugin that plugs ChatGPT into Ahrefs, HubSpot and Canva</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-for-marketing/</link>
@@ -19,12 +41,12 @@
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
     </item>
     <item>
-      <title>Google Cloud post said AI answers mean &quot;far fewer&quot; clicks. Then Google deleted it</title>
+      <title>Google calls its deleted &quot;far fewer people click through&quot; post an &quot;editorial lapse&quot;</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/google-cloud-post-fewer-clicks/</link>
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-cloud-post-fewer-clicks/</guid>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Misher Webmaster</dc:creator>
-      <description>A post on Google&#x27;s own Cloud blog stated that AI answer engines mean &quot;far fewer people click through to see the source&quot;, a point Google Search has disputed for more than a year. Google removed the post on December 20, hours after it was reported, and has not explained why. The post, titled &quot;Is your website AI-crawler ready? How to optimize content so bots can read it&quot;, was written by Vinod Muralidhar, a group product manager for Cloud CDN, and Mike Hansen, an enterprise customer engineer, according to Search Engine Roundtable and PPC Land. PPC Land dates it December 15.</description>
+      <description>A post on Google&#x27;s own Cloud blog stated that AI answer engines mean &quot;far fewer people click through to see the source&quot;, a point Google Search has disputed for more than a year. Google removed the post on December 20, hours after it was reported. On December 21 it called the post an &quot;editorial lapse&quot;, without disputing the line about clicks.</description>
       <category>SEO Zombie</category>
       <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
