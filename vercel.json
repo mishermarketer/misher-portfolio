@@ -113,6 +113,11 @@
       "permanent": true
     },
     {
+      "source": "/chatgpt-ads-policy-sensitive-topics.html",
+      "destination": "/resources/seo-zombie/chatgpt-ads-policy-sensitive-topics/",
+      "permanent": true
+    },
+    {
       "source": "/chatgpt-business-hub-auto-publish.html",
       "destination": "/resources/seo-zombie/chatgpt-business-hub-auto-publish/",
       "permanent": true
@@ -143,6 +148,11 @@
       "permanent": true
     },
     {
+      "source": "/content-marketing-ideas.html",
+      "destination": "/resources/content-marketing-ideas/",
+      "permanent": true
+    },
+    {
       "source": "/content-marketing-tools.html",
       "destination": "/resources/content-marketing-tools/",
       "permanent": true
@@ -163,6 +173,11 @@
       "permanent": true
     },
     {
+      "source": "/delete-google-business-profile.html",
+      "destination": "/resources/delete-google-business-profile/",
+      "permanent": true
+    },
+    {
       "source": "/dofollow-vs-nofollow.html",
       "destination": "/resources/dofollow-vs-nofollow/",
       "permanent": true
@@ -170,6 +185,11 @@
     {
       "source": "/gemini-helium-ai-mode.html",
       "destination": "/resources/seo-zombie/gemini-helium-ai-mode/",
+      "permanent": true
+    },
+    {
+      "source": "/google-ai-overviews-llms-not-great.html",
+      "destination": "/resources/seo-zombie/google-ai-overviews-llms-not-great/",
       "permanent": true
     },
     {
@@ -290,6 +310,11 @@
     {
       "source": "/martin-splitt-leaves-google.html",
       "destination": "/resources/seo-zombie/martin-splitt-leaves-google/",
+      "permanent": true
+    },
+    {
+      "source": "/moz-vs-ahrefs.html",
+      "destination": "/resources/moz-vs-ahrefs/",
       "permanent": true
     },
     {
@@ -448,6 +473,11 @@
       "permanent": true
     },
     {
+      "source": "/resources/chatgpt-ads-policy-sensitive-topics/",
+      "destination": "/resources/seo-zombie/chatgpt-ads-policy-sensitive-topics/",
+      "permanent": true
+    },
+    {
       "source": "/resources/chatgpt-business-hub-auto-publish/",
       "destination": "/resources/seo-zombie/chatgpt-business-hub-auto-publish/",
       "permanent": true
@@ -460,6 +490,11 @@
     {
       "source": "/resources/gemini-helium-ai-mode/",
       "destination": "/resources/seo-zombie/gemini-helium-ai-mode/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-ai-overviews-llms-not-great/",
+      "destination": "/resources/seo-zombie/google-ai-overviews-llms-not-great/",
       "permanent": true
     },
     {

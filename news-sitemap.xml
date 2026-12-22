@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-ai-overviews-llms-not-great/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T09:00:00+05:00</news:publication_date>
+      <news:title>Google says LLMs "aren't great" at some questions after AI Overviews gave race-based answers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-ads-policy-sensitive-topics/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T09:00:00+05:00</news:publication_date>
+      <news:title>OpenAI bars ChatGPT ads beside sensitive health, legal and financial topics, even when the question is general</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.misherwebmaster.com/resources/seo-zombie/search-console-generative-ai-report/</loc>
     <news:news>
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
@@ -14,7 +30,7 @@
     <news:news>
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T09:00:00+05:00</news:publication_date>
-      <news:title>Google Cloud post said AI answers mean "far fewer" clicks. Then Google deleted it</news:title>
+      <news:title>Google calls its deleted "far fewer people click through" post an "editorial lapse"</news:title>
     </news:news>
   </url>
   <url>
@@ -23,30 +39,6 @@
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T09:00:00+05:00</news:publication_date>
       <news:title>OpenAI launches ChatGPT for Marketing, a plugin that plugs ChatGPT into Ahrefs, HubSpot and Canva</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-rater-guidelines-multi-part-queries/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T09:00:00+05:00</news:publication_date>
-      <news:title>Google's rater guidelines now define "multi-part" queries, and say partial answers fall short</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-ftc-settlement-ai-search-opt-out/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T09:00:00+05:00</news:publication_date>
-      <news:title>Google to pay $1bn in FTC settlement and let schools and parents switch off AI in Search</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-discover-traffic-adapt/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T09:00:00+05:00</news:publication_date>
-      <news:title>Google tells publishers losing Discover traffic to AI formats: adapt</news:title>
     </news:news>
   </url>
 </urlset>
