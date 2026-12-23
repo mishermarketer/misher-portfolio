@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-search-console-mcp-server/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T09:00:00+05:00</news:publication_date>
+      <news:title>Google has a Search Console MCP server that lets AI assistants read your data. It hasn't announced it</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-ai-mode-ads-intentional-discovery/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T09:00:00+05:00</news:publication_date>
+      <news:title>Google plans to test a Sponsored section written by Gemini inside AI answers, WSJ reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-ai-overviews-llms-not-great/</loc>
     <news:news>
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
@@ -15,30 +31,6 @@
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T09:00:00+05:00</news:publication_date>
       <news:title>OpenAI bars ChatGPT ads beside sensitive health, legal and financial topics, even when the question is general</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/search-console-generative-ai-report/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T09:00:00+05:00</news:publication_date>
-      <news:title>Google now shows AI Overview and AI Mode clicks in Search Console and GA4: how to read them</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-cloud-post-fewer-clicks/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T09:00:00+05:00</news:publication_date>
-      <news:title>Google calls its deleted "far fewer people click through" post an "editorial lapse"</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-for-marketing/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T09:00:00+05:00</news:publication_date>
-      <news:title>OpenAI launches ChatGPT for Marketing, a plugin that plugs ChatGPT into Ahrefs, HubSpot and Canva</news:title>
     </news:news>
   </url>
 </urlset>
