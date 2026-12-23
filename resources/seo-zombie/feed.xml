@@ -5,8 +5,30 @@
     <link>https://www.misherwebmaster.com/resources/seo-zombie/</link>
     <description>What really died in SEO, what is still walking and what works now: algorithm updates, AI search and SEO tool news, with what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0500</lastBuildDate>
     <atom:link href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google plans to test a Sponsored section written by Gemini inside AI answers, WSJ reports</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-ai-mode-ads-intentional-discovery/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-ai-mode-ads-intentional-discovery/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>Google is preparing a confidential test of an ad product that would place a Sponsored section, with an explanation written by its Gemini model, inside AI Overviews and AI Mode answers, The Wall Street Journal has reported. The product, called &quot;Intentional Discovery&quot;, is aimed at people who have not yet decided which brand or product they want.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google has a Search Console MCP server that lets AI assistants read your data. It hasn&#x27;t announced it</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-search-console-mcp-server/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-search-console-mcp-server/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>A server run by Google lets AI assistants pull clicks, impressions and other Search Console data directly, including figures for AI Overviews and AI Mode. Google has not announced it, and SEOs who have tested it advise against building on it yet. The server, at searchconsole.googleapis.com/mcp, drew wide attention this week after Christian Amling, founder of 1ClickNinja, described it on LinkedIn, Search Engine Journal and Search Engine Roundtable reported. An X user named Birkhoff had pointed it out a couple of weeks earlier, according to Search Engine Roundtable.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" length="110480" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>
+    </item>
     <item>
       <title>OpenAI bars ChatGPT ads beside sensitive health, legal and financial topics, even when the question is general</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-ads-policy-sensitive-topics/</link>
@@ -195,12 +217,12 @@
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
     </item>
     <item>
-      <title>Google&#x27;s December 2026 core update has been rolling out since December 2</title>
+      <title>Google&#x27;s December 2026 core update: Reddit falls, Yelp and YouTube gain in first data</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/google-december-2026-core-update/</link>
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-december-2026-core-update/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Misher Webmaster</dc:creator>
-      <description>Google&#x27;s December 2026 core update started on December 2, Google confirmed on Wednesday, two weeks after the rollout began. The late notice means the ranking swings many sites have seen this month, including through Google&#x27;s December spam update, came during a core update. At 8:35 a.m. Pacific time on December 16, Google added a line to its Search Status Dashboard: &quot;Released the December 2026 core update on December 2, 2026.&quot; The entry says the rollout &quot;may take up to 3 weeks to complete&quot; and that the update applies to all locations and languages where Google Search is available.</description>
+      <description>Reddit lost about 20% of its US search visibility over the period of Google&#x27;s December 2026 core update, while Yelp gained 55% and YouTube 20%, according to early SISTRIX data published by the SEO consultant Lily Ray. The update ran from December 2 to December 18, although Google only disclosed the start date two weeks in.</description>
       <category>SEO Zombie</category>
       <enclosure url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" length="130570" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>

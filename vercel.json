@@ -148,6 +148,11 @@
       "permanent": true
     },
     {
+      "source": "/content-calendar-template-google-sheets.html",
+      "destination": "/resources/content-calendar-template-google-sheets/",
+      "permanent": true
+    },
+    {
       "source": "/content-marketing-ideas.html",
       "destination": "/resources/content-marketing-ideas/",
       "permanent": true
@@ -188,6 +193,11 @@
       "permanent": true
     },
     {
+      "source": "/google-ai-mode-ads-intentional-discovery.html",
+      "destination": "/resources/seo-zombie/google-ai-mode-ads-intentional-discovery/",
+      "permanent": true
+    },
+    {
       "source": "/google-ai-overviews-llms-not-great.html",
       "destination": "/resources/seo-zombie/google-ai-overviews-llms-not-great/",
       "permanent": true
@@ -225,6 +235,11 @@
     {
       "source": "/google-rater-guidelines-multi-part-queries.html",
       "destination": "/resources/seo-zombie/google-rater-guidelines-multi-part-queries/",
+      "permanent": true
+    },
+    {
+      "source": "/google-search-console-mcp-server.html",
+      "destination": "/resources/seo-zombie/google-search-console-mcp-server/",
       "permanent": true
     },
     {
@@ -343,6 +358,11 @@
       "permanent": true
     },
     {
+      "source": "/semrush-free-trial.html",
+      "destination": "/resources/semrush-free-trial/",
+      "permanent": true
+    },
+    {
       "source": "/semrush-vs-similarweb.html",
       "destination": "/resources/semrush-vs-similarweb/",
       "permanent": true
@@ -428,6 +448,11 @@
       "permanent": true
     },
     {
+      "source": "/what-is-structured-data.html",
+      "destination": "/resources/what-is-structured-data/",
+      "permanent": true
+    },
+    {
       "source": "/work.html",
       "destination": "/work/",
       "permanent": true
@@ -438,13 +463,13 @@
       "permanent": true
     },
     {
-      "source": "/lp/aeo-geo/",
-      "destination": "/lp/aeo-geo-services-in-pakistan/",
+      "source": "/resources/seo-is-dead/",
+      "destination": "/resources/seo-zombie/",
       "permanent": true
     },
     {
-      "source": "/resources/seo-is-dead/",
-      "destination": "/resources/seo-zombie/",
+      "source": "/lp/aeo-geo/",
+      "destination": "/lp/aeo-geo-services-in-pakistan/",
       "permanent": true
     },
     {
@@ -498,6 +523,11 @@
       "permanent": true
     },
     {
+      "source": "/resources/google-ai-mode-ads-intentional-discovery/",
+      "destination": "/resources/seo-zombie/google-ai-mode-ads-intentional-discovery/",
+      "permanent": true
+    },
+    {
       "source": "/resources/google-ai-overviews-llms-not-great/",
       "destination": "/resources/seo-zombie/google-ai-overviews-llms-not-great/",
       "permanent": true
@@ -535,6 +565,11 @@
     {
       "source": "/resources/google-rater-guidelines-multi-part-queries/",
       "destination": "/resources/seo-zombie/google-rater-guidelines-multi-part-queries/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-search-console-mcp-server/",
+      "destination": "/resources/seo-zombie/google-search-console-mcp-server/",
       "permanent": true
     },
     {
