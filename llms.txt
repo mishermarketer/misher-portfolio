@@ -54,6 +54,7 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 ## Search Notes: guides
 
 - [Search Notes: all guides](https://www.misherwebmaster.com/resources/): Search Notes: guides, tool comparisons, notes and free templates on SEO and content strategy from Misher Webmaster.
+- [AI content marketing: a realistic workflow for 2027](https://www.misherwebmaster.com/resources/ai-content-marketing/): AI content marketing without the hype: which workflow steps AI speeds up, what humans must still own, and how to stay inside Google's rules on AI content.
 - [Best SEO tools for small businesses on a budget (2027)](https://www.misherwebmaster.com/resources/best-seo-tools-for-small-businesses/): The best SEO tools for small businesses at $0, under $50 and around $100 a month, with live December 2026 prices and the order to add them in.
 - [17 blog post examples and what makes each one work](https://www.misherwebmaster.com/resources/blog-post-examples/): 17 blog post examples sorted by type, from how-to guides and data studies to essays and postmortems, with the one thing worth copying from each post.
 - [Blog post template: 8 formats you can copy](https://www.misherwebmaster.com/resources/blog-post-template/): A free blog post template with the fields every post needs, plus 8 formats to copy: how-to, list, explainer, comparison and more, for Google Docs or Word.
@@ -77,11 +78,13 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 - [Hreflang canonical rules: using both tags together](https://www.misherwebmaster.com/resources/hreflang-and-canonical/): The hreflang canonical rules that keep language versions indexed: self-referencing canonicals, return links, x-default, and the conflicts that break both tags.
 - [What is influencer content strategy? A plain-English guide](https://www.misherwebmaster.com/resources/influencer-content-strategy/): What is influencer content strategy? How it differs from influencer marketing, what goes into one, the FTC disclosure rules, and a 6-step way to build one.
 - [Keyword research checklist: 15 steps to a keyword map](https://www.misherwebmaster.com/resources/keyword-research-checklist/): A 15-step keyword research checklist that takes you from a seed list to a finished keyword map, plus a free template with every column filled in.
+- [Link building pricing: what links cost and what to avoid](https://www.misherwebmaster.com/resources/link-building-pricing/): Link building pricing by model: per link, packages, retainers and in-house, with price data from vendor pages, two 2026 studies, and the Google rule to know.
 - [Local SEO for small business: the 20 things that matter](https://www.misherwebmaster.com/resources/local-seo-for-small-business/): Local SEO for small business, cut to the 20 tasks that move map rankings: Business Profile, reviews, local pages, citations and tracking. Plus what to skip.
 - [Content strategy SEO: plan content that ranks and converts](https://www.misherwebmaster.com/resources/seo-content-strategy/): A content strategy SEO plan in 7 steps: pick topics, score keywords, map clusters, brief, publish and refresh. Includes a free template and a scoring model.
 - [SEO for small business: a do-it-yourself guide](https://www.misherwebmaster.com/resources/seo-for-small-business/): SEO for small business without an agency budget: what to fix first, the free Google tools to use, and how to tell if it's working. A plain-English plan.
 - [SEO report dashboard in Looker Studio: free template](https://www.misherwebmaster.com/resources/seo-report-dashboard/): Build a free SEO report dashboard in Looker Studio with Search Console and GA4 data. Step-by-step setup, the exact charts to add, and a template you can copy.
 - [SEO report template: free monthly sheet with examples](https://www.misherwebmaster.com/resources/seo-report-template/): A free SEO report template with every field filled in for an example month, where each number comes from in Search Console and GA4, and a sample summary.
+- [Sitemap example files to copy, plus a free template](https://www.misherwebmaster.com/resources/sitemap-examples/): A sitemap example for every common case: a basic XML file, a sitemap index, an image sitemap and a text file, with Google's rules and a free planning template.
 - [Technical SEO vs on page SEO: what each covers](https://www.misherwebmaster.com/resources/technical-seo-vs-on-page-seo/): Technical SEO vs on page SEO, explained in plain English: what each layer covers, which to fix first, and a starter checklist for both you can run today.
 - [Types of backlinks: which ones actually move rankings](https://www.misherwebmaster.com/resources/types-of-backlinks/): The types of backlinks ranked by SEO value: editorial, PR, resource, guest, directory and paid links, plus how nofollow, sponsored and ugc change them.
 - [What are backlinks in SEO? How they work and how to get them](https://www.misherwebmaster.com/resources/what-are-backlinks/): What are backlinks in SEO, why does Google still count them, and how do you earn good ones without risking a penalty? A plain-English guide with a checklist.
@@ -111,6 +114,8 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 ## SEO Zombie: news
 
 - [SEO Zombie: all news](https://www.misherwebmaster.com/resources/seo-zombie/): SEO is dead, or so the headlines say. SEO Zombie tracks what really died, what is still walking and what works now: algorithm updates, AI search and tool news, with what to do next.
+- [Fender's agents.md told AI agents to skip its dealers](https://www.misherwebmaster.com/resources/seo-zombie/fender-agents-md-ai-shopping/): Fender changed its agents.md file after it told AI shopping agents to buy direct, not from dealers. What it said, what Google's rules cover and what to check.
+- [Publishers sell AI visibility: what Google's rules say](https://www.misherwebmaster.com/resources/seo-zombie/publishers-selling-ai-visibility/): The Atlantic, People Inc. and Time are selling brands a route into AI answers. What each one offers, what the evidence shows and what Google's rules say.
 - [Google AI Mode ads: Gemini-written "Sponsored" test reported](https://www.misherwebmaster.com/resources/seo-zombie/google-ai-mode-ads-intentional-discovery/): Google is planning a test of "Intentional Discovery", a Sponsored section with a Gemini-written pitch inside AI Overviews and AI Mode, the WSJ reports.
 - [Google Search Console MCP server is live but unannounced](https://www.misherwebmaster.com/resources/seo-zombie/google-search-console-mcp-server/): A Google-run Search Console MCP server lets AI assistants read your clicks, impressions and AI data. What it returns, how to connect and why to be careful.
 - [ChatGPT ads policy: no ads beside sensitive topics](https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-ads-policy-sensitive-topics/): OpenAI's ad policy 1.8 keeps ChatGPT ads away from sensitive health, legal and financial topics, even when a question is general. What changed and what to do.
@@ -136,14 +141,15 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 ## Optional
 
 - [Privacy Policy](https://www.misherwebmaster.com/privacy/)
-- [Search Notes: page 2 of 9](https://www.misherwebmaster.com/resources/page/2/)
-- [Search Notes: page 3 of 9](https://www.misherwebmaster.com/resources/page/3/)
-- [Search Notes: page 4 of 9](https://www.misherwebmaster.com/resources/page/4/)
-- [Search Notes: page 5 of 9](https://www.misherwebmaster.com/resources/page/5/)
-- [Search Notes: page 6 of 9](https://www.misherwebmaster.com/resources/page/6/)
-- [Search Notes: page 7 of 9](https://www.misherwebmaster.com/resources/page/7/)
-- [Search Notes: page 8 of 9](https://www.misherwebmaster.com/resources/page/8/)
-- [Search Notes: page 9 of 9](https://www.misherwebmaster.com/resources/page/9/)
+- [Search Notes: page 10 of 10](https://www.misherwebmaster.com/resources/page/10/)
+- [Search Notes: page 2 of 10](https://www.misherwebmaster.com/resources/page/2/)
+- [Search Notes: page 3 of 10](https://www.misherwebmaster.com/resources/page/3/)
+- [Search Notes: page 4 of 10](https://www.misherwebmaster.com/resources/page/4/)
+- [Search Notes: page 5 of 10](https://www.misherwebmaster.com/resources/page/5/)
+- [Search Notes: page 6 of 10](https://www.misherwebmaster.com/resources/page/6/)
+- [Search Notes: page 7 of 10](https://www.misherwebmaster.com/resources/page/7/)
+- [Search Notes: page 8 of 10](https://www.misherwebmaster.com/resources/page/8/)
+- [Search Notes: page 9 of 10](https://www.misherwebmaster.com/resources/page/9/)
 - [SEO Zombie: page 2 of 3](https://www.misherwebmaster.com/resources/seo-zombie/page/2/)
 - [SEO Zombie: page 3 of 3](https://www.misherwebmaster.com/resources/seo-zombie/page/3/)
 - [Terms of Use](https://www.misherwebmaster.com/terms/)

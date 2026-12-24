@@ -5,8 +5,30 @@
     <link>https://www.misherwebmaster.com/resources/seo-zombie/</link>
     <description>What really died in SEO, what is still walking and what works now: algorithm updates, AI search and SEO tool news, with what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0500</lastBuildDate>
     <atom:link href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fender drops instructions telling AI shopping agents to buy direct, not from dealers</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/fender-agents-md-ai-shopping/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/fender-agents-md-ai-shopping/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>Guitar maker Fender has changed a file on its website that told AI shopping agents to buy from its own store and not from dealers. A YouTuber called it prompt injection. Fender disputes that it tried to control what AI tools recommend. The instructions sat in agents.md, a file that tells AI agents how to deal with an online store. A copy archived on December 14 said the customer buys directly from Fender, &quot;not from dealer or marketplace listings,&quot; Search Engine Journal reported. It also told agents to show Fender models first if the shopper had not named a brand.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Publishers are selling brands a place in AI answers. SEOs expect Google to push back</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/publishers-selling-ai-visibility/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/publishers-selling-ai-visibility/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>The Atlantic, People Inc. and Time are offering advertisers ways to appear in answers from AI search tools. Two well-known SEOs predict that Google will treat some of this as spam. Google has announced nothing of the kind. The Atlantic has built a service with the AI company ProRata to make its advertisers&#x27; branded content more visible in AI answer engines, Adweek reported. It plans to pitch the service to new and renewing advertisers in 2027, chief revenue officer Alice McKown told the publication.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
     <item>
       <title>Google plans to test a Sponsored section written by Gemini inside AI answers, WSJ reports</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/google-ai-mode-ads-intentional-discovery/</link>
