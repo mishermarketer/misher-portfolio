@@ -592,6 +592,17 @@ def author_schema(post):
     return person
 
 
+def author_links(au):
+    """Profile chips for the "Written by" box. Plain followed links: never add
+    nofollow, ugc or sponsored here."""
+    out = []
+    for text, url in au.get("card_links", au["links"]):
+        icon = next((i for host, i in LINK_ICONS.items() if host in url), "link")
+        ext = "" if url.endswith(".html") else ' target="_blank" rel="noopener"'
+        out.append(f'<a class="chip" href="{url}"{ext}><span class="ico sm" data-icon="{icon}"></span>{escape(text)}</a>')
+    return "\n            ".join(out)
+
+
 def short(h1):
     return re.split(r"[:?]", h1)[0].strip()
 
@@ -607,8 +618,6 @@ def write_post(post, posts, live):
     au = author_of(post)
     first = au["name"].split()[0]
     card = au.get("card") or re.split(r"(?<=[.:])\s", au["bio"])[0]
-    extra = ('\n          <a class="more" href="case-writing.html">Read my writing samples →</a>'
-             if au["slug"] == "zahida-misher" else "")
     zombie = f'<a href="{NEWS_SLUG}.html">SEO Zombie</a><span>›</span>' if post["cat"] == "news" else ""
     dated = f'<time datetime="{post["published"]}">{post["date_label"]}</time>'
     if post.get("updated_label"):
@@ -658,9 +667,12 @@ def write_post(post, posts, live):
         <img src="assets/authors/{au["slug"]}.jpg" alt="">
         <div>
           <p class="eyebrow" style="margin-bottom: 6px">Written by</p>
-          <h3>{escape(au["name"])}</h3>
+          <h3><a href="authors.html#{au["slug"]}">{escape(au["name"])}</a></h3>
           <p class="muted">{escape(card)}</p>
-          <a class="more" href="authors.html#{au["slug"]}">More about {escape(first)} →</a>{extra}
+          <div class="author-links">
+            {author_links(au)}
+            <a class="chip all" href="authors.html#{au["slug"]}">All pieces by {escape(first)} →</a>
+          </div>
         </div>
       </div>
     </article>
@@ -1233,6 +1245,9 @@ def write_news(P):
 # The authors shelf (/authors/). Each author is a book: spine on the shelf,
 # bio on the first page, their posts as a table of contents after it.
 # A post's author comes from "author" in its brief (default: zahida-misher).
+# "links" show in the author's book; "card_links" replaces them in the blog
+# "Written by" box where the two should differ.
+LINK_ICONS = {"linkedin.com": "linkedin", "//x.com": "xlogo", "instagram.com": "instagram"}
 AUTHORS = [
     {"slug": "zahida-misher", "name": "Misher Webmaster", "niche": "SEO, content & growth", "color": "lilac",
      "role": "SEO, content and growth marketer",
@@ -1244,6 +1259,9 @@ AUTHORS = [
      "card": "SEO Content Manager at ImagineArt. I build topical authority and the content systems that keep it growing.",
      "links": [("More about Misher", "about.html"), ("LinkedIn", "https://www.linkedin.com/in/misher/"),
                ("X", "https://x.com/ZahidaMisher"), ("Instagram", "https://www.instagram.com/misherwebmaster/")],
+     "card_links": [("LinkedIn", "https://www.linkedin.com/in/misher/"), ("Portfolio", "work.html"),
+                    ("Writing samples", "case-writing.html"), ("X", "https://x.com/ZahidaMisher"),
+                    ("Instagram", "https://www.instagram.com/misherwebmaster/")],
      "same_as": ["https://www.linkedin.com/in/misher/", "https://x.com/ZahidaMisher",
                  "https://www.instagram.com/misherwebmaster/", "https://www.loop11.com/author/zahida-misher/", "https://www.imagine.art/authors/zahida-misher"]},
     {"slug": "nauman-chaudhry", "name": "Nauman Chaudhry", "niche": "Product engineering", "color": "ink",
@@ -1255,6 +1273,7 @@ AUTHORS = [
             "next developer never has to guess.",
      "knows": ["Product engineering", "Next.js", "React", "Node.js", "AI products"],
      "links": [("naumanchaudhry.me", "https://www.naumanchaudhry.me/about")],
+     "card_links": [("Portfolio", "https://www.naumanchaudhry.me/about")],
      "same_as": ["https://www.naumanchaudhry.me/about"]},
     {"slug": "shayan-shahzad", "name": "Shayan Shahzad", "niche": "Organic growth & SEO", "color": "gold",
      "role": "Organic growth and SEO specialist",
@@ -1264,7 +1283,8 @@ AUTHORS = [
             "Google and in LLM answers alike. Based in Karachi, with a habit of asking LinkedIn the questions "
             "everyone else is quietly thinking.",
      "knows": ["SEO", "Organic growth", "Content writing", "AI search"],
-     "links": [("LinkedIn", "https://www.linkedin.com/in/shayan-shahzad1/")],
+     "links": [("LinkedIn", "https://www.linkedin.com/in/shayan-shahzad1/"),
+               ("clautomate.com", "https://clautomate.com/")],
      "same_as": ["https://www.linkedin.com/in/shayan-shahzad1/"]},
     {"slug": "jazib-ali", "name": "Jazib Ali", "niche": "Creative tech & VFX", "color": "amber",
      "role": "Creative technologist and director",
@@ -1273,7 +1293,8 @@ AUTHORS = [
             "from music films and projection mapping to realtime visuals, 3D and VFX, including stage visuals for "
             "Coachella 2025. Half art, half engineering: build the setup, then perform it.",
      "knows": ["VFX", "Motion design", "Realtime visuals", "Projection mapping", "Generative pipelines"],
-     "links": [("jazibali360.com", "https://jazibali360.com/")], "same_as": ["https://jazibali360.com/"]},
+     "links": [("jazibali360.com", "https://jazibali360.com/")],
+     "card_links": [("Portfolio", "https://jazibali360.com/")], "same_as": ["https://jazibali360.com/"]},
     {"slug": "iqra-asghar", "name": "Iqra Asghar", "niche": "Tips, client work & news", "color": "rose",
      "role": "Content writer and freelance SEO copywriter",
      "bio": "Iqra Asghar has written for clients since 2020: six years of freelance web content and SEO copy "

@@ -585,8 +585,11 @@ img.portrait { width: 100%; height: auto; object-fit: cover; }
 .author-card img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
 .author-card h3 { font-size: 26px; margin-bottom: 6px; }
 .author-card p.muted { font-size: 15px; margin-bottom: 8px; }
-.author-card .more { font-size: 14px; font-weight: 700; color: var(--amber); text-decoration: none; }
-.author-card .more + .more { margin-left: 16px; }
+.author-card h3 a { color: inherit; text-decoration: none; }
+.author-card h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.author-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.author-links .chip { min-height: 40px; padding: 6px 14px; font-size: 14px; }
+.author-links .chip.all { border: 1px dashed rgba(255, 255, 255, .25); background: none; box-shadow: none; color: var(--amber); }
 
 .side { padding: 22px; }
 .side .eyebrow { margin-bottom: 14px; }
@@ -897,7 +900,7 @@ a.chip { text-decoration: none; }
 .b-page h3 { font-size: 28px; margin: 0 0 18px; color: #1B181D; }
 .b-page p { font-size: 15px; line-height: 1.6; margin: 0 0 12px; }
 .b-page .pg { min-height: 100%; }
-.pg-bio img { display: block; width: 100%; height: clamp(96px, calc(var(--H) - 390px), 240px); object-fit: cover; object-position: 50% 30%; border-radius: 12px; margin-bottom: 18px; }
+.pg-bio img { display: block; width: 100%; height: clamp(96px, calc(var(--H) - 440px), 240px); object-fit: cover; object-position: 50% 30%; border-radius: 12px; margin-bottom: 18px; }
 .pg-links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 .b-page a { color: #860E4E; font-weight: 600; text-decoration: none; }
 .b-page a:hover { text-decoration: underline; }
