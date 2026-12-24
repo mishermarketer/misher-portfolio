@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/publishers-selling-ai-visibility/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T09:00:00+05:00</news:publication_date>
+      <news:title>Publishers are selling brands a place in AI answers. SEOs expect Google to push back</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/fender-agents-md-ai-shopping/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T09:00:00+05:00</news:publication_date>
+      <news:title>Fender drops instructions telling AI shopping agents to buy direct, not from dealers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-search-console-mcp-server/</loc>
     <news:news>
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
@@ -15,22 +31,6 @@
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T09:00:00+05:00</news:publication_date>
       <news:title>Google plans to test a Sponsored section written by Gemini inside AI answers, WSJ reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-ai-overviews-llms-not-great/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T09:00:00+05:00</news:publication_date>
-      <news:title>Google says LLMs "aren't great" at some questions after AI Overviews gave race-based answers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-ads-policy-sensitive-topics/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T09:00:00+05:00</news:publication_date>
-      <news:title>OpenAI bars ChatGPT ads beside sensitive health, legal and financial topics, even when the question is general</news:title>
     </news:news>
   </url>
 </urlset>

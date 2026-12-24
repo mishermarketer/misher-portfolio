@@ -48,6 +48,11 @@
       "permanent": true
     },
     {
+      "source": "/ai-content-marketing.html",
+      "destination": "/resources/ai-content-marketing/",
+      "permanent": true
+    },
+    {
       "source": "/authors.html",
       "destination": "/authors/",
       "permanent": true
@@ -188,6 +193,11 @@
       "permanent": true
     },
     {
+      "source": "/fender-agents-md-ai-shopping.html",
+      "destination": "/resources/seo-zombie/fender-agents-md-ai-shopping/",
+      "permanent": true
+    },
+    {
       "source": "/gemini-helium-ai-mode.html",
       "destination": "/resources/seo-zombie/gemini-helium-ai-mode/",
       "permanent": true
@@ -313,6 +323,11 @@
       "permanent": true
     },
     {
+      "source": "/link-building-pricing.html",
+      "destination": "/resources/link-building-pricing/",
+      "permanent": true
+    },
+    {
       "source": "/link-building-tools.html",
       "destination": "/resources/link-building-tools/",
       "permanent": true
@@ -340,6 +355,11 @@
     {
       "source": "/privacy.html",
       "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/publishers-selling-ai-visibility.html",
+      "destination": "/resources/seo-zombie/publishers-selling-ai-visibility/",
       "permanent": true
     },
     {
@@ -400,6 +420,11 @@
     {
       "source": "/seo-zombie.html",
       "destination": "/resources/seo-zombie/",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap-examples.html",
+      "destination": "/resources/sitemap-examples/",
       "permanent": true
     },
     {
@@ -518,6 +543,11 @@
       "permanent": true
     },
     {
+      "source": "/resources/fender-agents-md-ai-shopping/",
+      "destination": "/resources/seo-zombie/fender-agents-md-ai-shopping/",
+      "permanent": true
+    },
+    {
       "source": "/resources/gemini-helium-ai-mode/",
       "destination": "/resources/seo-zombie/gemini-helium-ai-mode/",
       "permanent": true
@@ -595,6 +625,11 @@
     {
       "source": "/resources/newsweek-openai-lawsuit/",
       "destination": "/resources/seo-zombie/newsweek-openai-lawsuit/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/publishers-selling-ai-visibility/",
+      "destination": "/resources/seo-zombie/publishers-selling-ai-visibility/",
       "permanent": true
     },
     {
