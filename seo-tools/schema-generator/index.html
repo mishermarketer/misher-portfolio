@@ -88,13 +88,13 @@
       <table class="tbl">
         <thead><tr><th>Type</th><th>Use it on</th><th>What it can show in Google</th></tr></thead>
         <tbody>
-          <tr><td><strong><a href="/?type=Organization">Organization</a></strong></td><td>Your homepage or About page</td><td>Logo and details in the knowledge panel</td></tr>
-          <tr><td><strong><a href="/?type=LocalBusiness">LocalBusiness</a></strong></td><td>Homepage or location pages of a business with an address</td><td>Hours, address and phone in local results</td></tr>
-          <tr><td><strong><a href="/?type=Person">Person</a></strong></td><td>An author, founder or consultant’s profile page</td><td>Helps connect the person to their work and profiles</td></tr>
-          <tr><td><strong><a href="/?type=Article">Article</a></strong></td><td>Blog posts, news and guides</td><td>Headline, image and date in Top Stories and Discover</td></tr>
-          <tr><td><strong><a href="/?type=FAQPage">FAQPage</a></strong></td><td>Pages with a real list of questions and answers</td><td>Rich results only for government and health sites; still read by AI tools</td></tr>
-          <tr><td><strong><a href="/?type=Product">Product</a></strong></td><td>A page selling one product</td><td>Price, stock and review stars</td></tr>
-          <tr><td><strong><a href="/?type=BreadcrumbList">BreadcrumbList</a></strong></td><td>Any page below the homepage</td><td>A readable path instead of the raw URL</td></tr>
+          <tr><td><strong><a href="#Organization">Organization</a></strong></td><td>Your homepage or About page</td><td>Logo and details in the knowledge panel</td></tr>
+          <tr><td><strong><a href="#LocalBusiness">LocalBusiness</a></strong></td><td>Homepage or location pages of a business with an address</td><td>Hours, address and phone in local results</td></tr>
+          <tr><td><strong><a href="#Person">Person</a></strong></td><td>An author, founder or consultant’s profile page</td><td>Helps connect the person to their work and profiles</td></tr>
+          <tr><td><strong><a href="#Article">Article</a></strong></td><td>Blog posts, news and guides</td><td>Headline, image and date in Top Stories and Discover</td></tr>
+          <tr><td><strong><a href="#FAQPage">FAQPage</a></strong></td><td>Pages with a real list of questions and answers</td><td>Rich results only for government and health sites; still read by AI tools</td></tr>
+          <tr><td><strong><a href="#Product">Product</a></strong></td><td>A page selling one product</td><td>Price, stock and review stars</td></tr>
+          <tr><td><strong><a href="#BreadcrumbList">BreadcrumbList</a></strong></td><td>Any page below the homepage</td><td>A readable path instead of the raw URL</td></tr>
         </tbody>
       </table>
     </div>
@@ -300,7 +300,16 @@
   document.getElementById('copy').addEventListener('click', function (e) { MT.copy(out.textContent, e.currentTarget); });
   var start = new URLSearchParams(location.search).get('type');
   if (start && TYPES[start]) typeSel.value = start;
-  draw();
+  // The type table links to #Organization etc. A fragment, unlike ?type=, doesn't create a duplicate URL for Google.
+  function fromHash() {
+    var t = location.hash.slice(1);
+    if (!Object.prototype.hasOwnProperty.call(TYPES, t)) return false;
+    typeSel.value = t; draw();
+    window.scrollTo({ top: Math.max(0, typeSel.getBoundingClientRect().top + window.scrollY - 140) });
+    return true;
+  }
+  window.addEventListener('hashchange', fromHash);
+  if (!fromHash()) draw();
 })();
 </script>
 </body>
