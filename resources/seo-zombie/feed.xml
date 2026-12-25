@@ -5,8 +5,30 @@
     <link>https://www.misherwebmaster.com/resources/seo-zombie/</link>
     <description>What really died in SEO, what is still walking and what works now: algorithm updates, AI search and SEO tool news, with what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:45:00 +0500</lastBuildDate>
     <atom:link href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI explains how ChatGPT search ranks results, and how Memory changes them</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-search-ranking-memory/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-search-ranking-memory/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:45:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>OpenAI has published a help page naming three factors that influence ChatGPT search results: relevance, recency and intent. It also says that ChatGPT&#x27;s Memory can change what gets searched for, so two people asking the same question may not see the same sources. The page appeared shortly before December 24, when Search Engine Roundtable reported on it. It gives no weights and no technical detail, but it is the clearest account OpenAI has given of how personal information shapes a search.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google says it will take down the Search Console MCP server that SEOs found</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-search-console-mcp-takedown/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-search-console-mcp-takedown/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:45:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>A Google server that lets AI assistants read Search Console data &quot;will be taken down&quot;, John Mueller of Google said on December 24. It was still answering requests when we checked a day later. Google has given no date and no promise of a replacement. Mueller, who works on Google&#x27;s Search Relations team, confirmed the plan in a short reply on Bluesky to Barry Schwartz of Search Engine Roundtable: &quot;Yes, it will be taken down.&quot;</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" length="110480" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>
+    </item>
     <item>
       <title>Fender drops instructions telling AI shopping agents to buy direct, not from dealers</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/fender-agents-md-ai-shopping/</link>
@@ -46,7 +68,7 @@
       <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-search-console-mcp-server/</guid>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0500</pubDate>
       <dc:creator>Iqra Asghar</dc:creator>
-      <description>A server run by Google lets AI assistants pull clicks, impressions and other Search Console data directly, including figures for AI Overviews and AI Mode. Google has not announced it, and SEOs who have tested it advise against building on it yet. The server, at searchconsole.googleapis.com/mcp, drew wide attention this week after Christian Amling, founder of 1ClickNinja, described it on LinkedIn, Search Engine Journal and Search Engine Roundtable reported. An X user named Birkhoff had pointed it out a couple of weeks earlier, according to Search Engine Roundtable.</description>
+      <description>A server run by Google lets AI assistants pull clicks, impressions and other Search Console data directly, including figures for AI Overviews and AI Mode. Google has not announced it, and SEOs who have tested it advise against building on it yet. Update, December 26: Google&#x27;s John Mueller has since said the server will be taken down. Read the follow-up.</description>
       <category>SEO Zombie</category>
       <enclosure url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" length="110480" type="image/jpeg"/>
       <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>

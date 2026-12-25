@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PTXSNM7Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google tag -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zuqv2eaqau");
+</script>
+<!-- End Microsoft Clarity -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content marketing metrics: what to track and what to skip</title>
+<meta name="description" content="The content marketing metrics worth tracking at each stage, where to find them in GA4 and Search Console, how to turn them into KPIs, and which numbers mislead.">
+<link rel="canonical" href="https://www.misherwebmaster.com/resources/content-marketing-metrics/">
+<link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Fonts --><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript><!-- End fonts -->
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Content marketing metrics that show whether content works", "description": "The content marketing metrics worth tracking at each stage, where to find them in GA4 and Search Console, how to turn them into KPIs, and which numbers mislead.", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "image": "https://www.misherwebmaster.com/assets/covers/content-marketing-metrics.jpg", "author": {"@type": "Person", "name": "Shayan Shahzad", "url": "https://www.misherwebmaster.com/authors/#shayan-shahzad", "sameAs": ["https://www.linkedin.com/in/shayan-shahzad1/"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.misherwebmaster.com/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.misherwebmaster.com/resources/"}, {"@type": "ListItem", "position": 3, "name": "Content marketing metrics that show whether content works"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are the most important content marketing metrics?", "acceptedAnswer": {"@type": "Answer", "text": "The ones tied to your goal. For most businesses that means key events such as sign-ups or demo requests from content pages, supported by organic clicks and engaged sessions. Reach metrics explain why results moved, but conversions and pipeline show whether the content is worth the money spent on it."}}, {"@type": "Question", "name": "What are content marketing KPIs?", "acceptedAnswer": {"@type": "Answer", "text": "They're the few metrics you've agreed will judge the content program, each with a baseline, a target and a deadline. A good KPI might be \"grow audit inquiries from blog pages from 4 to 10 a month by the end of Q2\". Track many metrics, but report on three or fewer KPIs."}}, {"@type": "Question", "name": "How do you measure content marketing ROI?", "acceptedAnswer": {"@type": "Answer", "text": "Compare what content produces with what it costs. Track leads, pipeline or revenue from visitors whose landing page was a content page, using GA4 key events and your CRM, then divide content costs (writing, design, tools, promotion) by leads to get cost per lead, or divide revenue by content costs to get the return per dollar spent."}}, {"@type": "Question", "name": "Is bounce rate still a useful metric?", "acceptedAnswer": {"@type": "Answer", "text": "Less than it was. In GA4, bounce rate is the percentage of sessions that were not engaged, the inverse of engagement rate. A session counts as engaged after more than 10 seconds, a key event, or two page views. Use engagement rate and key events instead, and don't compare GA4 bounce rates with older benchmarks."}}, {"@type": "Question", "name": "Which tools do you need to track content performance?", "acceptedAnswer": {"@type": "Answer", "text": "Google Search Console for search visibility and clicks, Google Analytics 4 for engagement and key events, and your CRM or email platform for leads and revenue. Link Search Console to GA4 so search data appears next to on-site behavior. Paid tools help with rankings and competitors but aren't needed to start."}}]}]}</script>
+</head>
+<body data-page="post">
+<nav class="nav" aria-label="Main" data-static><a href="/seo-tools/" aria-label="Free SEO tools"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources" aria-current="page"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+<main class="wrap wide">
+
+  <header class="card post-hero reveal" data-no-tilt>
+    <div class="post-hero-text">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/resources/">Resources</a><span>›</span><span aria-current="page">Content marketing metrics that show whether content works</span></nav>
+      <h1>Content marketing metrics that show whether content works</h1>
+      <p class="dek">The content marketing metrics worth tracking at each stage, where to find them in GA4 and Search Console, how to turn them into KPIs, and which numbers mislead.</p>
+      <a class="btn hero-cta-btn" href="/contact/"><span>Set up my content metrics</span><span class="arrow" aria-hidden="true">→</span></a>
+      <div class="byline">
+        <img src="/assets/authors/shayan-shahzad.jpg" alt="" srcset="/assets/authors/shayan-shahzad-256w.webp 256w, /assets/authors/shayan-shahzad-640w.webp 640w" sizes="72px">
+        <span><strong><a href="/authors/#shayan-shahzad">Shayan Shahzad</a></strong></span>
+        <span class="dot">·</span><span><time datetime="2026-12-26">26 Dec 2026</time></span>
+        <span class="dot">·</span><span>7 min read</span>
+      </div>
+    </div>
+    <div class="post-hero-art thumb"><img class="art" src="/assets/covers/content-marketing-metrics.jpg" alt="" srcset="/assets/covers/content-marketing-metrics-400w.webp 400w, /assets/covers/content-marketing-metrics-640w.webp 640w, /assets/covers/content-marketing-metrics-960w.webp 960w, /assets/covers/content-marketing-metrics-1376w.webp 1376w" sizes="(max-width: 900px) 82vw, 640px" fetchpriority="high"></div>
+  </header>
+
+  <div class="post-layout">
+    <aside class="toc-wrap">
+      <nav class="card toc" aria-label="On this page" data-no-tilt data-toc>
+        <p class="eyebrow">On this page</p>
+        <ol>
+          <li><a href="#what-is-the-difference-between-a-metric-and-a-kpi">What is the difference between a metric and a KPI?</a></li>
+          <li><a href="#which-content-marketing-metrics-should-you-track">Which content marketing metrics should you track?</a></li>
+          <li><a href="#how-do-you-pick-kpis-for-your-goal">How do you pick KPIs for your goal?</a></li>
+          <li><a href="#which-metrics-mislead">Which metrics mislead?</a></li>
+          <li><a href="#how-often-should-you-report">How often should you report?</a></li>
+          <li><a href="#what-to-measure-from-monday">What to measure from Monday</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ol>
+        <div class="toc-progress" aria-hidden="true"><span data-progress></span></div>
+      </nav>
+    </aside>
+
+    <article class="card article reveal" data-no-tilt>
+<p class="lede">A blog post can hit 10,000 views and produce nothing. Another can get 300 visits and bring in three customers. If your report only shows the first number, you'll keep making the wrong kind of post.</p>
+<p>That's the problem with most lists of content marketing metrics: they treat every number as equally useful. They aren't. Some tell you people found the content, some tell you they read it, and only a few tell you it moved the business.</p>
+<p>This guide sorts the metrics into four levels, shows where to find each one in Google Analytics 4 and Search Console, explains how to turn them into KPIs for your goal, and flags the numbers that look good and mean little. Measurement is the last step in a plan that starts with a <a href="/resources/what-is-a-content-calendar/">content calendar</a>, so set that up first if you haven't.</p>
+<p class="post-cta"><a class="btn" href="/seo-services/content/"><span>Get a content measurement plan</span></a></p>
+<h2 id="what-is-the-difference-between-a-metric-and-a-kpi">What is the difference between a metric and a KPI?</h2>
+<p>A metric is any number you can measure. A KPI is the small set of metrics you've agreed will decide whether the content is working, each with a target and a deadline. You might track 20 metrics and report on three KPIs.</p>
+<p>Good <strong>content marketing KPIs</strong> have three parts: the metric, the target, and the time frame. "Organic sessions" is a metric. "Grow organic sessions to the blog from 2,000 to 3,000 a month by June" is a KPI. The difference matters because a KPI forces a decision: if you miss it, something in the plan changes.</p>
+<p>Pick KPIs from your goal, not from what your tools show by default. A content program built to generate demo requests shouldn't be judged on social likes, and a brand awareness push shouldn't be judged on last-click sales. Your wider <a href="/resources/content-strategy/">content strategy</a> should already name the goal; the KPIs just make it measurable.</p>
+<h2 id="which-content-marketing-metrics-should-you-track">Which content marketing metrics should you track?</h2>
+<p>Track a few metrics at each of four levels: reach, engagement, conversion and business impact. Reach and engagement explain why something worked; conversion and business impact tell you whether it did.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Metric</th>
+<th>What it tells you</th>
+<th>Where to find it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reach</td>
+<td>Impressions in Google Search</td>
+<td>How often your pages appeared in results</td>
+<td>Search Console, Performance</td>
+</tr>
+<tr>
+<td>Reach</td>
+<td>Clicks and CTR from Google</td>
+<td>Whether searchers chose your result</td>
+<td>Search Console, Performance</td>
+</tr>
+<tr>
+<td>Reach</td>
+<td>Organic sessions</td>
+<td>Visits from organic search</td>
+<td>GA4, Traffic acquisition</td>
+</tr>
+<tr>
+<td>Engagement</td>
+<td>Engaged sessions</td>
+<td>Visits that went past a quick glance</td>
+<td>GA4, Traffic acquisition</td>
+</tr>
+<tr>
+<td>Engagement</td>
+<td>Engagement rate</td>
+<td>Share of sessions that were engaged</td>
+<td>GA4, add to any detail report (needs Editor access)</td>
+</tr>
+<tr>
+<td>Engagement</td>
+<td>Returning users</td>
+<td>Whether people come back</td>
+<td>GA4, User acquisition or Retention</td>
+</tr>
+<tr>
+<td>Conversion</td>
+<td>Key events</td>
+<td>Sign-ups, demo requests, downloads, purchases</td>
+<td>GA4, any report with key events</td>
+</tr>
+<tr>
+<td>Conversion</td>
+<td>Key event rate by landing page</td>
+<td>Which posts turn readers into leads</td>
+<td>GA4, Landing page report: key events divided by sessions</td>
+</tr>
+<tr>
+<td>Business</td>
+<td>Leads, pipeline or revenue from content</td>
+<td>Whether content pays for itself</td>
+<td>Your CRM, matched to landing pages</td>
+</tr>
+<tr>
+<td>Business</td>
+<td>Cost per lead from content</td>
+<td>Efficiency against other channels</td>
+<td>Content spend divided by content leads</td>
+</tr>
+</tbody>
+</table></div>
+<p>A few definitions worth knowing, straight from the source.</p>
+<p>In Search Console's <a href="https://support.google.com/webmasters/answer/7576553?hl=en" target="_blank" rel="noopener">Performance report</a>, clicks count times someone clicked through to your site from Google, impressions count times your site appeared in results, and CTR is clicks divided by impressions.</p>
+<p>In GA4, Google's <a href="https://support.google.com/analytics/answer/12195621?hl=en" target="_blank" rel="noopener">engagement help page</a> defines an engaged session as one that lasts longer than 10 seconds, has a key event, or has two or more page or screen views. Engagement rate is the percentage of engaged sessions, and bounce rate is the percentage of sessions that were not engaged. That's a different bounce rate from the one older guides describe, so don't compare old benchmarks with new numbers.</p>
+<p>Key events are how GA4 counts conversions, and they only exist if you set them up. You <a href="https://support.google.com/analytics/answer/13128484?hl=en" target="_blank" rel="noopener">mark an event as a key event</a> under Admin, then Data display, then Events, by clicking the star next to it. Standard properties allow up to 30.</p>
+<p class="post-cta"><a class="btn" href="/contact/"><span>Book a content review</span></a></p>
+<h2 id="how-do-you-pick-kpis-for-your-goal">How do you pick KPIs for your goal?</h2>
+<p>Start with the business goal, pick one primary KPI from the level that matches it, and add one or two supporting metrics that explain movement. Three numbers per goal is plenty.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Primary KPI</th>
+<th>Supporting metrics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Grow search traffic</td>
+<td>Organic clicks to target pages</td>
+<td>Impressions, average position for target queries</td>
+</tr>
+<tr>
+<td>Build an audience</td>
+<td>Newsletter sign-ups from content</td>
+<td>Returning users, engaged sessions</td>
+</tr>
+<tr>
+<td>Generate leads</td>
+<td>Key events (form fills, demo requests) from content pages</td>
+<td>Key event rate by landing page, organic sessions</td>
+</tr>
+<tr>
+<td>Support sales</td>
+<td>Pipeline from leads whose first page was content</td>
+<td>Leads, sales cycle length</td>
+</tr>
+<tr>
+<td>Brand awareness</td>
+<td>Branded search clicks in Search Console</td>
+<td>Impressions, direct traffic trend</td>
+</tr>
+</tbody>
+</table></div>
+<p>Then write each KPI on a one-line card your whole team can see:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Goal</td>
+<td>Generate leads for the SEO audit service</td>
+</tr>
+<tr>
+<td>KPI</td>
+<td>Audit inquiries from blog landing pages</td>
+</tr>
+<tr>
+<td>Baseline</td>
+<td>4 a month (last quarter's average)</td>
+</tr>
+<tr>
+<td>Target</td>
+<td>10 a month</td>
+</tr>
+<tr>
+<td>Deadline</td>
+<td>End of Q2</td>
+</tr>
+<tr>
+<td>Source</td>
+<td>GA4 key event "generate_lead", landing page dimension</td>
+</tr>
+<tr>
+<td>Owner</td>
+<td>Content lead</td>
+</tr>
+<tr>
+<td>Review</td>
+<td>Monthly</td>
+</tr>
+</tbody>
+</table></div>
+<p>That last row matters. A KPI nobody reviews is just a number in a dashboard.</p>
+<h2 id="which-metrics-mislead">Which metrics mislead?</h2>
+<p>Several popular numbers look precise but measure something other than what you think. Use them for context, never as a KPI on their own.</p>
+<ul>
+<li><strong>Email open rate.</strong> Apple's <a href="https://www.apple.com/legal/privacy/data/en/mail-privacy-protection/" target="_blank" rel="noopener">Mail Privacy Protection</a> downloads remote content in the background by default, even if the person never engages with the email. Opens from those inboxes can be recorded without a human reading anything. Judge emails on clicks and what happens after.</li>
+<li><strong>Pageviews.</strong> A popular post with no key events is a traffic win and a business zero. Always pair views with conversions.</li>
+<li><strong>Average position.</strong> It averages your topmost position across every search you appear in, so one page can show a middling position while ranking near the top for its main term. Filter to a single query first.</li>
+<li><strong>Clicks versus sessions.</strong> Search Console clicks and GA4 sessions rarely match exactly. Google's <a href="https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console" target="_blank" rel="noopener">guide to using both tools together</a> says they're calculated differently and lists causes such as consent, time zones and missing tags. My comparison of <a href="/resources/google-search-console-vs-google-analytics/">Google Search Console vs Google Analytics</a> covers the gap in detail.</li>
+<li><strong>Social likes and follower counts.</strong> Useful for spotting which topics resonate, weak as proof of business value.</li>
+<li><strong>Time on page.</strong> Long time can mean deep reading or a confused visitor. Engagement rate plus key events tells you more.</li>
+</ul>
+<h2 id="how-often-should-you-report">How often should you report?</h2>
+<p>Match the rhythm to how fast each metric moves:</p>
+<ul>
+<li><strong>Weekly:</strong> a quick look at clicks, sessions and key events for anything just published. Catch broken tracking early.</li>
+<li><strong>Monthly:</strong> KPI progress against target, top and bottom content by key events, and notes on what changed.</li>
+<li><strong>Quarterly:</strong> business impact, cost per lead from content, and a decision on what to make more of and what to stop.</li>
+</ul>
+<p>If you need a starting layout, my <a href="/resources/seo-report-template/">SEO report template</a> has the sections, and the guide on <a href="/resources/what-is-an-seo-report/">what an SEO report is</a> explains what to include for clients or bosses. For an always-on view, build an <a href="/resources/seo-report-dashboard/">SEO report dashboard</a> and keep the monthly write-up short.</p>
+<h2 id="what-to-measure-from-monday">What to measure from Monday</h2>
+<p>Pick one goal, one primary KPI and two supporting metrics. Set up the key event that represents a lead, link Search Console to GA4, and review the numbers monthly against a written target. Ignore the rest of the content marketing metrics until those three are moving.</p>
+<p class="post-cta"><a class="btn" href="/seo-services/content/"><span>Plan content that converts</span></a></p>
+<p>Next, put the plan on paper with a <a href="/resources/what-is-a-content-calendar/">content calendar</a> so every post has a goal before it's written.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq">
+<details><summary>What are the most important content marketing metrics?<span class="plus">+</span></summary><p>The ones tied to your goal. For most businesses that means key events such as sign-ups or demo requests from content pages, supported by organic clicks and engaged sessions. Reach metrics explain why results moved, but conversions and pipeline show whether the content is worth the money spent on it.</p></details>
+<details><summary>What are content marketing KPIs?<span class="plus">+</span></summary><p>They're the few metrics you've agreed will judge the content program, each with a baseline, a target and a deadline. A good KPI might be "grow audit inquiries from blog pages from 4 to 10 a month by the end of Q2". Track many metrics, but report on three or fewer KPIs.</p></details>
+<details><summary>How do you measure content marketing ROI?<span class="plus">+</span></summary><p>Compare what content produces with what it costs. Track leads, pipeline or revenue from visitors whose landing page was a content page, using GA4 key events and your CRM, then divide content costs (writing, design, tools, promotion) by leads to get cost per lead, or divide revenue by content costs to get the return per dollar spent.</p></details>
+<details><summary>Is bounce rate still a useful metric?<span class="plus">+</span></summary><p>Less than it was. In GA4, bounce rate is the percentage of sessions that were not engaged, the inverse of engagement rate. A session counts as engaged after more than 10 seconds, a key event, or two page views. Use engagement rate and key events instead, and don't compare GA4 bounce rates with older benchmarks.</p></details>
+<details><summary>Which tools do you need to track content performance?<span class="plus">+</span></summary><p>Google Search Console for search visibility and clicks, Google Analytics 4 for engagement and key events, and your CRM or email platform for leads and revenue. Link Search Console to GA4 so search data appears next to on-site behavior. Paid tools help with rankings and competitors but aren't needed to start.</p></details>
+</div>
+
+      <aside class="post-next" aria-label="Work with me">
+        <p>Need this done for you? I offer <a href="/seo-services/conversion/#reporting">SEO reporting setup</a> and <a href="/seo-services/content/">content strategy services</a>. See it in practice: <a href="/work/vios/">the audit and 16-article content program for ViOS Coworking</a>.</p>
+        <a class="btn post-cta-btn" href="/contact/"><span>Set up my content metrics</span><span class="arrow" aria-hidden="true">→</span></a>
+      </aside>
+      <div class="author-card">
+        <img src="/assets/authors/shayan-shahzad.jpg" alt="" srcset="/assets/authors/shayan-shahzad-256w.webp 256w, /assets/authors/shayan-shahzad-640w.webp 640w" sizes="72px">
+        <div>
+          <p class="eyebrow" style="margin-bottom: 6px">Written by</p>
+          <h3><a href="/authors/#shayan-shahzad">Shayan Shahzad</a></h3>
+          <p class="muted">Shayan Shahzad has spent seven years turning search engines into growth engines.</p>
+          <div class="author-links">
+            <a class="chip" href="https://www.linkedin.com/in/shayan-shahzad1/" target="_blank" rel="noopener"><span class="ico sm" data-icon="linkedin"></span>LinkedIn</a>
+            <a class="chip" href="https://clautomate.com/" target="_blank" rel="noopener"><span class="ico sm" data-icon="link"></span>clautomate.com</a>
+            <a class="chip all" href="/authors/#shayan-shahzad">All pieces by Shayan →</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <aside class="side-wrap">
+      <div class="card side reveal" data-no-tilt>
+        <p class="eyebrow">Share</p>
+        <div class="share">
+          <a class="share-btn" href="#" data-share="x" aria-label="Share on X"><span data-icon="x"></span></a>
+          <a class="share-btn" href="#" data-share="linkedin" aria-label="Share on LinkedIn"><span data-icon="linkedin"></span></a>
+          <a class="share-btn" href="#" data-share="email" aria-label="Share by email"><span data-icon="contact"></span></a>
+          <button class="share-btn" type="button" data-share="copy" aria-label="Copy link"><span data-icon="link"></span></button>
+        </div>
+        <p class="form-note" data-share-note aria-live="polite"></p>
+      </div>
+      <div class="card side promo reveal" data-no-tilt>
+        <div class="promo-tiles"><span class="ico" data-icon="search"></span><span class="ico" data-icon="chart"></span><span class="ico" data-icon="doc"></span></div>
+        <h3>Want a hand with this?</h3>
+        <p class="muted">Tell me what you’re working on and I’ll reply with a short, prioritized plan.</p>
+        <a class="btn" href="/contact/"><span>Get in touch</span></a>
+      </div>
+    </aside>
+  </div>
+
+  <section class="card recent reveal" data-no-tilt>
+    <div class="recent-head"><h2>More from Search Notes</h2><a class="btn ghost" href="/resources/"><span data-icon="back"></span><span>All resources</span></a></div>
+    <div class="recent-grid">
+      <a class="img-story top" href="/resources/what-is-a-content-calendar/"><div class="thumb"><img class="art" src="/assets/covers/what-is-a-content-calendar.jpg" alt="" srcset="/assets/covers/what-is-a-content-calendar-400w.webp 400w, /assets/covers/what-is-a-content-calendar-640w.webp 640w, /assets/covers/what-is-a-content-calendar-960w.webp 960w, /assets/covers/what-is-a-content-calendar-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Guide</span><span>10 min read</span></div><h3>What is a content calendar? How to build one you&#x27;ll stick to</h3></a>
+      <a class="img-story top" href="/resources/seo-report-template/"><div class="thumb"><img class="art" src="/assets/covers/seo-report-template.jpg" alt="" srcset="/assets/covers/seo-report-template-400w.webp 400w, /assets/covers/seo-report-template-640w.webp 640w, /assets/covers/seo-report-template-960w.webp 960w, /assets/covers/seo-report-template-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Freebie</span><span>11 min read</span></div><h3>SEO report template: a free monthly sheet with a filled example</h3></a>
+      <a class="img-story top" href="/resources/content-marketing-tools/"><div class="thumb"><img class="art" src="/assets/covers/content-marketing-tools.jpg" alt="" srcset="/assets/covers/content-marketing-tools-400w.webp 400w, /assets/covers/content-marketing-tools-640w.webp 640w, /assets/covers/content-marketing-tools-960w.webp 960w, /assets/covers/content-marketing-tools-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Tool</span><span>8 min read</span></div><h3>Content marketing tools I&#x27;d actually pay for, by job</h3></a>
+      <a class="img-story top" href="/resources/what-is-an-seo-report/"><div class="thumb"><img class="art" src="/assets/covers/what-is-an-seo-report.jpg" alt="" loading="lazy" srcset="/assets/covers/what-is-an-seo-report-400w.webp 400w, /assets/covers/what-is-an-seo-report-640w.webp 640w, /assets/covers/what-is-an-seo-report-960w.webp 960w, /assets/covers/what-is-an-seo-report-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Note</span><span>5 min read</span></div><h3>What is an SEO report? And how to read one</h3></a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span data-year></span> Misher Webmaster</p>
+    <nav class="socials" aria-label="Misher Webmaster on social media">
+      <a class="ico sm hover-self" href="https://www.linkedin.com/in/misher/" rel="me noopener" target="_blank" aria-label="LinkedIn" data-icon="linkedin"></a>
+      <a class="ico sm hover-self" href="https://x.com/ZahidaMisher" rel="me noopener" target="_blank" aria-label="X" data-icon="xlogo"></a>
+      <a class="ico sm hover-self" href="https://www.instagram.com/misherwebmaster/" rel="me noopener" target="_blank" aria-label="Instagram" data-icon="instagram"></a>
+    </nav>
+  </footer>
+</main>
+
+<script src="/app.js?v=9"></script>
+</body>
+</html>

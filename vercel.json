@@ -133,6 +133,11 @@
       "permanent": true
     },
     {
+      "source": "/chatgpt-search-ranking-memory.html",
+      "destination": "/resources/seo-zombie/chatgpt-search-ranking-memory/",
+      "permanent": true
+    },
+    {
       "source": "/check-internal-links.html",
       "destination": "/resources/check-internal-links/",
       "permanent": true
@@ -160,6 +165,11 @@
     {
       "source": "/content-marketing-ideas.html",
       "destination": "/resources/content-marketing-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/content-marketing-metrics.html",
+      "destination": "/resources/content-marketing-metrics/",
       "permanent": true
     },
     {
@@ -253,6 +263,11 @@
       "permanent": true
     },
     {
+      "source": "/google-search-console-mcp-takedown.html",
+      "destination": "/resources/seo-zombie/google-search-console-mcp-takedown/",
+      "permanent": true
+    },
+    {
       "source": "/google-search-console-vs-google-analytics.html",
       "destination": "/resources/google-search-console-vs-google-analytics/",
       "permanent": true
@@ -333,8 +348,18 @@
       "permanent": true
     },
     {
+      "source": "/local-seo-cost.html",
+      "destination": "/resources/local-seo-cost/",
+      "permanent": true
+    },
+    {
       "source": "/local-seo-for-small-business.html",
       "destination": "/resources/local-seo-for-small-business/",
+      "permanent": true
+    },
+    {
+      "source": "/long-tail-keywords-examples.html",
+      "destination": "/resources/long-tail-keywords-examples/",
       "permanent": true
     },
     {
@@ -543,6 +568,11 @@
       "permanent": true
     },
     {
+      "source": "/resources/chatgpt-search-ranking-memory/",
+      "destination": "/resources/seo-zombie/chatgpt-search-ranking-memory/",
+      "permanent": true
+    },
+    {
       "source": "/resources/fender-agents-md-ai-shopping/",
       "destination": "/resources/seo-zombie/fender-agents-md-ai-shopping/",
       "permanent": true
@@ -600,6 +630,11 @@
     {
       "source": "/resources/google-search-console-mcp-server/",
       "destination": "/resources/seo-zombie/google-search-console-mcp-server/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-search-console-mcp-takedown/",
+      "destination": "/resources/seo-zombie/google-search-console-mcp-takedown/",
       "permanent": true
     },
     {
