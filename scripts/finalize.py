@@ -526,7 +526,7 @@ def main():
             old_to_new.setdefault("case-" + back.get(parts[1], parts[1]), url)
 
     def resolve(v, page):
-        if re.match(r"(https?:|mailto:|tel:|data:|#|/)", v):
+        if re.match(r"(https?:|mailto:|tel:|data:|#|\?|/)", v):
             return v
         m = re.fullmatch(r"([a-z0-9-]+)\.html(#.*)?", v)
         if m:
