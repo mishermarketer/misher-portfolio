@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/mueller-single-prompt-pages-indexing/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T05:30:00+05:00</news:publication_date>
+      <news:title>Discovered, currently not indexed: Mueller points to single-prompt pages</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/meta-ai-publisher-traffic-filing/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T05:30:00+05:00</news:publication_date>
+      <news:title>Meta AI publisher traffic: court filing quotes staff on lost clicks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-search-console-mcp-takedown/</loc>
     <news:news>
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
@@ -15,22 +31,6 @@
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T00:45:00+05:00</news:publication_date>
       <news:title>OpenAI explains how ChatGPT search ranks results, and how Memory changes them</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/publishers-selling-ai-visibility/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T09:00:00+05:00</news:publication_date>
-      <news:title>Publishers are selling brands a place in AI answers. SEOs expect Google to push back</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/fender-agents-md-ai-shopping/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T09:00:00+05:00</news:publication_date>
-      <news:title>Fender drops instructions telling AI shopping agents to buy direct, not from dealers</news:title>
     </news:news>
   </url>
 </urlset>

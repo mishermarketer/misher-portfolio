@@ -5,8 +5,30 @@
     <link>https://www.misherwebmaster.com/resources/seo-zombie/</link>
     <description>What really died in SEO, what is still walking and what works now: algorithm updates, AI search and SEO tool news, with what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:45:00 +0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:30:00 +0500</lastBuildDate>
     <atom:link href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meta AI publisher traffic: court filing quotes staff on lost clicks</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/meta-ai-publisher-traffic-filing/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/meta-ai-publisher-traffic-filing/</guid>
+      <pubDate>Sun, 27 Dec 2026 05:30:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>Meta AI publisher traffic is now a question before a federal court, and Meta&#x27;s own employees are quoted on it. A motion filed by Entrepreneur Media on December 23 includes staff writing that &quot;we are disintermediating websites&quot;. The filing, in federal court in San Francisco, is a far less redacted version of Entrepreneur&#x27;s earlier motion. The quotes are extracts chosen by the plaintiff. Nothing has been decided, and PPC Land reports that Meta denies infringement and claims fair use.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Discovered, currently not indexed: Mueller points to single-prompt pages</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/mueller-single-prompt-pages-indexing/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/mueller-single-prompt-pages-indexing/</guid>
+      <pubDate>Sun, 27 Dec 2026 05:30:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>A site owner with hundreds of pages marked &quot;discovered, currently not indexed&quot; got a blunt answer from Google&#x27;s John Mueller. His worry was that many of them &quot;are basically the output of a single prompt&quot;. The owner of a gift ideas site, about two months old, asked on Reddit how to get backlinks after Google had indexed about 400 of 900 pages, Search Engine Journal reported. Most of the rest showed as discovered but not indexed. Mueller replied on December 24.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" length="110480" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>
+    </item>
     <item>
       <title>OpenAI explains how ChatGPT search ranks results, and how Memory changes them</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-search-ranking-memory/</link>
