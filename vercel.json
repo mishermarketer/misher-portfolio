@@ -348,6 +348,11 @@
       "permanent": true
     },
     {
+      "source": "/llm-seo-tools.html",
+      "destination": "/resources/llm-seo-tools/",
+      "permanent": true
+    },
+    {
       "source": "/local-seo-cost.html",
       "destination": "/resources/local-seo-cost/",
       "permanent": true
@@ -368,8 +373,18 @@
       "permanent": true
     },
     {
+      "source": "/meta-ai-publisher-traffic-filing.html",
+      "destination": "/resources/seo-zombie/meta-ai-publisher-traffic-filing/",
+      "permanent": true
+    },
+    {
       "source": "/moz-vs-ahrefs.html",
       "destination": "/resources/moz-vs-ahrefs/",
+      "permanent": true
+    },
+    {
+      "source": "/mueller-single-prompt-pages-indexing.html",
+      "destination": "/resources/seo-zombie/mueller-single-prompt-pages-indexing/",
       "permanent": true
     },
     {
@@ -443,6 +458,11 @@
       "permanent": true
     },
     {
+      "source": "/seo-writing-tools.html",
+      "destination": "/resources/seo-writing-tools/",
+      "permanent": true
+    },
+    {
       "source": "/seo-zombie.html",
       "destination": "/resources/seo-zombie/",
       "permanent": true
@@ -500,6 +520,11 @@
     {
       "source": "/what-is-structured-data.html",
       "destination": "/resources/what-is-structured-data/",
+      "permanent": true
+    },
+    {
+      "source": "/wordpress-seo-keywords.html",
+      "destination": "/resources/wordpress-seo-keywords/",
       "permanent": true
     },
     {
@@ -655,6 +680,16 @@
     {
       "source": "/resources/martin-splitt-leaves-google/",
       "destination": "/resources/seo-zombie/martin-splitt-leaves-google/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/meta-ai-publisher-traffic-filing/",
+      "destination": "/resources/seo-zombie/meta-ai-publisher-traffic-filing/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/mueller-single-prompt-pages-indexing/",
+      "destination": "/resources/seo-zombie/mueller-single-prompt-pages-indexing/",
       "permanent": true
     },
     {
