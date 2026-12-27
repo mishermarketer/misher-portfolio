@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-search-syndication-ai-rivals/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T01:30:00+05:00</news:publication_date>
+      <news:title>Google search syndication: judge says AI rivals can use results in summaries</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-business-profile-suspensions-christmas-2026/</loc>
+    <news:news>
+      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T01:30:00+05:00</news:publication_date>
+      <news:title>Google Business Profile suspension reports rise over Christmas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.misherwebmaster.com/resources/seo-zombie/mueller-single-prompt-pages-indexing/</loc>
     <news:news>
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
@@ -15,22 +31,6 @@
       <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T05:30:00+05:00</news:publication_date>
       <news:title>Meta AI publisher traffic: court filing quotes staff on lost clicks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/google-search-console-mcp-takedown/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T00:45:00+05:00</news:publication_date>
-      <news:title>Google says it will take down the Search Console MCP server that SEOs found</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-search-ranking-memory/</loc>
-    <news:news>
-      <news:publication><news:name>Misher Webmaster</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T00:45:00+05:00</news:publication_date>
-      <news:title>OpenAI explains how ChatGPT search ranks results, and how Memory changes them</news:title>
     </news:news>
   </url>
 </urlset>

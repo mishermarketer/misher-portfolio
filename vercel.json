@@ -203,6 +203,11 @@
       "permanent": true
     },
     {
+      "source": "/ecommerce-link-building.html",
+      "destination": "/resources/ecommerce-link-building/",
+      "permanent": true
+    },
+    {
       "source": "/fender-agents-md-ai-shopping.html",
       "destination": "/resources/seo-zombie/fender-agents-md-ai-shopping/",
       "permanent": true
@@ -225,6 +230,11 @@
     {
       "source": "/google-algorithmic-deindexing.html",
       "destination": "/resources/seo-zombie/google-algorithmic-deindexing/",
+      "permanent": true
+    },
+    {
+      "source": "/google-business-profile-suspensions-christmas-2026.html",
+      "destination": "/resources/seo-zombie/google-business-profile-suspensions-christmas-2026/",
       "permanent": true
     },
     {
@@ -278,6 +288,11 @@
       "permanent": true
     },
     {
+      "source": "/google-search-syndication-ai-rivals.html",
+      "destination": "/resources/seo-zombie/google-search-syndication-ai-rivals/",
+      "permanent": true
+    },
+    {
       "source": "/google-serpapi-lawsuit.html",
       "destination": "/resources/seo-zombie/google-serpapi-lawsuit/",
       "permanent": true
@@ -285,6 +300,11 @@
     {
       "source": "/google-uk-cma-indexing-appeal.html",
       "destination": "/resources/seo-zombie/google-uk-cma-indexing-appeal/",
+      "permanent": true
+    },
+    {
+      "source": "/healthcare-content-marketing.html",
+      "destination": "/resources/healthcare-content-marketing/",
       "permanent": true
     },
     {
@@ -513,6 +533,11 @@
       "permanent": true
     },
     {
+      "source": "/what-is-ga4.html",
+      "destination": "/resources/what-is-ga4/",
+      "permanent": true
+    },
+    {
       "source": "/what-is-keyword-difficulty.html",
       "destination": "/resources/what-is-keyword-difficulty/",
       "permanent": true
@@ -623,6 +648,11 @@
       "permanent": true
     },
     {
+      "source": "/resources/google-business-profile-suspensions-christmas-2026/",
+      "destination": "/resources/seo-zombie/google-business-profile-suspensions-christmas-2026/",
+      "permanent": true
+    },
+    {
       "source": "/resources/google-cloud-post-fewer-clicks/",
       "destination": "/resources/seo-zombie/google-cloud-post-fewer-clicks/",
       "permanent": true
@@ -665,6 +695,11 @@
     {
       "source": "/resources/google-search-sign-in-wall/",
       "destination": "/resources/seo-zombie/google-search-sign-in-wall/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-search-syndication-ai-rivals/",
+      "destination": "/resources/seo-zombie/google-search-syndication-ai-rivals/",
       "permanent": true
     },
     {

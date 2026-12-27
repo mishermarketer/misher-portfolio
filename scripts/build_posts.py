@@ -58,6 +58,8 @@ PUBLISH_DATES = {
     "content-marketing-metrics": "2026-12-26",
     "llm-seo-tools": "2026-12-27", "wordpress-seo-keywords": "2026-12-27",
     "seo-writing-tools": "2026-12-27",
+    "what-is-ga4": "2026-12-28", "ecommerce-link-building": "2026-12-28",
+    "healthcare-content-marketing": "2026-12-28",
 }
 
 # Published posts, in calendar order (the first 26 of the content plan).
@@ -94,6 +96,8 @@ POSTS = [
     "local-seo-cost", "long-tail-keywords-examples", "content-marketing-metrics",
     # 27 Dec 2026 batch.
     "llm-seo-tools", "wordpress-seo-keywords", "seo-writing-tools",
+    # 28 Dec 2026 batch.
+    "what-is-ga4", "ecommerce-link-building", "healthcare-content-marketing",
     # SEO Zombie news, newest last.
     "google-serpapi-lawsuit", "chatgpt-business-hub-auto-publish", "google-december-2026-core-update",
     "google-search-sign-in-wall", "google-january-2027-core-update",
@@ -115,6 +119,8 @@ POSTS = [
     "chatgpt-search-ranking-memory", "google-search-console-mcp-takedown",
     # 27 Dec 2026 news.
     "meta-ai-publisher-traffic-filing", "mueller-single-prompt-pages-indexing",
+    # 28 Dec 2026 news.
+    "google-search-syndication-ai-rivals", "google-business-profile-suspensions-christmas-2026",
 ]
 
 CAT_LABEL = {"guide": "Guide", "tool": "Tool", "note": "Note", "freebie": "Freebie", "news": "News"}
@@ -236,6 +242,9 @@ WORK_WITH = {
     "llm-seo-tools": ([("pct", "AI citation tracking"), ("aiva", "AI visibility audits")], "imagineart"),
     "wordpress-seo-keywords": ([("copy", "SEO content writing"), ("audit", "SEO audits")], "vios"),
     "seo-writing-tools": ([("copy", "SEO content writing"), ("content", "content strategy services")], "vios"),
+    "what-is-ga4": ([("report", "SEO reporting setup"), ("audit", "SEO audits")], "vios"),
+    "ecommerce-link-building": ([("links", "link building"), ("audit", "SEO audits")], "imagineart"),
+    "healthcare-content-marketing": ([("content", "content strategy services"), ("copy", "SEO content writing")], "downtown-dental"),
     # SEO Zombie news.
     "google-serpapi-lawsuit": ([("pct", "rank and AI citation tracking")], None,
                                ["ahrefs-vs-semrush", "semrush-alternatives"]),
@@ -290,6 +299,10 @@ WORK_WITH = {
                                          ["what-is-ai-seo", "ahrefs-bot"]),
     "mueller-single-prompt-pages-indexing": ([("prune", "content audits"), ("vis", "technical SEO services")], None,
                                              ["content-audit", "what-is-ai-seo"]),
+    "google-search-syndication-ai-rivals": ([("aeo", "AI search optimization (AEO and GEO)"), ("aiva", "AI visibility audits")], None,
+                                            ["what-is-ai-seo", "best-geo-tools"]),
+    "google-business-profile-suspensions-christmas-2026": ([("local", "local SEO services")], None,
+                                                           ["delete-google-business-profile", "local-seo-cost"]),
 }
 # News posts not listed above get the service for their beat.
 BEAT_WORK = {
@@ -380,6 +393,9 @@ CONTACT_CTA = {
     "llm-seo-tools": "Track my AI visibility",
     "wordpress-seo-keywords": "Check my WordPress SEO",
     "seo-writing-tools": "Help me write content that ranks",
+    "what-is-ga4": "Check my GA4 setup",
+    "ecommerce-link-building": "Plan links for my store",
+    "healthcare-content-marketing": "Plan my health content",
     # SEO Zombie news.
     "google-serpapi-lawsuit": "Set up my rank tracking",
     "chatgpt-business-hub-auto-publish": "Get cited by ChatGPT",
@@ -408,6 +424,8 @@ CONTACT_CTA = {
     "google-search-console-mcp-takedown": "Set up my SEO reporting",
     "meta-ai-publisher-traffic-filing": "Check my AI traffic",
     "mueller-single-prompt-pages-indexing": "Audit my unindexed pages",
+    "google-search-syndication-ai-rivals": "Get found by AI search",
+    "google-business-profile-suspensions-christmas-2026": "Get help with my profile",
 }
 
 
@@ -1090,7 +1108,7 @@ NEWS_SLUG = "seo-zombie"
 # Publish time for news dates in structured data (front matter carries only the day).
 NEWS_TIME = "T09:00:00+05:00"
 # Days when the news went out before 09:00, so no story carries a future time.
-NEWS_TIME_BY_DAY = {"2026-12-26": "T00:45:00+05:00", "2026-12-27": "T05:30:00+05:00"}
+NEWS_TIME_BY_DAY = {"2026-12-26": "T00:45:00+05:00", "2026-12-27": "T05:30:00+05:00", "2026-12-28": "T01:30:00+05:00"}
 
 
 def news_stamp(day):
@@ -1102,7 +1120,7 @@ NEWS_PUBLISHER = {"@type": "Organization", "name": "Misher Webmaster", "url": "i
                   "logo": {"@type": "ImageObject", "url": "assets/logo-spider.svg"}}
 # Slugs of published news posts (from POSTS). The newest lead the page,
 # 8 to a page, newest first; older ones go to /resources/seo-zombie/page/<n>/.
-NEWS_POSTS = ["newsweek-openai-lawsuit", "google-algorithmic-deindexing", "google-uk-cma-indexing-appeal", "google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit", "martin-splitt-leaves-google", "gemini-helium-ai-mode", "youtube-ai-overviews-citations", "google-ftc-settlement-ai-search-opt-out", "google-discover-traffic-adapt", "google-rater-guidelines-multi-part-queries", "google-cloud-post-fewer-clicks", "chatgpt-for-marketing", "search-console-generative-ai-report", "google-ai-overviews-llms-not-great", "chatgpt-ads-policy-sensitive-topics", "google-search-console-mcp-server", "google-ai-mode-ads-intentional-discovery", "fender-agents-md-ai-shopping", "publishers-selling-ai-visibility", "chatgpt-search-ranking-memory", "google-search-console-mcp-takedown", "meta-ai-publisher-traffic-filing", "mueller-single-prompt-pages-indexing"]
+NEWS_POSTS = ["newsweek-openai-lawsuit", "google-algorithmic-deindexing", "google-uk-cma-indexing-appeal", "google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit", "martin-splitt-leaves-google", "gemini-helium-ai-mode", "youtube-ai-overviews-citations", "google-ftc-settlement-ai-search-opt-out", "google-discover-traffic-adapt", "google-rater-guidelines-multi-part-queries", "google-cloud-post-fewer-clicks", "chatgpt-for-marketing", "search-console-generative-ai-report", "google-ai-overviews-llms-not-great", "chatgpt-ads-policy-sensitive-topics", "google-search-console-mcp-server", "google-ai-mode-ads-intentional-discovery", "fender-agents-md-ai-shopping", "publishers-selling-ai-visibility", "chatgpt-search-ranking-memory", "google-search-console-mcp-takedown", "meta-ai-publisher-traffic-filing", "mueller-single-prompt-pages-indexing", "google-search-syndication-ai-rivals", "google-business-profile-suspensions-christmas-2026"]
 NEWS_BEATS = [("algorithm", "chart", "Algorithm weather",
                "Core and spam updates, ranking volatility and what Google actually confirmed."),
               ("ai", "search", "AI search",
