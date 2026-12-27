@@ -69,7 +69,9 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 - [Content strategy: a framework, worked example and template](https://www.misherwebmaster.com/resources/content-strategy/): A practical content strategy guide: six decisions that make the plan, a worked example from goal to calendar, and a fill-in template you can copy today.
 - [How to delete Google Business Profile listings (2027)](https://www.misherwebmaster.com/resources/delete-google-business-profile/): How to delete Google Business Profile listings: the exact removal steps, what stays on Maps, and when to mark closed or transfer ownership instead of deleting.
 - [Dofollow vs nofollow links: do nofollow links help SEO?](https://www.misherwebmaster.com/resources/dofollow-vs-nofollow/): Dofollow vs nofollow links explained: what each tag tells Google, when to use sponsored and ugc, whether nofollow links still help SEO, and how to check them.
+- [Ecommerce link building: links to product and category pages](https://www.misherwebmaster.com/resources/ecommerce-link-building/): Ecommerce link building that reaches product and category pages: which tactics earn links there, how to pass value from content, and which shortcuts to avoid.
 - [Google Search Console vs Google Analytics: what each shows](https://www.misherwebmaster.com/resources/google-search-console-vs-google-analytics/): Google Search Console vs Google Analytics: what each tool measures, why clicks never match sessions, and which one to open for each SEO question you have.
+- [Healthcare content marketing: YMYL rules and examples](https://www.misherwebmaster.com/resources/healthcare-content-marketing/): Healthcare content marketing under YMYL rules: what Google expects, the HIPAA and FTC lines to respect, a clinical review workflow and examples that work.
 - [How to become SEO specialist: a no-experience roadmap](https://www.misherwebmaster.com/resources/how-to-become-an-seo-specialist/): How to become SEO specialist material with no experience: the skills to learn, free courses, a portfolio site to practice on, and how to land the first job.
 - [How to build backlinks: 11 methods that still work](https://www.misherwebmaster.com/resources/how-to-build-backlinks/): How to build backlinks without buying them: 11 methods that still work, from reclaiming mentions to citable assets, plus what Google counts as link spam.
 - [How to do SEO yourself: a 90-day plan for beginners](https://www.misherwebmaster.com/resources/how-to-do-seo-yourself/): How to do SEO yourself without an agency: a 90-day plan covering Search Console, keywords, pages that rank, links and the numbers worth tracking.
@@ -95,6 +97,7 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 - [What is a title tag? How to write one that gets clicks](https://www.misherwebmaster.com/resources/what-is-a-title-tag/): What is a title tag, where does it show up, and why does Google rewrite so many? A plain guide with formulas, a checklist and the fixes that matter.
 - [What is AI SEO? A plain guide to AI Overviews and LLMs](https://www.misherwebmaster.com/resources/what-is-ai-seo/): What is AI SEO, and does it need new tactics? How AI Overviews, AI Mode and ChatGPT pick sources, what Google says, and a short plan to get cited.
 - [What is an SEO report, and how do you read one?](https://www.misherwebmaster.com/resources/what-is-an-seo-report/): What is an SEO report? What each section shows, which numbers matter, and how to read one so you can tell real progress from a nice-looking chart.
+- [What is GA4? A plain-English guide for marketers](https://www.misherwebmaster.com/resources/what-is-ga4/): What is GA4, how is it different from Universal Analytics, and which reports matter? A plain-English guide with setup steps and the first reports to check.
 - [What does keyword difficulty mean? How KD is calculated](https://www.misherwebmaster.com/resources/what-is-keyword-difficulty/): What does keyword difficulty mean, how do Ahrefs and Semrush calculate it, and what score should a new site target? Ranges, a quick check and the limits of KD.
 - [What is structured data? Schema markup for non-developers](https://www.misherwebmaster.com/resources/what-is-structured-data/): What is structured data in SEO? A plain-English guide to schema markup: how it works, the types Google uses, and how to add and test it without a developer.
 - [How to add keywords in WordPress SEO (field by field)](https://www.misherwebmaster.com/resources/wordpress-seo-keywords/): Where to add keywords in WordPress SEO: title, slug, headings, meta description, alt text and Yoast or Rank Math fields, with exact menu names.
@@ -120,6 +123,8 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 ## SEO Zombie: news
 
 - [SEO Zombie: all news](https://www.misherwebmaster.com/resources/seo-zombie/): SEO is dead, or so the headlines say. SEO Zombie tracks what really died, what is still walking and what works now: algorithm updates, AI search and tool news, with what to do next.
+- [Google Business Profile suspension reports spike](https://www.misherwebmaster.com/resources/seo-zombie/google-business-profile-suspensions-christmas-2026/): Reports of Google Business Profile suspension notices rose over Christmas. What is known, what is not, and what to do before you appeal.
+- [Google search syndication: AI rivals can summarize](https://www.misherwebmaster.com/resources/seo-zombie/google-search-syndication-ai-rivals/): A judge said the order making Google search syndication available to rivals also lets AI companies use results in summaries. What is still open.
 - [Meta AI publisher traffic: what Meta staff wrote](https://www.misherwebmaster.com/resources/seo-zombie/meta-ai-publisher-traffic-filing/): A court filing quotes Meta employees discussing lost clicks and Meta AI publisher traffic. What it says, what Meta disputes and what to check.
 - [Discovered currently not indexed: Mueller's prompt test](https://www.misherwebmaster.com/resources/seo-zombie/mueller-single-prompt-pages-indexing/): Pages stuck on discovered currently not indexed? Google's John Mueller questions pages that are the output of a single prompt. How to test yours.
 - [How ChatGPT search ranks results, according to OpenAI](https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-search-ranking-memory/): OpenAI's new help page names relevance, recency and intent as ChatGPT search ranking factors, and says Memory can change what it looks up. How to check.
@@ -151,16 +156,17 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 ## Optional
 
 - [Privacy Policy](https://www.misherwebmaster.com/privacy/)
-- [Search Notes: page 10 of 11](https://www.misherwebmaster.com/resources/page/10/)
-- [Search Notes: page 11 of 11](https://www.misherwebmaster.com/resources/page/11/)
-- [Search Notes: page 2 of 11](https://www.misherwebmaster.com/resources/page/2/)
-- [Search Notes: page 3 of 11](https://www.misherwebmaster.com/resources/page/3/)
-- [Search Notes: page 4 of 11](https://www.misherwebmaster.com/resources/page/4/)
-- [Search Notes: page 5 of 11](https://www.misherwebmaster.com/resources/page/5/)
-- [Search Notes: page 6 of 11](https://www.misherwebmaster.com/resources/page/6/)
-- [Search Notes: page 7 of 11](https://www.misherwebmaster.com/resources/page/7/)
-- [Search Notes: page 8 of 11](https://www.misherwebmaster.com/resources/page/8/)
-- [Search Notes: page 9 of 11](https://www.misherwebmaster.com/resources/page/9/)
+- [Search Notes: page 10 of 12](https://www.misherwebmaster.com/resources/page/10/)
+- [Search Notes: page 11 of 12](https://www.misherwebmaster.com/resources/page/11/)
+- [Search Notes: page 12 of 12](https://www.misherwebmaster.com/resources/page/12/)
+- [Search Notes: page 2 of 12](https://www.misherwebmaster.com/resources/page/2/)
+- [Search Notes: page 3 of 12](https://www.misherwebmaster.com/resources/page/3/)
+- [Search Notes: page 4 of 12](https://www.misherwebmaster.com/resources/page/4/)
+- [Search Notes: page 5 of 12](https://www.misherwebmaster.com/resources/page/5/)
+- [Search Notes: page 6 of 12](https://www.misherwebmaster.com/resources/page/6/)
+- [Search Notes: page 7 of 12](https://www.misherwebmaster.com/resources/page/7/)
+- [Search Notes: page 8 of 12](https://www.misherwebmaster.com/resources/page/8/)
+- [Search Notes: page 9 of 12](https://www.misherwebmaster.com/resources/page/9/)
 - [SEO Zombie: page 2 of 4](https://www.misherwebmaster.com/resources/seo-zombie/page/2/)
 - [SEO Zombie: page 3 of 4](https://www.misherwebmaster.com/resources/seo-zombie/page/3/)
 - [SEO Zombie: page 4 of 4](https://www.misherwebmaster.com/resources/seo-zombie/page/4/)
