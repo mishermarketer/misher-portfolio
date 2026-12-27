@@ -60,6 +60,7 @@ PUBLISH_DATES = {
     "seo-writing-tools": "2026-12-27",
     "what-is-ga4": "2026-12-28", "ecommerce-link-building": "2026-12-28",
     "healthcare-content-marketing": "2026-12-28",
+    "local-business-seo-audit-example": "2026-12-28",
 }
 
 # Published posts, in calendar order (the first 26 of the content plan).
@@ -98,6 +99,7 @@ POSTS = [
     "llm-seo-tools", "wordpress-seo-keywords", "seo-writing-tools",
     # 28 Dec 2026 batch.
     "what-is-ga4", "ecommerce-link-building", "healthcare-content-marketing",
+    "local-business-seo-audit-example",
     # SEO Zombie news, newest last.
     "google-serpapi-lawsuit", "chatgpt-business-hub-auto-publish", "google-december-2026-core-update",
     "google-search-sign-in-wall", "google-january-2027-core-update",
@@ -183,6 +185,7 @@ CASES = {
 }
 # slug -> ([(service key, anchor), ...], case slug, [guide slugs] for news)
 WORK_WITH = {
+    "local-business-seo-audit-example": ([("audit", "SEO audits"), ("local", "local search work")], "downtown-dental"),
     "content-strategy": ([("content", "content strategy services"), ("frac", "fractional SEO leadership"), ("hub", "full SEO services")], "vios"),
     "how-to-do-seo-yourself": ([("adv", "SEO advisory"), ("links", "link building"), ("conv", "conversion optimization"), ("hub", "done-for-you SEO services")], "downtown-dental"),
     "keyword-research-checklist": ([("strat", "keyword research and topical maps"), ("pseo", "programmatic SEO")], "chatly"),
