@@ -373,6 +373,11 @@
       "permanent": true
     },
     {
+      "source": "/local-business-seo-audit-example.html",
+      "destination": "/resources/local-business-seo-audit-example/",
+      "permanent": true
+    },
+    {
       "source": "/local-seo-cost.html",
       "destination": "/resources/local-seo-cost/",
       "permanent": true
