@@ -333,6 +333,11 @@
       "permanent": true
     },
     {
+      "source": "/how-to-create-a-sitemap.html",
+      "destination": "/resources/how-to-create-a-sitemap/",
+      "permanent": true
+    },
+    {
       "source": "/how-to-do-seo-yourself.html",
       "destination": "/resources/how-to-do-seo-yourself/",
       "permanent": true
@@ -395,6 +400,11 @@
     {
       "source": "/local-business-seo-audit-example.html",
       "destination": "/resources/local-business-seo-audit-example/",
+      "permanent": true
+    },
+    {
+      "source": "/local-seo-citations.html",
+      "destination": "/resources/local-seo-citations/",
       "permanent": true
     },
     {
@@ -540,6 +550,11 @@
     {
       "source": "/what-are-backlinks.html",
       "destination": "/resources/what-are-backlinks/",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-a-canonical-tag.html",
+      "destination": "/resources/what-is-a-canonical-tag/",
       "permanent": true
     },
     {

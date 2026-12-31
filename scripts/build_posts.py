@@ -62,6 +62,7 @@ PUBLISH_DATES = {
     "healthcare-content-marketing": "2026-12-28",
     "local-business-seo-audit-example": "2026-12-28",
     "local-seo-for-law-firms": "2026-12-31", "chatgpt-rank-tracking": "2026-12-31", "edit-google-business-profile": "2026-12-31",
+    "what-is-a-canonical-tag": "2026-12-31", "how-to-create-a-sitemap": "2026-12-31", "local-seo-citations": "2026-12-31",
 }
 
 # Published posts, in calendar order (the first 26 of the content plan).
@@ -103,6 +104,7 @@ POSTS = [
     "local-business-seo-audit-example",
     # 31 Dec 2026 batch.
     "local-seo-for-law-firms", "chatgpt-rank-tracking", "edit-google-business-profile",
+    "what-is-a-canonical-tag", "how-to-create-a-sitemap", "local-seo-citations",
     # SEO Zombie news, newest last.
     "google-serpapi-lawsuit", "chatgpt-business-hub-auto-publish", "google-december-2026-core-update",
     "google-search-sign-in-wall", "google-january-2027-core-update",
@@ -256,6 +258,9 @@ WORK_WITH = {
     "local-seo-for-law-firms": ([("local", "local SEO services"), ("audit", "SEO audits")], "downtown-dental"),
     "chatgpt-rank-tracking": ([("pct", "AI citation tracking"), ("aiva", "AI visibility audits")], "imagineart"),
     "edit-google-business-profile": ([("local", "local SEO services")], "downtown-dental"),
+    "what-is-a-canonical-tag": ([("audit", "SEO audits")], "vios"),
+    "how-to-create-a-sitemap": ([("audit", "SEO audits")], "vios"),
+    "local-seo-citations": ([("local", "local SEO services")], "downtown-dental"),
     # SEO Zombie news.
     "google-serpapi-lawsuit": ([("pct", "rank and AI citation tracking")], None,
                                ["ahrefs-vs-semrush", "semrush-alternatives"]),
@@ -414,6 +419,9 @@ CONTACT_CTA = {
     "local-seo-for-law-firms": "Grow my firm's local SEO",
     "chatgpt-rank-tracking": "Track my AI visibility",
     "edit-google-business-profile": "Fix my Business Profile",
+    "what-is-a-canonical-tag": "Audit my canonical tags",
+    "how-to-create-a-sitemap": "Check my sitemap",
+    "local-seo-citations": "Fix my local listings",
     # SEO Zombie news.
     "google-serpapi-lawsuit": "Set up my rank tracking",
     "chatgpt-business-hub-auto-publish": "Get cited by ChatGPT",
