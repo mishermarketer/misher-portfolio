@@ -53,6 +53,11 @@
       "permanent": true
     },
     {
+      "source": "/ai-overviews-france-click-loss-study.html",
+      "destination": "/resources/seo-zombie/ai-overviews-france-click-loss-study/",
+      "permanent": true
+    },
+    {
       "source": "/authors.html",
       "destination": "/authors/",
       "permanent": true
@@ -133,6 +138,11 @@
       "permanent": true
     },
     {
+      "source": "/chatgpt-rank-tracking.html",
+      "destination": "/resources/chatgpt-rank-tracking/",
+      "permanent": true
+    },
+    {
       "source": "/chatgpt-search-ranking-memory.html",
       "destination": "/resources/seo-zombie/chatgpt-search-ranking-memory/",
       "permanent": true
@@ -205,6 +215,11 @@
     {
       "source": "/ecommerce-link-building.html",
       "destination": "/resources/ecommerce-link-building/",
+      "permanent": true
+    },
+    {
+      "source": "/edit-google-business-profile.html",
+      "destination": "/resources/edit-google-business-profile/",
       "permanent": true
     },
     {
@@ -368,6 +383,11 @@
       "permanent": true
     },
     {
+      "source": "/linkedin-company-pages-google-drop.html",
+      "destination": "/resources/seo-zombie/linkedin-company-pages-google-drop/",
+      "permanent": true
+    },
+    {
       "source": "/llm-seo-tools.html",
       "destination": "/resources/llm-seo-tools/",
       "permanent": true
@@ -380,6 +400,11 @@
     {
       "source": "/local-seo-cost.html",
       "destination": "/resources/local-seo-cost/",
+      "permanent": true
+    },
+    {
+      "source": "/local-seo-for-law-firms.html",
+      "destination": "/resources/local-seo-for-law-firms/",
       "permanent": true
     },
     {
@@ -608,6 +633,11 @@
       "permanent": true
     },
     {
+      "source": "/resources/ai-overviews-france-click-loss-study/",
+      "destination": "/resources/seo-zombie/ai-overviews-france-click-loss-study/",
+      "permanent": true
+    },
+    {
       "source": "/resources/chatgpt-ads-policy-sensitive-topics/",
       "destination": "/resources/seo-zombie/chatgpt-ads-policy-sensitive-topics/",
       "permanent": true
@@ -715,6 +745,11 @@
     {
       "source": "/resources/google-uk-cma-indexing-appeal/",
       "destination": "/resources/seo-zombie/google-uk-cma-indexing-appeal/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/linkedin-company-pages-google-drop/",
+      "destination": "/resources/seo-zombie/linkedin-company-pages-google-drop/",
       "permanent": true
     },
     {

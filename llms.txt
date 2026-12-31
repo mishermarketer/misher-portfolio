@@ -58,6 +58,7 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 - [Best SEO tools for small businesses on a budget (2027)](https://www.misherwebmaster.com/resources/best-seo-tools-for-small-businesses/): The best SEO tools for small businesses at $0, under $50 and around $100 a month, with live December 2026 prices and the order to add them in.
 - [17 blog post examples and what makes each one work](https://www.misherwebmaster.com/resources/blog-post-examples/): 17 blog post examples sorted by type, from how-to guides and data studies to essays and postmortems, with the one thing worth copying from each post.
 - [Blog post template: 8 formats you can copy](https://www.misherwebmaster.com/resources/blog-post-template/): A free blog post template with the fields every post needs, plus 8 formats to copy: how-to, list, explainer, comparison and more, for Google Docs or Word.
+- [ChatGPT SEO tracking tool options compared (2027)](https://www.misherwebmaster.com/resources/chatgpt-rank-tracking/): Which ChatGPT SEO tracking tool fits your budget: six AI visibility trackers compared on price, prompts and engines, plus a free manual method that works.
 - [How to check internal links on any website (free)](https://www.misherwebmaster.com/resources/check-internal-links/): How to check internal links on one page or a whole site with free tools, which problems to look for first, and how to fix orphan pages and broken links.
 - [How to do a content audit: keep, refresh, merge or delete](https://www.misherwebmaster.com/resources/content-audit/): A step-by-step content audit that ends in one decision per URL: keep, refresh, merge or delete. Includes the decision rules and a spreadsheet template.
 - [Content brief template (free, with a filled-in example)](https://www.misherwebmaster.com/resources/content-brief-template/): A free content brief template with every SEO field a writer needs: keyword, intent, SERP notes, outline, links and sources, plus a filled-in example row.
@@ -70,6 +71,7 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 - [How to delete Google Business Profile listings (2027)](https://www.misherwebmaster.com/resources/delete-google-business-profile/): How to delete Google Business Profile listings: the exact removal steps, what stays on Maps, and when to mark closed or transfer ownership instead of deleting.
 - [Dofollow vs nofollow links: do nofollow links help SEO?](https://www.misherwebmaster.com/resources/dofollow-vs-nofollow/): Dofollow vs nofollow links explained: what each tag tells Google, when to use sponsored and ugc, whether nofollow links still help SEO, and how to check them.
 - [Ecommerce link building: links to product and category pages](https://www.misherwebmaster.com/resources/ecommerce-link-building/): Ecommerce link building that reaches product and category pages: which tactics earn links there, how to pass value from content, and which shortcuts to avoid.
+- [How to edit Google Business Profile (Search, Maps, fixes)](https://www.misherwebmaster.com/resources/edit-google-business-profile/): How to edit Google Business Profile details from Search or the Maps app, which changes need re-verification, how long reviews take, and fixes.
 - [Google Search Console vs Google Analytics: what each shows](https://www.misherwebmaster.com/resources/google-search-console-vs-google-analytics/): Google Search Console vs Google Analytics: what each tool measures, why clicks never match sessions, and which one to open for each SEO question you have.
 - [Healthcare content marketing: YMYL rules and examples](https://www.misherwebmaster.com/resources/healthcare-content-marketing/): Healthcare content marketing under YMYL rules: what Google expects, the HIPAA and FTC lines to respect, a clinical review workflow and examples that work.
 - [How to become SEO specialist: a no-experience roadmap](https://www.misherwebmaster.com/resources/how-to-become-an-seo-specialist/): How to become SEO specialist material with no experience: the skills to learn, free courses, a portfolio site to practice on, and how to land the first job.
@@ -84,6 +86,7 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 - [Link building pricing: what links cost and what to avoid](https://www.misherwebmaster.com/resources/link-building-pricing/): Link building pricing by model: per link, packages, retainers and in-house, with price data from vendor pages, two 2026 studies, and the Google rule to know.
 - [SEO audit example: a local party rental site](https://www.misherwebmaster.com/resources/local-business-seo-audit-example/): A real SEO and content audit of a local bounce house rental site: what works, the five fixes to make first, and what to do with one hour.
 - [How much does local SEO cost? 2027 pricing guide](https://www.misherwebmaster.com/resources/local-seo-cost/): What local SEO costs in 2027: survey data on retainers and hourly rates, real tool prices, what's free, and how to budget for one location or many.
+- [Local SEO for law firms: a playbook for the map pack](https://www.misherwebmaster.com/resources/local-seo-for-law-firms/): Local SEO for law firms: how to set up Business Profiles for the firm and each lawyer, build practice area pages, and earn reviews without breaking the rules.
 - [Local SEO for small business: the 20 things that matter](https://www.misherwebmaster.com/resources/local-seo-for-small-business/): Local SEO for small business, cut to the 20 tasks that move map rankings: Business Profile, reviews, local pages, citations and tracking. Plus what to skip.
 - [Long tail keywords examples (and how to find your own)](https://www.misherwebmaster.com/resources/long-tail-keywords-examples/): Long tail keywords examples with real volume and difficulty data, ideas by industry, and five free ways to find your own and map them to the right pages.
 - [Content strategy SEO: plan content that ranks and converts](https://www.misherwebmaster.com/resources/seo-content-strategy/): A content strategy SEO plan in 7 steps: pick topics, score keywords, map clusters, brief, publish and refresh. Includes a free template and a scoring model.
@@ -124,6 +127,8 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 ## SEO Zombie: news
 
 - [SEO Zombie: all news](https://www.misherwebmaster.com/resources/seo-zombie/): SEO is dead, or so the headlines say. SEO Zombie tracks what really died, what is still walking and what works now: algorithm updates, AI search and tool news, with what to do next.
+- [AI Overviews traffic loss: 3 clicks back for every 10](https://www.misherwebmaster.com/resources/seo-zombie/ai-overviews-france-click-loss-study/): AI Overviews traffic loss in France: a study of 5,729 sites found AI answers sent back about 3 clicks for every 10 lost from traditional results.
+- [LinkedIn company page SEO: pages slipping in Google](https://www.misherwebmaster.com/resources/seo-zombie/linkedin-company-pages-google-drop/): LinkedIn company page SEO may be weaker than it was: a consultant says third-party tools show those pages falling in Google and in AI Overviews.
 - [Google Business Profile suspension reports spike](https://www.misherwebmaster.com/resources/seo-zombie/google-business-profile-suspensions-christmas-2026/): Reports of Google Business Profile suspension notices rose over Christmas. What is known, what is not, and what to do before you appeal.
 - [Google search syndication: AI rivals can summarize](https://www.misherwebmaster.com/resources/seo-zombie/google-search-syndication-ai-rivals/): A judge said the order making Google search syndication available to rivals also lets AI companies use results in summaries. What is still open.
 - [Meta AI publisher traffic: what Meta staff wrote](https://www.misherwebmaster.com/resources/seo-zombie/meta-ai-publisher-traffic-filing/): A court filing quotes Meta employees discussing lost clicks and Meta AI publisher traffic. What it says, what Meta disputes and what to check.
@@ -157,17 +162,18 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 ## Optional
 
 - [Privacy Policy](https://www.misherwebmaster.com/privacy/)
-- [Search Notes: page 10 of 12](https://www.misherwebmaster.com/resources/page/10/)
-- [Search Notes: page 11 of 12](https://www.misherwebmaster.com/resources/page/11/)
-- [Search Notes: page 12 of 12](https://www.misherwebmaster.com/resources/page/12/)
-- [Search Notes: page 2 of 12](https://www.misherwebmaster.com/resources/page/2/)
-- [Search Notes: page 3 of 12](https://www.misherwebmaster.com/resources/page/3/)
-- [Search Notes: page 4 of 12](https://www.misherwebmaster.com/resources/page/4/)
-- [Search Notes: page 5 of 12](https://www.misherwebmaster.com/resources/page/5/)
-- [Search Notes: page 6 of 12](https://www.misherwebmaster.com/resources/page/6/)
-- [Search Notes: page 7 of 12](https://www.misherwebmaster.com/resources/page/7/)
-- [Search Notes: page 8 of 12](https://www.misherwebmaster.com/resources/page/8/)
-- [Search Notes: page 9 of 12](https://www.misherwebmaster.com/resources/page/9/)
+- [Search Notes: page 10 of 13](https://www.misherwebmaster.com/resources/page/10/)
+- [Search Notes: page 11 of 13](https://www.misherwebmaster.com/resources/page/11/)
+- [Search Notes: page 12 of 13](https://www.misherwebmaster.com/resources/page/12/)
+- [Search Notes: page 13 of 13](https://www.misherwebmaster.com/resources/page/13/)
+- [Search Notes: page 2 of 13](https://www.misherwebmaster.com/resources/page/2/)
+- [Search Notes: page 3 of 13](https://www.misherwebmaster.com/resources/page/3/)
+- [Search Notes: page 4 of 13](https://www.misherwebmaster.com/resources/page/4/)
+- [Search Notes: page 5 of 13](https://www.misherwebmaster.com/resources/page/5/)
+- [Search Notes: page 6 of 13](https://www.misherwebmaster.com/resources/page/6/)
+- [Search Notes: page 7 of 13](https://www.misherwebmaster.com/resources/page/7/)
+- [Search Notes: page 8 of 13](https://www.misherwebmaster.com/resources/page/8/)
+- [Search Notes: page 9 of 13](https://www.misherwebmaster.com/resources/page/9/)
 - [SEO Zombie: page 2 of 4](https://www.misherwebmaster.com/resources/seo-zombie/page/2/)
 - [SEO Zombie: page 3 of 4](https://www.misherwebmaster.com/resources/seo-zombie/page/3/)
 - [SEO Zombie: page 4 of 4](https://www.misherwebmaster.com/resources/seo-zombie/page/4/)

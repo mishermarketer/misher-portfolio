@@ -5,8 +5,30 @@
     <link>https://www.misherwebmaster.com/resources/seo-zombie/</link>
     <description>What really died in SEO, what is still walking and what works now: algorithm updates, AI search and SEO tool news, with what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:30:00 +0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0500</lastBuildDate>
     <atom:link href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Overviews traffic loss: 3 clicks back for every 10 in France</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/ai-overviews-france-click-loss-study/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/ai-overviews-france-click-loss-study/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>Google&#x27;s AI answers in France sent back about 3 clicks for every 10 that traditional results lost, according to a study of 5,729 websites that SE Ranking published on December 28. The AI Overviews traffic loss shows up in Google Search Console data for searches made from France between June and November 2026. AI Overviews and AI Mode launched there on July 22.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>LinkedIn company page SEO: consultant reports a drop in Google</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/linkedin-company-pages-google-drop/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/linkedin-company-pages-google-drop/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>LinkedIn company page SEO may have taken a hit: SEO consultant Glenn Gabe says third-party visibility tools show the pages under LinkedIn&#x27;s /company/ folder falling in Google, Search Engine Roundtable reported on December 28. Neither Google nor LinkedIn has commented, and no second set of data has appeared.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" length="130570" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-algorithm.jpg" medium="image"/>
+    </item>
     <item>
       <title>Google Business Profile suspension reports rise over Christmas</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/google-business-profile-suspensions-christmas-2026/</link>
