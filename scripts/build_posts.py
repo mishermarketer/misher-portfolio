@@ -34,6 +34,7 @@ PUBLISHED = ("2026-12-16", "16 Dec 2026")
 # Shown as "Updated <date>" in the byline and used as dateModified.
 UPDATED_DATES = {
     "ahrefs-review": "2026-12-20", "ahrefs-pricing": "2026-12-20",
+    "how-to-turn-off-ai-mode": "2026-12-31",
 }
 # Posts that went out after the first day carry their own publish date.
 PUBLISH_DATES = {
