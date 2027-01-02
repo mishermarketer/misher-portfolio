@@ -35,6 +35,7 @@ PUBLISHED = ("2026-12-16", "16 Dec 2026")
 UPDATED_DATES = {
     "ahrefs-review": "2026-12-20", "ahrefs-pricing": "2026-12-20",
     "how-to-turn-off-ai-mode": "2026-12-31",
+    "what-is-ai-seo": "2027-01-02",
 }
 # Posts that went out after the first day carry their own publish date.
 PUBLISH_DATES = {
