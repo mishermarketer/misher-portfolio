@@ -143,6 +143,11 @@
       "permanent": true
     },
     {
+      "source": "/chatgpt-search-eu-dsa-rules.html",
+      "destination": "/resources/seo-zombie/chatgpt-search-eu-dsa-rules/",
+      "permanent": true
+    },
+    {
       "source": "/chatgpt-search-ranking-memory.html",
       "destination": "/resources/seo-zombie/chatgpt-search-ranking-memory/",
       "permanent": true
@@ -218,6 +223,11 @@
       "permanent": true
     },
     {
+      "source": "/ecommerce-seo-audit.html",
+      "destination": "/resources/ecommerce-seo-audit/",
+      "permanent": true
+    },
+    {
       "source": "/edit-google-business-profile.html",
       "destination": "/resources/edit-google-business-profile/",
       "permanent": true
@@ -255,6 +265,11 @@
     {
       "source": "/google-cloud-post-fewer-clicks.html",
       "destination": "/resources/seo-zombie/google-cloud-post-fewer-clicks/",
+      "permanent": true
+    },
+    {
+      "source": "/google-custom-search-api-shutdown.html",
+      "destination": "/resources/seo-zombie/google-custom-search-api-shutdown/",
       "permanent": true
     },
     {
@@ -453,6 +468,11 @@
       "permanent": true
     },
     {
+      "source": "/on-page-seo-wordpress.html",
+      "destination": "/resources/on-page-seo-wordpress/",
+      "permanent": true
+    },
+    {
       "source": "/privacy.html",
       "destination": "/privacy/",
       "permanent": true
@@ -530,6 +550,11 @@
     {
       "source": "/sitemap-examples.html",
       "destination": "/resources/sitemap-examples/",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap-in-robots-txt.html",
+      "destination": "/resources/sitemap-in-robots-txt/",
       "permanent": true
     },
     {
@@ -668,6 +693,11 @@
       "permanent": true
     },
     {
+      "source": "/resources/chatgpt-search-eu-dsa-rules/",
+      "destination": "/resources/seo-zombie/chatgpt-search-eu-dsa-rules/",
+      "permanent": true
+    },
+    {
       "source": "/resources/chatgpt-search-ranking-memory/",
       "destination": "/resources/seo-zombie/chatgpt-search-ranking-memory/",
       "permanent": true
@@ -705,6 +735,11 @@
     {
       "source": "/resources/google-cloud-post-fewer-clicks/",
       "destination": "/resources/seo-zombie/google-cloud-post-fewer-clicks/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/google-custom-search-api-shutdown/",
+      "destination": "/resources/seo-zombie/google-custom-search-api-shutdown/",
       "permanent": true
     },
     {
