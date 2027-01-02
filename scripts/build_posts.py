@@ -33,6 +33,7 @@ PUBLISHED = ("2026-12-16", "16 Dec 2026")
 # Posts revised after publishing: slug -> date of the last real content change.
 # Shown as "Updated <date>" in the byline and used as dateModified.
 UPDATED_DATES = {
+    "local-business-seo-audit-example": "2027-01-02",
     "ahrefs-review": "2026-12-20", "ahrefs-pricing": "2026-12-20",
     "how-to-turn-off-ai-mode": "2026-12-31",
     "what-is-ai-seo": "2027-01-02",
