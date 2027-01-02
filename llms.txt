@@ -71,6 +71,7 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 - [How to delete Google Business Profile listings (2027)](https://www.misherwebmaster.com/resources/delete-google-business-profile/): How to delete Google Business Profile listings: the exact removal steps, what stays on Maps, and when to mark closed or transfer ownership instead of deleting.
 - [Dofollow vs nofollow links: do nofollow links help SEO?](https://www.misherwebmaster.com/resources/dofollow-vs-nofollow/): Dofollow vs nofollow links explained: what each tag tells Google, when to use sponsored and ugc, whether nofollow links still help SEO, and how to check them.
 - [Ecommerce link building: links to product and category pages](https://www.misherwebmaster.com/resources/ecommerce-link-building/): Ecommerce link building that reaches product and category pages: which tactics earn links there, how to pass value from content, and which shortcuts to avoid.
+- [How to run an ecommerce SEO audit in 8 steps](https://www.misherwebmaster.com/resources/ecommerce-seo-audit/): A step-by-step ecommerce SEO audit: crawl, indexing, filters, pagination, product pages, schema and speed, with Google's own guidance and a fix-first order.
 - [How to edit Google Business Profile (Search, Maps, fixes)](https://www.misherwebmaster.com/resources/edit-google-business-profile/): How to edit Google Business Profile details from Search or the Maps app, which changes need re-verification, how long reviews take, and fixes.
 - [Google Search Console vs Google Analytics: what each shows](https://www.misherwebmaster.com/resources/google-search-console-vs-google-analytics/): Google Search Console vs Google Analytics: what each tool measures, why clicks never match sessions, and which one to open for each SEO question you have.
 - [Healthcare content marketing: YMYL rules and examples](https://www.misherwebmaster.com/resources/healthcare-content-marketing/): Healthcare content marketing under YMYL rules: what Google expects, the HIPAA and FTC lines to respect, a clinical review workflow and examples that work.
@@ -91,11 +92,13 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 - [Local SEO for law firms: a playbook for the map pack](https://www.misherwebmaster.com/resources/local-seo-for-law-firms/): Local SEO for law firms: how to set up Business Profiles for the firm and each lawyer, build practice area pages, and earn reviews without breaking the rules.
 - [Local SEO for small business: the 20 things that matter](https://www.misherwebmaster.com/resources/local-seo-for-small-business/): Local SEO for small business, cut to the 20 tasks that move map rankings: Business Profile, reviews, local pages, citations and tracking. Plus what to skip.
 - [Long tail keywords examples (and how to find your own)](https://www.misherwebmaster.com/resources/long-tail-keywords-examples/): Long tail keywords examples with real volume and difficulty data, ideas by industry, and five free ways to find your own and map them to the right pages.
+- [On page SEO WordPress guide: settings, plugins, checks](https://www.misherwebmaster.com/resources/on-page-seo-wordpress/): An on page SEO WordPress guide: the core settings to fix first, what an SEO plugin should handle, and a per-page checklist with the exact menu names.
 - [Content strategy SEO: plan content that ranks and converts](https://www.misherwebmaster.com/resources/seo-content-strategy/): A content strategy SEO plan in 7 steps: pick topics, score keywords, map clusters, brief, publish and refresh. Includes a free template and a scoring model.
 - [SEO for small business: a do-it-yourself guide](https://www.misherwebmaster.com/resources/seo-for-small-business/): SEO for small business without an agency budget: what to fix first, the free Google tools to use, and how to tell if it's working. A plain-English plan.
 - [SEO report dashboard in Looker Studio: free template](https://www.misherwebmaster.com/resources/seo-report-dashboard/): Build a free SEO report dashboard in Looker Studio with Search Console and GA4 data. Step-by-step setup, the exact charts to add, and a template you can copy.
 - [SEO report template: free monthly sheet with examples](https://www.misherwebmaster.com/resources/seo-report-template/): A free SEO report template with every field filled in for an example month, where each number comes from in Search Console and GA4, and a sample summary.
 - [Sitemap example files to copy, plus a free template](https://www.misherwebmaster.com/resources/sitemap-examples/): A sitemap example for every common case: a basic XML file, a sitemap index, an image sitemap and a text file, with Google's rules and a free planning template.
+- [Robots.txt sitemap: how to add it, with examples](https://www.misherwebmaster.com/resources/sitemap-in-robots-txt/): How to add a robots.txt sitemap line: the exact syntax, examples for one or many sitemaps, the rules Google and Bing follow, and fixes for the usual mistakes.
 - [Technical SEO vs on page SEO: what each covers](https://www.misherwebmaster.com/resources/technical-seo-vs-on-page-seo/): Technical SEO vs on page SEO, explained in plain English: what each layer covers, which to fix first, and a starter checklist for both you can run today.
 - [Types of backlinks: which ones actually move rankings](https://www.misherwebmaster.com/resources/types-of-backlinks/): The types of backlinks ranked by SEO value: editorial, PR, resource, guest, directory and paid links, plus how nofollow, sponsored and ugc change them.
 - [What are backlinks in SEO? How they work and how to get them](https://www.misherwebmaster.com/resources/what-are-backlinks/): What are backlinks in SEO, why does Google still count them, and how do you earn good ones without risking a penalty? A plain-English guide with a checklist.
@@ -130,6 +133,8 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 ## SEO Zombie: news
 
 - [SEO Zombie: all news](https://www.misherwebmaster.com/resources/seo-zombie/): SEO is dead, or so the headlines say. SEO Zombie tracks what really died, what is still walking and what works now: algorithm updates, AI search and tool news, with what to do next.
+- [ChatGPT and the Digital Services Act: duties now due](https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-search-eu-dsa-rules/): ChatGPT and the Digital Services Act: the four months to comply with the EU's strictest search duties have run out. What that does and does not change.
+- [Google Custom Search API shutdown: the date has passed](https://www.misherwebmaster.com/resources/seo-zombie/google-custom-search-api-shutdown/): The Google Custom Search API shutdown date of January 1 has passed. What Google announced, what still works and what to check on your sites.
 - [AI Overviews traffic loss: 3 clicks back for every 10](https://www.misherwebmaster.com/resources/seo-zombie/ai-overviews-france-click-loss-study/): AI Overviews traffic loss in France: a study of 5,729 sites found AI answers sent back about 3 clicks for every 10 lost from traditional results.
 - [LinkedIn company page SEO: pages slipping in Google](https://www.misherwebmaster.com/resources/seo-zombie/linkedin-company-pages-google-drop/): LinkedIn company page SEO may be weaker than it was: a consultant says third-party tools show those pages falling in Google and in AI Overviews.
 - [Google Business Profile suspension reports spike](https://www.misherwebmaster.com/resources/seo-zombie/google-business-profile-suspensions-christmas-2026/): Reports of Google Business Profile suspension notices rose over Christmas. What is known, what is not, and what to do before you appeal.
@@ -165,19 +170,21 @@ The site has five parts: SEO services, free SEO tools for AI search, case studie
 ## Optional
 
 - [Privacy Policy](https://www.misherwebmaster.com/privacy/)
-- [Search Notes: page 10 of 13](https://www.misherwebmaster.com/resources/page/10/)
-- [Search Notes: page 11 of 13](https://www.misherwebmaster.com/resources/page/11/)
-- [Search Notes: page 12 of 13](https://www.misherwebmaster.com/resources/page/12/)
-- [Search Notes: page 13 of 13](https://www.misherwebmaster.com/resources/page/13/)
-- [Search Notes: page 2 of 13](https://www.misherwebmaster.com/resources/page/2/)
-- [Search Notes: page 3 of 13](https://www.misherwebmaster.com/resources/page/3/)
-- [Search Notes: page 4 of 13](https://www.misherwebmaster.com/resources/page/4/)
-- [Search Notes: page 5 of 13](https://www.misherwebmaster.com/resources/page/5/)
-- [Search Notes: page 6 of 13](https://www.misherwebmaster.com/resources/page/6/)
-- [Search Notes: page 7 of 13](https://www.misherwebmaster.com/resources/page/7/)
-- [Search Notes: page 8 of 13](https://www.misherwebmaster.com/resources/page/8/)
-- [Search Notes: page 9 of 13](https://www.misherwebmaster.com/resources/page/9/)
-- [SEO Zombie: page 2 of 4](https://www.misherwebmaster.com/resources/seo-zombie/page/2/)
-- [SEO Zombie: page 3 of 4](https://www.misherwebmaster.com/resources/seo-zombie/page/3/)
-- [SEO Zombie: page 4 of 4](https://www.misherwebmaster.com/resources/seo-zombie/page/4/)
+- [Search Notes: page 10 of 14](https://www.misherwebmaster.com/resources/page/10/)
+- [Search Notes: page 11 of 14](https://www.misherwebmaster.com/resources/page/11/)
+- [Search Notes: page 12 of 14](https://www.misherwebmaster.com/resources/page/12/)
+- [Search Notes: page 13 of 14](https://www.misherwebmaster.com/resources/page/13/)
+- [Search Notes: page 14 of 14](https://www.misherwebmaster.com/resources/page/14/)
+- [Search Notes: page 2 of 14](https://www.misherwebmaster.com/resources/page/2/)
+- [Search Notes: page 3 of 14](https://www.misherwebmaster.com/resources/page/3/)
+- [Search Notes: page 4 of 14](https://www.misherwebmaster.com/resources/page/4/)
+- [Search Notes: page 5 of 14](https://www.misherwebmaster.com/resources/page/5/)
+- [Search Notes: page 6 of 14](https://www.misherwebmaster.com/resources/page/6/)
+- [Search Notes: page 7 of 14](https://www.misherwebmaster.com/resources/page/7/)
+- [Search Notes: page 8 of 14](https://www.misherwebmaster.com/resources/page/8/)
+- [Search Notes: page 9 of 14](https://www.misherwebmaster.com/resources/page/9/)
+- [SEO Zombie: page 2 of 5](https://www.misherwebmaster.com/resources/seo-zombie/page/2/)
+- [SEO Zombie: page 3 of 5](https://www.misherwebmaster.com/resources/seo-zombie/page/3/)
+- [SEO Zombie: page 4 of 5](https://www.misherwebmaster.com/resources/seo-zombie/page/4/)
+- [SEO Zombie: page 5 of 5](https://www.misherwebmaster.com/resources/seo-zombie/page/5/)
 - [Terms of Use](https://www.misherwebmaster.com/terms/)

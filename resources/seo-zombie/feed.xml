@@ -5,8 +5,30 @@
     <link>https://www.misherwebmaster.com/resources/seo-zombie/</link>
     <description>What really died in SEO, what is still walking and what works now: algorithm updates, AI search and SEO tool news, with what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:00:00 +0500</lastBuildDate>
     <atom:link href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ChatGPT and the Digital Services Act: the EU&#x27;s strictest search duties are now due</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-search-eu-dsa-rules/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/chatgpt-search-eu-dsa-rules/</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>ChatGPT now faces the heaviest tier of duties under the EU&#x27;s Digital Services Act, after the four months the European Commission gave it to comply ran out at the turn of the year. The Commission designated ChatGPT a very large online search engine on August 31, 2026, saying it had until January 2027 to comply. We found no new statement from the Commission or OpenAI since the deadline.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" length="120435" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-ai.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Google Custom Search API shutdown: the January 1 deadline has passed</title>
+      <link>https://www.misherwebmaster.com/resources/seo-zombie/google-custom-search-api-shutdown/</link>
+      <guid isPermaLink="true">https://www.misherwebmaster.com/resources/seo-zombie/google-custom-search-api-shutdown/</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0500</pubDate>
+      <dc:creator>Iqra Asghar</dc:creator>
+      <description>The Google Custom Search API shutdown deadline arrived on Friday: Google&#x27;s documentation gave existing customers of the Custom Search JSON API until January 1, 2027 to move to something else. The same date applied to Programmable Search engines that search the whole web or more than 50 domains. What those calls return now has not been established, and one reply in Google&#x27;s help forum gave a later date for full web search.</description>
+      <category>SEO Zombie</category>
+      <enclosure url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" length="110480" type="image/jpeg"/>
+      <media:content url="https://www.misherwebmaster.com/assets/covers/news-tools.jpg" medium="image"/>
+    </item>
     <item>
       <title>AI Overviews traffic loss: 3 clicks back for every 10 in France</title>
       <link>https://www.misherwebmaster.com/resources/seo-zombie/ai-overviews-france-click-loss-study/</link>

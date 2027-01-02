@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PTXSNM7Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google tag -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zuqv2eaqau");
+</script>
+<!-- End Microsoft Clarity -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robots.txt sitemap: how to add it, with examples</title>
+<meta name="description" content="How to add a robots.txt sitemap line: the exact syntax, examples for one or many sitemaps, the rules Google and Bing follow, and fixes for the usual mistakes.">
+<link rel="canonical" href="https://www.misherwebmaster.com/resources/sitemap-in-robots-txt/">
+<link rel="alternate" type="application/rss+xml" title="SEO Zombie by Misher Webmaster" href="https://www.misherwebmaster.com/resources/seo-zombie/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Fonts --><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript><!-- End fonts -->
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Robots.txt sitemap: how to add the line the right way", "description": "How to add a robots.txt sitemap line: the exact syntax, examples for one or many sitemaps, the rules Google and Bing follow, and fixes for the usual mistakes.", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "image": "https://www.misherwebmaster.com/assets/covers/sitemap-in-robots-txt.jpg", "author": {"@type": "Person", "name": "Nauman Chaudhry", "url": "https://www.misherwebmaster.com/authors/#nauman-chaudhry", "sameAs": ["https://www.naumanchaudhry.me/about"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.misherwebmaster.com/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.misherwebmaster.com/resources/"}, {"@type": "ListItem", "position": 3, "name": "Robots.txt sitemap: how to add the line the right way"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a sitemap in robots.txt if I submitted it to Search Console?", "acceptedAnswer": {"@type": "Answer", "text": "It isn't required for Google, but I'd still add it. Search Console only tells Google. The robots.txt line tells every crawler that reads the file, including Bing, which recommends it for automatic discovery. It's one line, and it means new tools and search engines can find your sitemap without any setup on your side."}}, {"@type": "Question", "name": "Where in the robots.txt file should the sitemap line go?", "acceptedAnswer": {"@type": "Answer", "text": "Anywhere. The Sitemap line isn't tied to a user-agent group, so crawlers read it wherever it sits. Most sites put it at the bottom, after the rule groups, which is also where Google's own example puts it. What matters is that each line uses the full URL, including https and the host."}}, {"@type": "Question", "name": "Can I list more than one sitemap in robots.txt?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Google's robots.txt spec allows several Sitemap lines, one URL per line. If you have many sitemaps, list a single sitemap index instead, which keeps robots.txt short. Each individual sitemap is still limited to 50MB uncompressed or 50,000 URLs, so large sites need to split their URLs across files."}}, {"@type": "Question", "name": "Can a relative URL work for the robots.txt sitemap line?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google's spec says the sitemap URL must be fully qualified, including the protocol and host, so a line such as Sitemap: /sitemap.xml won't be used. Write the complete address, and make sure it matches the protocol and host your site actually serves, since Google doesn't check variants for you."}}, {"@type": "Question", "name": "How long does Google take to notice a new sitemap line?", "acceptedAnswer": {"@type": "Answer", "text": "Google generally caches robots.txt for up to 24 hours, so allow about a day before checking. You can see the version Google fetched in the robots.txt report in Search Console. Even after that, a sitemap is a hint: Google decides how much of it to crawl and when."}}]}]}</script>
+</head>
+<body data-page="post">
+<nav class="nav" aria-label="Main" data-static><a href="/seo-tools/" aria-label="Free SEO tools"><span class="sr">Free SEO tools</span></a><a href="/" aria-label="Home"><span class="sr">Home</span></a><a href="/work/" aria-label="Work"><span class="sr">Work</span></a><a href="/about/" aria-label="About"><span class="sr">About</span></a><a href="/seo-services/" aria-label="SEO services"><span class="sr">SEO services</span></a><a href="/resources/" aria-label="Resources" aria-current="page"><span class="sr">Resources</span></a><a href="/contact/" aria-label="Contact"><span class="sr">Contact</span></a></nav>
+<main class="wrap wide">
+
+  <header class="card post-hero reveal" data-no-tilt>
+    <div class="post-hero-text">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/resources/">Resources</a><span>›</span><span aria-current="page">Robots.txt sitemap</span></nav>
+      <h1>Robots.txt sitemap: how to add the line the right way</h1>
+      <p class="dek">How to add a robots.txt sitemap line: the exact syntax, examples for one or many sitemaps, the rules Google and Bing follow, and fixes for the usual mistakes.</p>
+      <a class="btn hero-cta-btn" href="/contact/"><span>Check my sitemap setup</span><span class="arrow" aria-hidden="true">→</span></a>
+      <div class="byline">
+        <img src="/assets/authors/nauman-chaudhry.jpg" alt="" srcset="/assets/authors/nauman-chaudhry-256w.webp 256w, /assets/authors/nauman-chaudhry-640w.webp 640w" sizes="72px">
+        <span><strong><a href="/authors/#nauman-chaudhry">Nauman Chaudhry</a></strong></span>
+        <span class="dot">·</span><span><time datetime="2027-01-02">2 Jan 2027</time></span>
+        <span class="dot">·</span><span>7 min read</span>
+      </div>
+    </div>
+    <div class="post-hero-art thumb"><img class="art" src="/assets/covers/sitemap-in-robots-txt.jpg" alt="" srcset="/assets/covers/sitemap-in-robots-txt-400w.webp 400w, /assets/covers/sitemap-in-robots-txt-640w.webp 640w, /assets/covers/sitemap-in-robots-txt-960w.webp 960w, /assets/covers/sitemap-in-robots-txt-1376w.webp 1376w" sizes="(max-width: 900px) 82vw, 640px" fetchpriority="high"></div>
+  </header>
+
+  <div class="post-layout">
+    <aside class="toc-wrap">
+      <nav class="card toc" aria-label="On this page" data-no-tilt data-toc>
+        <p class="eyebrow">On this page</p>
+        <ol>
+          <li><a href="#should-you-put-your-sitemap-in-robotstxt">Should you put your sitemap in robots.txt?</a></li>
+          <li><a href="#what-is-the-correct-syntax">What is the correct syntax?</a></li>
+          <li><a href="#how-do-you-add-it-step-by-step">How do you add it, step by step?</a></li>
+          <li><a href="#why-isnt-google-picking-up-my-sitemap">Why isn't Google picking up my sitemap?</a></li>
+          <li><a href="#the-short-version">The short version</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ol>
+        <div class="toc-progress" aria-hidden="true"><span data-progress></span></div>
+      </nav>
+    </aside>
+
+    <article class="card article reveal" data-no-tilt>
+<p class="lede">Search engine crawlers check one file before they crawl your site: robots.txt. That makes it the one place where you can tell every search engine where your sitemap lives, without logging in to a single webmaster tool.</p>
+<p>Adding a robots.txt sitemap line takes one line of text. Getting it wrong is just as easy: a relative path, the wrong host, or a file sitting in a subfolder all mean crawlers quietly ignore it.</p>
+<p>This guide gives you the exact syntax, copy-ready examples for one sitemap, several sitemaps and a sitemap index, the rules Google and Bing follow, and a troubleshooting table for when it doesn't seem to work. It's part of my guide to <a href="/resources/technical-seo-vs-on-page-seo/">technical SEO vs on-page SEO</a>, which covers the rest of the crawl and index basics.</p>
+<p class="post-cta"><a class="btn" href="/seo-services/strategy-research/seo-audit/"><span>Get a technical SEO audit</span></a></p>
+<h2 id="should-you-put-your-sitemap-in-robotstxt">Should you put your sitemap in robots.txt?</h2>
+<p>Yes. It costs one line, every major crawler can find it there, and it works even for search engines where you haven't verified your site. Submit it in Search Console as well, because that's where you see errors.</p>
+<p>Google lists several ways to tell it about a sitemap, including the Sitemaps report in Search Console, the Search Console API and a line in robots.txt. Bing goes further and recommends including the sitemap location in robots.txt for automatic discovery, alongside submitting it in Bing Webmaster Tools.</p>
+<p>So a <strong>sitemap in robots.txt</strong> isn't a replacement for Search Console. It's the default signpost for every crawler, including the ones you'll never set up an account for. If you don't have a sitemap yet, start with my guide on <a href="/resources/how-to-create-a-sitemap/">how to create a sitemap</a>, then come back.</p>
+<h2 id="what-is-the-correct-syntax">What is the correct syntax?</h2>
+<p>Write <code>Sitemap:</code> followed by the full URL of the sitemap, including <code>https://</code> and the host. One sitemap per line, as many lines as you need, anywhere in the file.</p>
+<p>The format is the same whatever you call it: a Sitemap directive, a sitemap line or a <strong>robots txt sitemap</strong> entry. Copy one of these and swap in your own URL.</p>
+<p>The simplest version:</p>
+<pre><code>User-agent: *
+Disallow: /admin/
+
+Sitemap: https://www.example.com/sitemap.xml
+</code></pre>
+<p>Several sitemaps, one per line:</p>
+<pre><code>User-agent: *
+Disallow:
+
+Sitemap: https://www.example.com/sitemap-pages.xml
+Sitemap: https://www.example.com/sitemap-posts.xml
+Sitemap: https://www.example.com/sitemap-products.xml
+</code></pre>
+<p>A sitemap index, which lists your other sitemaps so you only need one line:</p>
+<pre><code>User-agent: *
+Disallow:
+
+Sitemap: https://www.example.com/sitemap_index.xml
+</code></pre>
+<p>The rules behind those examples, with where each comes from:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The URL must be fully qualified, with protocol and host</td>
+<td><a href="https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec" target="_blank" rel="noopener">Google's robots.txt spec</a></td>
+</tr>
+<tr>
+<td>Google doesn't check http vs https or www vs non-www variants for you</td>
+<td><a href="https://developers.google.com/crawling/docs/robots-txt/create-robots-txt" target="_blank" rel="noopener">Google's guide to creating robots.txt</a></td>
+</tr>
+<tr>
+<td>You can list several sitemaps</td>
+<td>Google's robots.txt spec</td>
+</tr>
+<tr>
+<td>The line isn't tied to any user-agent group, so position doesn't matter</td>
+<td><a href="https://www.sitemaps.org/protocol.html" target="_blank" rel="noopener">Sitemaps protocol</a></td>
+</tr>
+<tr>
+<td>With a sitemap index, list only the index</td>
+<td>Sitemaps protocol</td>
+</tr>
+<tr>
+<td>The sitemap can sit on a different host from robots.txt</td>
+<td>Google's robots.txt spec</td>
+</tr>
+<tr>
+<td>Google ignores anything past 500 KiB in robots.txt</td>
+<td>Google's robots.txt spec</td>
+</tr>
+</tbody>
+</table></div>
+<p>I put the Sitemap lines at the bottom of the file, after the rule groups. That's where Google's own example puts them, and it keeps them easy to spot.</p>
+<h3 id="sitemaps-on-another-host">Sitemaps on another host</h3>
+<p>Some setups keep sitemaps on a CDN or a separate subdomain. The <a href="https://www.sitemaps.org/protocol.html" target="_blank" rel="noopener">Sitemaps protocol</a> treats this as a cross-submission, and the way to prove you own both is to point your main host's robots.txt at the external sitemap. That sitemap should only contain URLs for the host that points to it.</p>
+<h2 id="how-do-you-add-it-step-by-step">How do you add it, step by step?</h2>
+<p>Find your sitemap's full URL, open robots.txt at the root of your domain, add the line, save, and check it in Search Console. On most sites it takes five minutes.</p>
+<ol>
+<li><strong>Find the sitemap URL.</strong> Check your CMS or SEO plugin settings, or try <code>/sitemap.xml</code> and <code>/sitemap_index.xml</code> on your domain. Copy the full address, including <code>https://</code>.</li>
+<li><strong>Open robots.txt.</strong> It must be named <code>robots.txt</code>, sit at the root of the host (for example <code>https://www.example.com/robots.txt</code>), and be UTF-8 plain text. A file in a subfolder won't work, and each subdomain needs its own.</li>
+<li><strong>Add the line.</strong> Paste <code>Sitemap:</code> and the full URL on its own line. Add one line per sitemap, or one for the index.</li>
+<li><strong>Save and upload.</strong> Many CMSs generate robots.txt for you, so edit it through the plugin or settings screen rather than overwriting it by FTP.</li>
+<li><strong>Check it's public.</strong> Open the robots.txt URL in a private browser window and confirm the line is there.</li>
+<li><strong>Check Search Console.</strong> Open <strong>Settings</strong>, then the <strong>robots.txt</strong> report, to see the version Google fetched. The <a href="https://support.google.com/webmasters/answer/6062598?hl=en" target="_blank" rel="noopener">robots.txt report help page</a> explains each status. Then open <strong>Sitemaps</strong> under <strong>Indexing</strong> and submit the same URL so you can see processing errors.</li>
+</ol>
+<p>Don't expect instant pickup. Google says it generally caches robots.txt for up to 24 hours, and its <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" target="_blank" rel="noopener">sitemap guide</a> calls a submitted sitemap "merely a hint", not a promise to crawl every URL.</p>
+<h2 id="why-isnt-google-picking-up-my-sitemap">Why isn't Google picking up my sitemap?</h2>
+<p>Usually because the URL is relative, points at the wrong protocol or host, or the sitemap itself is blocked or broken. Work through this table before assuming Google is ignoring you.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sitemap never shows as discovered</td>
+<td>Relative path such as <code>/sitemap.xml</code></td>
+<td>Use the full <code>https://</code> URL</td>
+</tr>
+<tr>
+<td>Sitemap fetched but full of errors</td>
+<td>http or non-www URL while the site redirects</td>
+<td>Match the exact protocol and host the site serves</td>
+</tr>
+<tr>
+<td>No crawling at all</td>
+<td>robots.txt returns a server error</td>
+<td>Fix the 5xx; Google stops crawling for the first 12 hours, then falls back to its last cached copy for up to 30 days</td>
+</tr>
+<tr>
+<td>Rules seem ignored</td>
+<td>robots.txt is in a subfolder or has a different name</td>
+<td>Move it to the root, named exactly robots.txt</td>
+</tr>
+<tr>
+<td>Sitemap URL can't be fetched</td>
+<td>A Disallow rule covers the sitemap's path</td>
+<td>Allow the sitemap path</td>
+</tr>
+<tr>
+<td>Some sitemaps never processed</td>
+<td>A single file exceeds 50MB uncompressed or 50,000 URLs</td>
+<td>Split it and use a sitemap index</td>
+</tr>
+<tr>
+<td>Changes not picked up</td>
+<td>Google's cached copy is up to a day old</td>
+<td>Wait, or use <strong>Request a recrawl</strong> in the robots.txt report</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two other mistakes I'd watch for. Listing staging or old-domain sitemaps sends crawlers to URLs you don't want indexed. And stamping every URL in the sitemap with today's date doesn't help: Bing's <a href="https://blogs.bing.com/webmaster/July-2025/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search" target="_blank" rel="noopener">sitemap guidance</a> says lastmod should reflect when the page content actually changed.</p>
+<p>If you want to compare your setup with others, my page of <a href="/resources/sitemap-examples/">sitemap examples</a> shows how different site types structure theirs. And once crawlers are finding pages, use <a href="/resources/google-search-console-vs-google-analytics/">Search Console alongside Google Analytics</a> to see what happens after they're indexed.</p>
+<h2 id="the-short-version">The short version</h2>
+<p>Add one <code>Sitemap:</code> line per sitemap, with the full URL, anywhere in robots.txt at the root of your domain. Submit the same sitemap in Search Console and Bing Webmaster Tools so you can see errors. Most problems come down to a relative path or a mismatched host.</p>
+<p class="post-cta"><a class="btn" href="/contact/"><span>Request a crawl check</span></a></p>
+<p>Next, read how this fits with the rest of your <a href="/resources/technical-seo-vs-on-page-seo/">technical SEO basics</a>.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq">
+<details><summary>Do I need a sitemap in robots.txt if I submitted it to Search Console?<span class="plus">+</span></summary><p>It isn't required for Google, but I'd still add it. Search Console only tells Google. The robots.txt line tells every crawler that reads the file, including Bing, which recommends it for automatic discovery. It's one line, and it means new tools and search engines can find your sitemap without any setup on your side.</p></details>
+<details><summary>Where in the robots.txt file should the sitemap line go?<span class="plus">+</span></summary><p>Anywhere. The Sitemap line isn't tied to a user-agent group, so crawlers read it wherever it sits. Most sites put it at the bottom, after the rule groups, which is also where Google's own example puts it. What matters is that each line uses the full URL, including https and the host.</p></details>
+<details><summary>Can I list more than one sitemap in robots.txt?<span class="plus">+</span></summary><p>Yes. Google's robots.txt spec allows several Sitemap lines, one URL per line. If you have many sitemaps, list a single sitemap index instead, which keeps robots.txt short. Each individual sitemap is still limited to 50MB uncompressed or 50,000 URLs, so large sites need to split their URLs across files.</p></details>
+<details><summary>Can a relative URL work for the robots.txt sitemap line?<span class="plus">+</span></summary><p>No. Google's spec says the sitemap URL must be fully qualified, including the protocol and host, so a line such as Sitemap: /sitemap.xml won't be used. Write the complete address, and make sure it matches the protocol and host your site actually serves, since Google doesn't check variants for you.</p></details>
+<details><summary>How long does Google take to notice a new sitemap line?<span class="plus">+</span></summary><p>Google generally caches robots.txt for up to 24 hours, so allow about a day before checking. You can see the version Google fetched in the robots.txt report in Search Console. Even after that, a sitemap is a hint: Google decides how much of it to crawl and when.</p></details>
+</div>
+
+      <aside class="post-next" aria-label="Work with me">
+        <p>Need this done for you? I offer <a href="/seo-services/search-visibility/">technical SEO</a> and <a href="/seo-services/strategy-research/seo-audit/">SEO audits</a>. See it in practice: <a href="/work/vios/">the audit and 16-article content program for ViOS Coworking</a>.</p>
+        <a class="btn post-cta-btn" href="/contact/"><span>Check my sitemap setup</span><span class="arrow" aria-hidden="true">→</span></a>
+      </aside>
+      <div class="author-card">
+        <img src="/assets/authors/nauman-chaudhry.jpg" alt="" srcset="/assets/authors/nauman-chaudhry-256w.webp 256w, /assets/authors/nauman-chaudhry-640w.webp 640w" sizes="72px">
+        <div>
+          <p class="eyebrow" style="margin-bottom: 6px">Written by</p>
+          <h3><a href="/authors/#nauman-chaudhry">Nauman Chaudhry</a></h3>
+          <p class="muted">Nauman Chaudhry is a product agnostic engineer:</p>
+          <div class="author-links">
+            <a class="chip" href="https://www.naumanchaudhry.me/about" target="_blank" rel="noopener"><span class="ico sm" data-icon="link"></span>Portfolio</a>
+            <a class="chip all" href="/authors/#nauman-chaudhry">All pieces by Nauman →</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <aside class="side-wrap">
+      <div class="card side reveal" data-no-tilt>
+        <p class="eyebrow">Share</p>
+        <div class="share">
+          <a class="share-btn" href="#" data-share="x" aria-label="Share on X"><span data-icon="x"></span></a>
+          <a class="share-btn" href="#" data-share="linkedin" aria-label="Share on LinkedIn"><span data-icon="linkedin"></span></a>
+          <a class="share-btn" href="#" data-share="email" aria-label="Share by email"><span data-icon="contact"></span></a>
+          <button class="share-btn" type="button" data-share="copy" aria-label="Copy link"><span data-icon="link"></span></button>
+        </div>
+        <p class="form-note" data-share-note aria-live="polite"></p>
+      </div>
+      <div class="card side promo reveal" data-no-tilt>
+        <div class="promo-tiles"><span class="ico" data-icon="search"></span><span class="ico" data-icon="chart"></span><span class="ico" data-icon="doc"></span></div>
+        <h3>Want a hand with this?</h3>
+        <p class="muted">Tell me what you’re working on and I’ll reply with a short, prioritized plan.</p>
+        <a class="btn" href="/contact/"><span>Get in touch</span></a>
+      </div>
+    </aside>
+  </div>
+
+  <section class="card recent reveal" data-no-tilt>
+    <div class="recent-head"><h2>More from Search Notes</h2><a class="btn ghost" href="/resources/"><span data-icon="back"></span><span>All resources</span></a></div>
+    <div class="recent-grid">
+      <a class="img-story top" href="/resources/technical-seo-vs-on-page-seo/"><div class="thumb"><img class="art" src="/assets/covers/technical-seo-vs-on-page-seo.jpg" alt="" srcset="/assets/covers/technical-seo-vs-on-page-seo-400w.webp 400w, /assets/covers/technical-seo-vs-on-page-seo-640w.webp 640w, /assets/covers/technical-seo-vs-on-page-seo-960w.webp 960w, /assets/covers/technical-seo-vs-on-page-seo-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Guide</span><span>10 min read</span></div><h3>Technical SEO vs on page SEO: what each covers and where to start</h3></a>
+      <a class="img-story top" href="/resources/hreflang-and-canonical/"><div class="thumb"><img class="art" src="/assets/covers/hreflang-and-canonical.jpg" alt="" srcset="/assets/covers/hreflang-and-canonical-400w.webp 400w, /assets/covers/hreflang-and-canonical-640w.webp 640w, /assets/covers/hreflang-and-canonical-960w.webp 960w, /assets/covers/hreflang-and-canonical-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Guide</span><span>8 min read</span></div><h3>Hreflang canonical rules: how to use both tags together</h3></a>
+      <a class="img-story top" href="/resources/what-is-structured-data/"><div class="thumb"><img class="art" src="/assets/covers/what-is-structured-data.jpg" alt="" srcset="/assets/covers/what-is-structured-data-400w.webp 400w, /assets/covers/what-is-structured-data-640w.webp 640w, /assets/covers/what-is-structured-data-960w.webp 960w, /assets/covers/what-is-structured-data-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Note</span><span>6 min read</span></div><h3>What is structured data? Schema markup explained simply</h3></a>
+      <a class="img-story top" href="/resources/sitemap-examples/"><div class="thumb"><img class="art" src="/assets/covers/sitemap-examples.jpg" alt="" loading="lazy" srcset="/assets/covers/sitemap-examples-400w.webp 400w, /assets/covers/sitemap-examples-640w.webp 640w, /assets/covers/sitemap-examples-960w.webp 960w, /assets/covers/sitemap-examples-1376w.webp 1376w" sizes="(max-width: 700px) 82vw, 400px"></div><div class="meta"><span class="cat">Freebie</span><span>7 min read</span></div><h3>A sitemap example for every common case, plus a template</h3></a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span data-year></span> Misher Webmaster</p>
+    <nav class="socials" aria-label="Misher Webmaster on social media">
+      <a class="ico sm hover-self" href="https://www.linkedin.com/in/misher/" rel="me noopener" target="_blank" aria-label="LinkedIn" data-icon="linkedin"></a>
+      <a class="ico sm hover-self" href="https://x.com/ZahidaMisher" rel="me noopener" target="_blank" aria-label="X" data-icon="xlogo"></a>
+      <a class="ico sm hover-self" href="https://www.instagram.com/misherwebmaster/" rel="me noopener" target="_blank" aria-label="Instagram" data-icon="instagram"></a>
+    </nav>
+  </footer>
+</main>
+
+<script src="/app.js?v=9"></script>
+</body>
+</html>

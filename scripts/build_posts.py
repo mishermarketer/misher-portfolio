@@ -66,6 +66,8 @@ PUBLISH_DATES = {
     "local-business-seo-audit-example": "2026-12-28",
     "local-seo-for-law-firms": "2026-12-31", "chatgpt-rank-tracking": "2026-12-31", "edit-google-business-profile": "2026-12-31",
     "what-is-a-canonical-tag": "2026-12-31", "how-to-create-a-sitemap": "2026-12-31", "local-seo-citations": "2026-12-31",
+    "ecommerce-seo-audit": "2027-01-02", "on-page-seo-wordpress": "2027-01-02", "sitemap-in-robots-txt": "2027-01-02",
+    "google-custom-search-api-shutdown": "2027-01-02", "chatgpt-search-eu-dsa-rules": "2027-01-02",
 }
 
 # Published posts, in calendar order (the first 26 of the content plan).
@@ -108,6 +110,8 @@ POSTS = [
     # 31 Dec 2026 batch.
     "local-seo-for-law-firms", "chatgpt-rank-tracking", "edit-google-business-profile",
     "what-is-a-canonical-tag", "how-to-create-a-sitemap", "local-seo-citations",
+    # 2 Jan 2027 batch.
+    "ecommerce-seo-audit", "on-page-seo-wordpress", "sitemap-in-robots-txt",
     # SEO Zombie news, newest last.
     "google-serpapi-lawsuit", "chatgpt-business-hub-auto-publish", "google-december-2026-core-update",
     "google-search-sign-in-wall", "google-january-2027-core-update",
@@ -133,6 +137,8 @@ POSTS = [
     "google-search-syndication-ai-rivals", "google-business-profile-suspensions-christmas-2026",
     # 31 Dec 2026 news.
     "ai-overviews-france-click-loss-study", "linkedin-company-pages-google-drop",
+    # 2 Jan 2027 news.
+    "google-custom-search-api-shutdown", "chatgpt-search-eu-dsa-rules",
 ]
 
 CAT_LABEL = {"guide": "Guide", "tool": "Tool", "note": "Note", "freebie": "Freebie", "news": "News"}
@@ -264,6 +270,9 @@ WORK_WITH = {
     "what-is-a-canonical-tag": ([("audit", "SEO audits")], "vios"),
     "how-to-create-a-sitemap": ([("audit", "SEO audits")], "vios"),
     "local-seo-citations": ([("local", "local SEO services")], "downtown-dental"),
+    "ecommerce-seo-audit": ([("audit", "SEO audits"), ("vis", "technical SEO")], "vios"),
+    "on-page-seo-wordpress": ([("audit", "SEO audits")], "downtown-dental"),
+    "sitemap-in-robots-txt": ([("vis", "technical SEO"), ("audit", "SEO audits")], "vios"),
     # SEO Zombie news.
     "google-serpapi-lawsuit": ([("pct", "rank and AI citation tracking")], None,
                                ["ahrefs-vs-semrush", "semrush-alternatives"]),
@@ -326,6 +335,10 @@ WORK_WITH = {
                                              ["how-to-turn-off-ai-mode", "what-is-ai-seo"]),
     "linkedin-company-pages-google-drop": ([("audit", "SEO audits"), ("pct", "AI citation tracking")], None,
                                            ["what-is-ai-seo", "best-geo-tools"]),
+    "google-custom-search-api-shutdown": ([("adv", "SEO tool and stack advice"), ("vis", "technical SEO")], None,
+                                          ["seo-writing-tools", "how-to-create-a-sitemap"]),
+    "chatgpt-search-eu-dsa-rules": ([("aeo", "AI search optimization (AEO and GEO)"), ("pct", "AI citation tracking")], None,
+                                    ["what-is-ai-seo", "chatgpt-rank-tracking"]),
 }
 # News posts not listed above get the service for their beat.
 BEAT_WORK = {
@@ -425,6 +438,9 @@ CONTACT_CTA = {
     "what-is-a-canonical-tag": "Audit my canonical tags",
     "how-to-create-a-sitemap": "Check my sitemap",
     "local-seo-citations": "Fix my local listings",
+    "ecommerce-seo-audit": "Audit my online store",
+    "on-page-seo-wordpress": "Fix my WordPress SEO",
+    "sitemap-in-robots-txt": "Check my sitemap setup",
     # SEO Zombie news.
     "google-serpapi-lawsuit": "Set up my rank tracking",
     "chatgpt-business-hub-auto-publish": "Get cited by ChatGPT",
@@ -457,6 +473,8 @@ CONTACT_CTA = {
     "google-business-profile-suspensions-christmas-2026": "Get help with my profile",
     "ai-overviews-france-click-loss-study": "Check my AI click loss",
     "linkedin-company-pages-google-drop": "Check my brand results",
+    "google-custom-search-api-shutdown": "Check my search tools",
+    "chatgpt-search-eu-dsa-rules": "Track my AI citations",
 }
 
 
@@ -1151,7 +1169,7 @@ NEWS_PUBLISHER = {"@type": "Organization", "name": "Misher Webmaster", "url": "i
                   "logo": {"@type": "ImageObject", "url": "assets/logo-spider.svg"}}
 # Slugs of published news posts (from POSTS). The newest lead the page,
 # 8 to a page, newest first; older ones go to /resources/seo-zombie/page/<n>/.
-NEWS_POSTS = ["newsweek-openai-lawsuit", "google-algorithmic-deindexing", "google-uk-cma-indexing-appeal", "google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit", "martin-splitt-leaves-google", "gemini-helium-ai-mode", "youtube-ai-overviews-citations", "google-ftc-settlement-ai-search-opt-out", "google-discover-traffic-adapt", "google-rater-guidelines-multi-part-queries", "google-cloud-post-fewer-clicks", "chatgpt-for-marketing", "search-console-generative-ai-report", "google-ai-overviews-llms-not-great", "chatgpt-ads-policy-sensitive-topics", "google-search-console-mcp-server", "google-ai-mode-ads-intentional-discovery", "fender-agents-md-ai-shopping", "publishers-selling-ai-visibility", "chatgpt-search-ranking-memory", "google-search-console-mcp-takedown", "meta-ai-publisher-traffic-filing", "mueller-single-prompt-pages-indexing", "google-search-syndication-ai-rivals", "google-business-profile-suspensions-christmas-2026", "ai-overviews-france-click-loss-study", "linkedin-company-pages-google-drop"]
+NEWS_POSTS = ["newsweek-openai-lawsuit", "google-algorithmic-deindexing", "google-uk-cma-indexing-appeal", "google-january-2027-core-update", "google-search-sign-in-wall", "google-december-2026-core-update", "chatgpt-business-hub-auto-publish", "google-serpapi-lawsuit", "martin-splitt-leaves-google", "gemini-helium-ai-mode", "youtube-ai-overviews-citations", "google-ftc-settlement-ai-search-opt-out", "google-discover-traffic-adapt", "google-rater-guidelines-multi-part-queries", "google-cloud-post-fewer-clicks", "chatgpt-for-marketing", "search-console-generative-ai-report", "google-ai-overviews-llms-not-great", "chatgpt-ads-policy-sensitive-topics", "google-search-console-mcp-server", "google-ai-mode-ads-intentional-discovery", "fender-agents-md-ai-shopping", "publishers-selling-ai-visibility", "chatgpt-search-ranking-memory", "google-search-console-mcp-takedown", "meta-ai-publisher-traffic-filing", "mueller-single-prompt-pages-indexing", "google-search-syndication-ai-rivals", "google-business-profile-suspensions-christmas-2026", "ai-overviews-france-click-loss-study", "linkedin-company-pages-google-drop", "google-custom-search-api-shutdown", "chatgpt-search-eu-dsa-rules"]
 NEWS_BEATS = [("algorithm", "chart", "Algorithm weather",
                "Core and spam updates, ranking volatility and what Google actually confirmed."),
               ("ai", "search", "AI search",
